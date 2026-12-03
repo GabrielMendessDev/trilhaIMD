@@ -1,15 +1,17 @@
 .trigger {
 	position: fixed;
 	z-index: 18;
-	inset-block-start: 48%;
-	inset-inline-end: 0;
+	/* Physical sides on purpose: with writing-mode: vertical-rl, logical
+	   inset/border properties rotate (inline-end becomes bottom). */
+	top: 50%;
+	right: 0;
 	display: inline-flex;
 	align-items: center;
 	gap: 0.5rem;
-	min-inline-size: 2rem;
+	min-width: 2rem;
 	padding: 0.65rem 0.4rem;
 	border: 1px solid transparent;
-	border-inline-end: 0;
+	border-right: 0;
 	border-radius: var(--radius-control) 0 0 var(--radius-control);
 	background: var(--orbit-hover);
 	color: white;
@@ -59,14 +61,19 @@
 .header {
 	display: flex;
 	justify-content: space-between;
-	align-items: center;
-	gap: 0.5rem;
+	align-items: flex-start;
+	gap: 0.75rem;
 }
 
 .header h2 {
 	font-size: 1.5rem;
 	font-weight: 800;
 	letter-spacing: -0.025em;
+}
+
+.lead {
+	margin-block-start: 0.25rem;
+	color: var(--muted);
 }
 
 .close {
@@ -129,21 +136,43 @@
 	min-inline-size: 0;
 }
 
+.ratingRow {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 0.75rem;
+	margin-block-start: 0.35rem;
+}
+
 .stars {
-	display: grid;
-	grid-template-columns: repeat(6, minmax(0, 2.75rem));
-	gap: 0.35rem;
-	margin-block-start: 0.4rem;
+	display: flex;
+	gap: 0.125rem;
 }
 
 .stars label {
 	position: relative;
 	display: grid;
-	min-block-size: 2.75rem;
+	inline-size: 2.75rem;
+	block-size: 2.75rem;
 	place-items: center;
-	border: 1px solid var(--line);
 	border-radius: var(--radius-control);
 	color: var(--muted);
+	transition: transform var(--motion-ui, 150ms ease);
+}
+
+.stars label svg {
+	inline-size: 2rem;
+	block-size: 2rem;
+}
+
+.ratingWord {
+	color: var(--muted);
+	font-size: 0.9375rem;
+	font-weight: 700;
+}
+
+.ratingRow:has([data-filled="true"]) .ratingWord {
+	color: var(--accent);
 }
 
 .stars input {
@@ -155,11 +184,18 @@
 	cursor: pointer;
 }
 
-.stars label:hover,
-.stars label:has(:checked) {
-	border-color: var(--accent);
+.stars label:hover {
+	transform: scale(1.1);
+}
+
+.stars label[data-filled="true"] {
 	color: var(--accent);
-	background: var(--accent-wash);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.stars label:hover {
+		transform: none;
+	}
 }
 
 .stars label:has(:focus-visible) {
@@ -173,8 +209,6 @@
 }
 
 .contact {
-	display: grid;
-	gap: 0.25rem;
 	padding-block-start: 1rem;
 	border-block-start: 1px solid var(--line);
 	color: var(--muted);

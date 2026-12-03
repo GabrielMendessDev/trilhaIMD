@@ -77,4 +77,5 @@ export const starRows = (counts: number[]) =>
 			label: `${rating} ${rating === 1 ? "estrela" : "estrelas"}`,
 			count,
 		}))
+		.slice(1) // ratings go from 1 to 5; index 0 is always empty
 		.reverse();

@@ -360,6 +360,14 @@ exports.Prisma.AnalyticsDailyScalarFieldEnum = {
   total: 'total'
 };
 
+exports.Prisma.ProductFeedbackScalarFieldEnum = {
+  id: 'id',
+  title: 'title',
+  message: 'message',
+  rating: 'rating',
+  createdAt: 'createdAt'
+};
+
 exports.Prisma.AdminCredentialScalarFieldEnum = {
   id: 'id',
   username: 'username',
@@ -438,6 +446,7 @@ exports.Prisma.ModelName = {
   MeExamAttempt: 'MeExamAttempt',
   AnalyticsSession: 'AnalyticsSession',
   AnalyticsDaily: 'AnalyticsDaily',
+  ProductFeedback: 'ProductFeedback',
   AdminCredential: 'AdminCredential'
 };
 

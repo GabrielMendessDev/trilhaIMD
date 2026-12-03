@@ -347,6 +347,16 @@ model AnalyticsDaily {
     @@id([day, kind, label])
 }
 
+model ProductFeedback {
+    id        String   @id @db.Uuid
+    title     String   @db.VarChar(120)
+    message   String   @db.VarChar(3000)
+    rating    Int
+    createdAt DateTime @default(now()) @db.Timestamptz(3)
+
+    @@index([createdAt, id])
+}
+
 model AdminCredential {
     id           Int    @id @default(1)
     username     String

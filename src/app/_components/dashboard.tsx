@@ -6,6 +6,7 @@ import { getRpgSummary, rpgBalance } from "~/server/rpg";
 import { AccountMenu } from "./account-menu";
 import { FeedbackViewport } from "./feedback";
 import { Icon } from "./icon";
+import { ProductFeedback } from "./product-feedback";
 import { RpgAwardNotice, RpgBalances } from "./rpg-balances";
 import styles from "./shell.module.css";
 import { SidebarMotion } from "./sidebar-motion";
@@ -42,10 +43,12 @@ export async function DashboardLayout({
 	children,
 	active,
 	lesson,
+	hideProductFeedback = false,
 }: {
 	children: ReactNode;
 	active: string;
 	lesson?: { backHref: string; unit: string };
+	hideProductFeedback?: boolean;
 }) {
 	const user = (await auth())?.user;
 	const rpg = user ? await getRpgSummary(user.id).catch(() => null) : null;
@@ -71,12 +74,14 @@ export async function DashboardLayout({
 			data-experience="journey"
 			data-focus-lesson={Boolean(lesson) || undefined}
 			data-home={active === "/" || undefined}
+			data-product-feedback={(!lesson && !hideProductFeedback) || undefined}
 			data-stellar={
 				rpg?.inventory.some((i) => i.id === "stellar-path" && i.equipped) ||
 				undefined
 			}
 		>
 			<SkipLink />
+			{!lesson && !hideProductFeedback && <ProductFeedback />}
 			<aside className={`${styles.rail} app-rail`}>
 				<div className={styles.railBrand}>
 					<TrilbitLogo />

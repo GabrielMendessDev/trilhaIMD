@@ -381,6 +381,12 @@
 	}
 }
 
+@media (max-width: 1100px) {
+	.shell[data-product-feedback] .main {
+		padding-inline-end: 2.25rem;
+	}
+}
+
 @media (prefers-reduced-motion: reduce) {
 	.railMascot img {
 		animation: none;

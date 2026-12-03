@@ -15,6 +15,17 @@ export function duration(ms: number) {
 		: `${Math.floor(seconds / 60)} min ${Math.floor(seconds % 60)} s`;
 }
 
+export function trailAccuracy(data: Metrics) {
+	return data.trails.flatMap((label) => {
+		const activities = data.rankings.filter(
+			(row) => row.group === "activity" && row.trail === label,
+		);
+		const samples = activities.reduce((sum, row) => sum + row.samples, 0);
+		const correct = activities.reduce((sum, row) => sum + row.correct, 0);
+		return samples ? [{ label, count: correct / samples }] : [];
+	});
+}
+
 function Empty() {
 	return <p className={styles.empty}>Ainda não há amostra suficiente.</p>;
 }

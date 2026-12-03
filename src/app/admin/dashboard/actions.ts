@@ -10,6 +10,7 @@ import {
 	adminToken,
 	initializeAdmin,
 	readAdminCredentials,
+	replaceAdminPassword,
 } from "~/server/admin-auth";
 
 const dashboard = "/admin/dashboard";
@@ -19,6 +20,11 @@ const cookieOptions = {
 	secure: process.env.NODE_ENV === "production",
 	path: dashboard,
 } as const;
+
+async function setAdminSession(credentials: Parameters<typeof adminToken>[0]) {
+	const { value, maxAge } = adminToken(credentials);
+	(await cookies()).set(adminCookie, value, { ...cookieOptions, maxAge });
+}
 
 export async function enterAdmin(form: FormData) {
 	const username = form.get("username");
@@ -32,8 +38,7 @@ export async function enterAdmin(form: FormData) {
 		await new Promise((resolve) => setTimeout(resolve, 350));
 		redirect(`${dashboard}?erro=1`);
 	}
-	const { value, maxAge } = adminToken(credentials);
-	(await cookies()).set(adminCookie, value, { ...cookieOptions, maxAge });
+	await setAdminSession(credentials);
 	redirect(dashboard);
 }
 
@@ -42,25 +47,41 @@ export async function completeAdminSetup(form: FormData) {
 	if ((await adminSession(credentials)) !== "setup") redirect(dashboard);
 	const username = form.get("username");
 	const password = form.get("password");
-	const token = form.get("setupToken");
 	if (
 		typeof username !== "string" ||
 		typeof password !== "string" ||
-		password !== form.get("confirmPassword") ||
-		!(await initializeAdmin(
-			username.trim(),
-			password,
-			typeof token === "string" ? token : "",
-		))
+		password !== form.get("confirmPassword")
 	) {
-		await new Promise((resolve) => setTimeout(resolve, 350));
 		redirect(`${dashboard}?erro=setup`);
 	}
-	const saved = await readAdminCredentials();
-	if (saved.mode !== "stored") redirect(dashboard);
-	const { value, maxAge } = adminToken(saved);
-	(await cookies()).set(adminCookie, value, { ...cookieOptions, maxAge });
+	const saved = await initializeAdmin(username.trim(), password);
+	if (!saved) redirect(`${dashboard}?erro=setup`);
+	await setAdminSession(saved);
 	redirect(dashboard);
+}
+
+export async function changeAdminPassword(form: FormData) {
+	const credentials = await readAdminCredentials();
+	if (
+		credentials.mode !== "stored" ||
+		(await adminSession(credentials)) !== "admin"
+	)
+		redirect(dashboard);
+
+	const current = form.get("currentPassword");
+	const password = form.get("password");
+	const retry = `${dashboard}?senha=alterar&erro=senha`;
+	if (
+		typeof current !== "string" ||
+		typeof password !== "string" ||
+		password !== form.get("confirmPassword")
+	)
+		redirect(retry);
+
+	const updated = await replaceAdminPassword(credentials, current, password);
+	if (!updated) redirect(retry);
+	await setAdminSession(updated);
+	redirect(`${dashboard}?senha=alterada`);
 }
 
 export async function leaveAdmin() {

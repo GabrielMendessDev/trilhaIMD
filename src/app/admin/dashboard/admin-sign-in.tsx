@@ -6,11 +6,13 @@ export function AdminSignIn({
 	available,
 	firstAccess,
 	invalid,
+	requiresSetupToken,
 	weakEnvironmentPassword,
 }: {
 	available: boolean;
 	firstAccess: boolean;
 	invalid: boolean;
+	requiresSetupToken: boolean;
 	weakEnvironmentPassword: boolean;
 }) {
 	return (
@@ -20,14 +22,16 @@ export function AdminSignIn({
 			</Link>
 			<h1>Painel administrativo</h1>
 			<p>
-				{firstAccess
-					? "No primeiro acesso, use admin como usuário e senha para iniciar a configuração."
-					: "Entre para consultar as métricas do trilbit."}
+				{requiresSetupToken && available
+					? "No primeiro acesso, informe admin como usuário e o token de configuração como senha temporária."
+					: firstAccess && available
+						? "No primeiro acesso, use admin como usuário e senha para iniciar a configuração."
+						: "Entre para consultar as métricas do trilbit."}
 			</p>
 			{weakEnvironmentPassword && (
 				<p role="status">
-					A senha definida no ambiente precisa ter pelo menos 16 caracteres.
-					Você também pode configurar o acesso pelo formulário abaixo.
+					A senha definida no ambiente precisa ter pelo menos 16 caracteres. Use
+					o primeiro acesso para configurar uma nova senha.
 				</p>
 			)}
 			{available ? (
@@ -42,7 +46,7 @@ export function AdminSignIn({
 						/>
 					</label>
 					<label>
-						Senha
+						{requiresSetupToken ? "Token de configuração" : "Senha"}
 						<input
 							autoComplete="current-password"
 							maxLength={1024}
@@ -66,8 +70,9 @@ export function AdminSignIn({
 				</form>
 			) : (
 				<p className={styles.error} role="alert">
-					O aplicativo não conseguiu consultar a configuração de acesso. Confira
-					a conexão com o banco e tente novamente.
+					{firstAccess
+						? "Defina ADMIN_SETUP_TOKEN no ambiente com um valor aleatório de pelo menos 24 caracteres para iniciar a configuração."
+						: "O aplicativo não conseguiu consultar a configuração de acesso. Confira a conexão com o banco e tente novamente."}
 				</p>
 			)}
 		</main>

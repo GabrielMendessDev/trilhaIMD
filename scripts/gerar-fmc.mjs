@@ -12,7 +12,8 @@ const publicDirectory = new URL("../public/materiais/fmc/", import.meta.url);
 const lessons = await readFmcLessons();
 const pointName = (n) => String(n).padStart(2, "0");
 const paragraph = (id, texto) => ({ id, tipo: "texto", texto });
-const json = (data) => `${JSON.stringify(data, null, 2)}\n`;
+const json = (data, indentation = 2) =>
+	`${JSON.stringify(data, null, indentation)}\n`;
 
 function makePoint(lesson) {
 	const { n, title, rule, formula, trap, cases, source, extension } = lesson;
@@ -268,11 +269,11 @@ await Promise.all([
 	),
 	writeFile(
 		new URL("../src/server/fmc-material-checks.json", import.meta.url),
-		json(checks),
+		json(checks, "\t"),
 	),
 	writeFile(
 		new URL("../src/server/fmc-material-checks-v1.json", import.meta.url),
-		json(oldChecks),
+		json(oldChecks, "\t"),
 	),
 	writeFile(
 		new URL("leitor.html", publicDirectory),

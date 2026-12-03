@@ -1,4 +1,5 @@
 import fmcChecks from "./fmc-material-checks.json";
+import fmcLegacyChecks from "./fmc-material-checks-v1.json";
 import "server-only";
 import type { LessonCursor } from "~/app/aprender/_etapa/lesson-view";
 import {
@@ -298,11 +299,16 @@ export async function materialAction(
 			(entry.content as { categoria?: string } | null)?.categoria !== "material"
 		)
 			throw new RpgError("Material complementar indisponível.");
+		const materialBlocks = (entry.content as { blocos?: { id?: string }[] })
+			.blocos;
+		const expandedFmc = materialBlocks?.some(
+			({ id }) => id === "roteiro-fmc-v2",
+		);
 		const challenge =
 			point.trail === "elementar"
 				? elementarChecks[point.number - 1]
 				: point.trail === "fmc"
-					? fmcChecks[point.number - 1]
+					? (expandedFmc ? fmcChecks : fmcLegacyChecks)[point.number - 1]
 					: supportFor(point.number);
 		if (!challenge)
 			throw new RpgError(

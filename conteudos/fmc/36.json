@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 36,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-36",
+      "titulo": "Equações modulares com solução única",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Equações modulares com solução única",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.",
+            "exemplo": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? 5·4 = 20, que deixa resto dois módulo nove.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "3"
+              },
+              {
+                "id": "c",
+                "texto": "5"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "5·4 = 20, que deixa resto dois módulo nove.",
+            "exemplo": "Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição? O produto com x = 5 é 15, deixando resto 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "7"
+              },
+              {
+                "id": "c",
+                "texto": "4"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Equações modulares com solução única",
+            "assunto": "Equações modulares com solução única",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "6 — Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O produto com x = 5 é 15, deixando resto 1.",
+            "exemplo": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "x = 3"
+              },
+              {
+                "id": "b",
+                "texto": "x = 5"
+              },
+              {
+                "id": "c",
+                "texto": "x = 2"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.",
+            "exemplo": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? 5·4 = 20, que deixa resto dois módulo nove.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis."
+              },
+              {
+                "id": "b",
+                "texto": "5·4 = 20, que deixa resto dois módulo nove."
+              },
+              {
+                "id": "c",
+                "texto": "O produto com x = 5 é 15, deixando resto 1."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar a divisão decimal comum no lugar de um inverso modular."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.",
+            "exemplo": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Usar a divisão decimal comum no lugar de um inverso modular."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? A resposta é “4”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "5·4 = 20, que deixa resto dois módulo nove.",
+            "exemplo": "Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição? O produto com x = 5 é 15, deixando resto 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis."
+              },
+              {
+                "id": "b",
+                "texto": "O produto com x = 5 é 15, deixando resto 1."
+              },
+              {
+                "id": "c",
+                "texto": "5·4 = 20, que deixa resto dois módulo nove."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: 5·4 = 20, que deixa resto dois módulo nove."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição? A resposta é “x = 5”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O produto com x = 5 é 15, deixando resto 1.",
+            "exemplo": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "5·4 = 20, que deixa resto dois módulo nove."
+              },
+              {
+                "id": "b",
+                "texto": "O produto com x = 5 é 15, deixando resto 1."
+              },
+              {
+                "id": "c",
+                "texto": "Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Equações modulares com solução única”?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.",
+            "exemplo": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? 5·4 = 20, que deixa resto dois módulo nove.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1"
+              },
+              {
+                "id": "b",
+                "texto": "d ∣ b é a condição de existência"
+              },
+              {
+                "id": "c",
+                "texto": "a^(p−1) ≡ 1 (mod p)"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O produto com x = 5 é 15, deixando resto 1."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar a divisão decimal comum no lugar de um inverso modular.",
+            "exemplo": "Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição? O produto com x = 5 é 15, deixando resto 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usar a divisão decimal comum no lugar de um inverso modular."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se 1=3a−2m, qual número é inverso de a módulo m?",
+            "assunto": "Equações modulares com solução única",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Reduzindo a identidade módulo m, fica 3a≡1.",
+            "exemplo": "Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? 5·4 = 20, que deixa resto dois módulo nove.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3."
+              },
+              {
+                "id": "b",
+                "texto": "−2."
+              },
+              {
+                "id": "c",
+                "texto": "m."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

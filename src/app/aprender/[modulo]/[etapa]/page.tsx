@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "~/app/_components/action-link";
 import { DashboardLayout, Icon } from "~/app/_components/dashboard";
 import { elementarCurriculum } from "~/domain/elementar-curriculum";
+import { fmcLegacyLength } from "~/domain/fmc-curriculum";
 import { getPublishedPoints } from "~/server/learning";
 import { ContentPanel } from "../../_etapa/content";
 import { PublishedLesson } from "../../_etapa/published-lesson";
@@ -32,15 +33,22 @@ export default async function StagePage({
 	const point = points?.find(
 		(p) => p.trail === trail.id && p.number === number,
 	);
+	const publishedCount =
+		points?.filter((p) => p.trail === trail.id).length ?? 0;
+	const visibleLength =
+		trail.id === "fmc" && publishedCount === fmcLegacyLength
+			? fmcLegacyLength
+			: trail.positions.length;
+	if (number > visibleLength) notFound();
 	const preview = stagesByTrail[trail.id]?.[number];
 	const title =
 		point?.title ??
 		(trail.id === "elementar"
 			? elementarCurriculum.passos[number - 1]?.titulo
 			: undefined) ??
-		stageChallenge(number, trail.id) ??
+		stageChallenge(number, trail.id, publishedCount) ??
 		`Etapa ${number}`;
-	const unit = trailUnit(trail.id, number);
+	const unit = trailUnit(trail.id, number, publishedCount);
 	return (
 		<DashboardLayout
 			active="/aprender"
@@ -61,7 +69,7 @@ export default async function StagePage({
 						<h1>{title}</h1>
 					</div>
 					<span>
-						Lição <b>{number}</b>/{trail.positions.length}
+						Lição <b>{number}</b>/{visibleLength}
 					</span>
 				</header>
 				{point ? (

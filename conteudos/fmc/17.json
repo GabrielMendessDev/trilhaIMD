@@ -4,8 +4,8 @@
   "ponto": 17,
   "atividades": [
     {
-      "id": "fmc-v1-passo-17",
-      "titulo": "Construir recorrências e escolher as bases",
+      "id": "fmc-v2-passo-17",
+      "titulo": "Indução forte e casos que saltam",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Quantas sequências binárias de comprimento n não têm dois bits 1 consecutivos? Listar todas cresce rapidamente; classificar pelo começo da sequência conecta o problema a comprimentos menores."
+                "texto": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Modelar contagens e processos por recorrências com condições iniciais corretas."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Recursão, princípios de contagem e indução."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Construir recorrências e escolher as bases",
+            "titulo": "Indução forte e casos que saltam",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma relação de recorrência determina termos a partir de anteriores; condições iniciais selecionam uma sequência específica. Para contar sequências de bits sem 11, use a₀=1 para a sequência vazia e a₁=2 para 0 e 1. Para n≥2, aₙ=aₙ₋₁+aₙ₋₂: as sequências que começam por 0 correspondem a problemas de tamanho n−1; as que começam por 1 precisam começar por 10 e correspondem ao tamanho n−2. Uma recorrência precisa declarar domínio, índices e bases."
+                "texto": "Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Modelar contagens e processos por recorrências com condições iniciais corretas.",
+                "leitura": "Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "aₙ=aₙ₋₁+aₙ₋₂; a₀=1, a₁=2"
+                    "valor": "P(n₀), …, P(k) ⇒ P(k+1)"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Com a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂, quanto vale a₂?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "a₂=a₁+a₀=2+1.",
+            "enunciado": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.",
+            "exemplo": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? A primeira aplicação da regra precisa consultar dois valores já definidos.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "4."
+                "texto": "Apenas a última faixa."
               },
               {
                 "id": "b",
-                "texto": "3."
+                "texto": "Uma faixa par e uma faixa ímpar."
               },
               {
                 "id": "c",
-                "texto": "2."
+                "texto": "Duas faixas pares consecutivas na cadeia par."
               }
             ],
             "gabarito": "b"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Os dois casos do modelo são disjuntos e cobrem todas as sequências válidas. Remover o prefixo fixado produz uma bijeção com a família menor correspondente. As bases tratam os tamanhos nos quais a classificação por dois caracteres ainda não pode ser aplicada diretamente."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Na mesma sequência, quanto vale a₄?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "Os termos iniciais são 1,2,3,5,8.",
+            "enunciado": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A primeira aplicação da regra precisa consultar dois valores já definidos.",
+            "exemplo": "Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9? A hipótese forte cobre quaisquer tamanhos anteriores no domínio.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "8."
+                "texto": "Dois."
               },
               {
                 "id": "b",
-                "texto": "5."
+                "texto": "Um, sem condição adicional."
               },
               {
                 "id": "c",
-                "texto": "13."
+                "texto": "Nenhum, porque o computador evita casos pequenos."
               }
             ],
             "gabarito": "a"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Construir recorrências e escolher as bases",
-            "assunto": "Construir recorrências e escolher as bases",
+            "enunciado": "Exemplo guiado · Indução forte e casos que saltam",
+            "assunto": "Indução forte e casos que saltam",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Para sequências sem 11: a₀=1 e a₁=2. Calcule a₂=a₁+a₀=3."
+                    "texto": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Depois a₃=3+2=5 e a₄=5+3=8. As três sequências válidas de comprimento 2 são 00,01 e 10."
+                    "texto": "Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "O valor a₄=8 depende das bases 1 e 2. A mesma regra com bases diferentes produziria outra sequência; ela é relacionada a Fibonacci, mas os índices precisam ser ajustados."
+                    "texto": "Uma faixa par e uma faixa ímpar. — Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantas sequências de bits de comprimento zero existem?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "Há uma única maneira de não escolher posições; essa convenção é a base combinatória adequada.",
+            "enunciado": "Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A hipótese forte cobre quaisquer tamanhos anteriores no domínio.",
+            "exemplo": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Nenhuma."
+                "texto": "Ela exige que se use somente o caso 17."
               },
               {
                 "id": "b",
-                "texto": "Duas."
+                "texto": "Ela dispensa todos os casos anteriores."
               },
               {
                 "id": "c",
-                "texto": "Uma, a sequência vazia."
+                "texto": "Ela permite usar a fatoração de 9, que é um caso menor."
               }
             ],
             "gabarito": "c"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantas sequências de três bits não contêm 11?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "São 000,001,010,100 e 101.",
+            "enunciado": "O caso dizia: Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? A resposta é “Uma faixa par e uma faixa ímpar.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.",
+            "exemplo": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? A primeira aplicação da regra precisa consultar dois valores já definidos.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "8."
+                "texto": "A hipótese forte cobre quaisquer tamanhos anteriores no domínio."
               },
               {
                 "id": "b",
-                "texto": "5."
+                "texto": "Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias."
               },
               {
                 "id": "c",
-                "texto": "6."
+                "texto": "A primeira aplicação da regra precisa consultar dois valores já definidos."
               }
             ],
             "gabarito": "b"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "A sequência vazia conta como uma possibilidade quando contamos todas as sequências de comprimento zero. Usar a₀=0 neste problema altera todos os termos seguintes. Não reutilize bases de outro problema só porque a fórmula recursiva parece igual."
+                "texto": "Atalho que dá errado: Somar dois à etapa e testar apenas uma paridade como base."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Por que os casos “começa por 0” e “começa por 10” podem ser somados para n≥2?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "Toda sequência válida começa por 0 ou, se começa por 1, precisa ter 0 na segunda posição.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.",
+            "exemplo": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "São disjuntos e cobrem todas as sequências válidas."
+                "texto": "Explicar a decisão com os dados do enunciado."
               },
               {
                 "id": "b",
-                "texto": "Porque têm necessariamente a mesma quantidade."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "c",
-                "texto": "Porque toda sequência contém 10."
+                "texto": "Somar dois à etapa e testar apenas uma paridade como base."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "c"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Uma recorrência sem condições iniciais normalmente determina uma única sequência?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "A mesma regra pode gerar sequências diferentes a partir de valores iniciais distintos.",
+            "enunciado": "O caso dizia: Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? A resposta é “Dois.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A primeira aplicação da regra precisa consultar dois valores já definidos.",
+            "exemplo": "Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9? A hipótese forte cobre quaisquer tamanhos anteriores no domínio.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Sim, sempre."
+                "texto": "A primeira aplicação da regra precisa consultar dois valores já definidos."
               },
               {
                 "id": "b",
-                "texto": "Sim, se houver uma soma."
+                "texto": "Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias."
               },
               {
                 "id": "c",
-                "texto": "Não; as bases selecionam uma sequência entre várias."
+                "texto": "A hipótese forte cobre quaisquer tamanhos anteriores no domínio."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para modelar um processo, desenhe um caso pequeno, separe casos disjuntos e explique como cada um reduz o tamanho. Só depois escreva a recorrência e determine as bases."
+                "texto": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A primeira aplicação da regra precisa consultar dois valores já definidos."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Com b₀=3 e bₙ=bₙ₋₁+2 para n≥1, quanto vale b₃?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "A sequência começa 3,5,7,9.",
+            "enunciado": "O caso dizia: Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9? A resposta é “Ela permite usar a fatoração de 9, que é um caso menor.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A hipótese forte cobre quaisquer tamanhos anteriores no domínio.",
+            "exemplo": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "11."
+                "texto": "Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias."
               },
               {
                 "id": "b",
-                "texto": "9."
+                "texto": "A primeira aplicação da regra precisa consultar dois valores já definidos."
               },
               {
                 "id": "c",
-                "texto": "6."
+                "texto": "A hipótese forte cobre quaisquer tamanhos anteriores no domínio."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se T₀=0 e Tₙ=2Tₙ₋₁+1, quanto vale T₃?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "Os termos são 0,1,3,7.",
+            "enunciado": "Qual ferramenta resume a regra de “Indução forte e casos que saltam”?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.",
+            "exemplo": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? A primeira aplicação da regra precisa consultar dois valores já definidos.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "7."
+                "texto": "P(n₀), P(k) ⇒ P(k+1)"
               },
               {
                 "id": "b",
-                "texto": "8."
+                "texto": "P(n₀), …, P(k) ⇒ P(k+1)"
               },
               {
                 "id": "c",
-                "texto": "6."
+                "texto": "1 + ⋯ + n = n(n+1)/2"
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma relação de recorrência determina termos a partir de anteriores; condições iniciais selecionam uma sequência específica. Para contar sequências de bits sem 11, use a₀=1 para a sequência vazia e a₁=2 para 0 e 1. Para n≥2, aₙ=aₙ₋₁+aₙ₋₂: as sequências que começam por 0 correspondem a problemas de tamanho n−1; as que começam por 1 precisam começar por 10 e correspondem ao tamanho n−2. Uma recorrência precisa declarar domínio, índices e bases."
+                "texto": "Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §7.1. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: A hipótese forte cobre quaisquer tamanhos anteriores no domínio."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se a recorrência usa n−2, qual cuidado é necessário?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "O domínio dos índices faz parte da definição matemática.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar dois à etapa e testar apenas uma paridade como base.",
+            "exemplo": "Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9? A hipótese forte cobre quaisquer tamanhos anteriores no domínio.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Substituir sempre termos negativos por zero, sem aviso."
+                "texto": "Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir."
               },
               {
                 "id": "b",
-                "texto": "Ignorar o caso n=0."
+                "texto": "Somar dois à etapa e testar apenas uma paridade como base."
               },
               {
                 "id": "c",
-                "texto": "Declarar um início no qual esses índices façam sentido e fornecer as bases correspondentes."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual etapa deve vir antes de aplicar uma fórmula pronta de recorrência?",
-            "assunto": "Construir recorrências e escolher as bases",
-            "orientacao": "Retome a definição e as condições do problema. Modelar contagens e processos por recorrências com condições iniciais corretas.",
-            "explicacao": "Modelos semelhantes podem ter regras ou bases diferentes; o significado do termo orienta a conta.",
+            "enunciado": "O que permite a hipótese da indução forte?",
+            "assunto": "Indução forte e casos que saltam",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A força está na hipótese mais ampla, não em dispensar o início da cadeia.",
+            "exemplo": "Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? A primeira aplicação da regra precisa consultar dois valores já definidos.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Supor que todas as recorrências são Fibonacci."
+                "texto": "Ignorar as bases."
               },
               {
                 "id": "b",
-                "texto": "Definir o que o termo conta e justificar a decomposição do problema."
+                "texto": "Usar todos os casos anteriores desde a base até k."
               },
               {
                 "id": "c",
-                "texto": "Escolher bases por aparência."
+                "texto": "Usar a conclusão para k+1 sem prova."
               }
             ],
             "gabarito": "b"

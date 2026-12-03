@@ -25,10 +25,10 @@ for (const unit of [1, 2, 3])
 		try {
 			await db.$transaction([
 				db.$executeRaw`INSERT INTO "User" (id,name) VALUES (${id},'Teste visual')`,
-				db.$executeRaw`INSERT INTO "Session" (id,"sessionToken","userId",expires) VALUES (${randomUUID()},${token},${id},now()+interval '1 hour')`,
+				db.$executeRaw`INSERT INTO "Session" (id,"sessionToken","userId",expires) VALUES (${randomUUID()},${token},${id},timezone('UTC',now()+interval '1 hour'))`,
 				db.$executeRaw`INSERT INTO "MeExamAttempt" (id,"userId",unit,trail,questions) VALUES (${attempt},${id},${unit},'fmc',${JSON.stringify(questions)}::jsonb)`,
 			]);
-			await db.$executeRaw`INSERT INTO "LearningPointProgress" ("userId","pointId","completedAt") SELECT ${id},id,now() FROM "TrailPoint" WHERE "trailSlug"='fmc' AND number BETWEEN ${(unit - 1) * 6 + 1} AND ${unit * 6}`;
+			await db.$executeRaw`INSERT INTO "LearningPointProgress" ("userId","pointId","completedAt") SELECT ${id},id,now() FROM "TrailPoint" WHERE "trailSlug"='fmc' AND number BETWEEN ${(unit - 1) * 20 + 1} AND ${unit * 20}`;
 			browser = await openBrowser();
 			await browser.send("Network.setCookie", {
 				name: "authjs.session-token",
@@ -169,7 +169,7 @@ test("FMC: mapa com três unidades e leitor com exercícios no celular", async (
 	let browser;
 	try {
 		await db.$executeRaw`INSERT INTO "User" (id,name) VALUES (${id},'Teste do mapa')`;
-		await db.$executeRaw`INSERT INTO "Session" (id,"sessionToken","userId",expires) VALUES (${randomUUID()},${token},${id},now()+interval '1 hour')`;
+		await db.$executeRaw`INSERT INTO "Session" (id,"sessionToken","userId",expires) VALUES (${randomUUID()},${token},${id},timezone('UTC',now()+interval '1 hour'))`;
 		browser = await openBrowser();
 		await browser.send("Network.setCookie", {
 			name: "authjs.session-token",
@@ -199,8 +199,17 @@ test("FMC: mapa com três unidades e leitor com exercícios no celular", async (
 				"document.querySelector('a[href=\"/aprender/fmc/plano\"]')!==null",
 			),
 		);
+		assert.equal(
+			await browser.evaluate(
+				"document.querySelectorAll('[data-trail-node]').length",
+			),
+			60,
+		);
 		await browser.screenshot("fmc-mapa-celular");
-		await browser.go(`${origin}/aprender/fmc/1`, "Linguagem matemática");
+		await browser.go(
+			`${origin}/aprender/fmc/1`,
+			"Frases que podem ser verdadeiras ou falsas",
+		);
 		assert.ok(
 			await browser.evaluate(
 				"document.documentElement.scrollWidth<=window.innerWidth",
@@ -208,49 +217,42 @@ test("FMC: mapa com três unidades e leitor com exercícios no celular", async (
 		);
 		await browser.screenshot("fmc-aula-celular");
 		await browser.send("Page.navigate", {
-			url: `${origin}/materiais/fmc/leitor.html`,
+			url: `${origin}/materiais/fmc/leitor.html#passo-60-tela-3`,
 		});
 		await until(
 			() =>
 				browser.evaluate(
-					"document.querySelectorAll('main article').length===180",
+					"document.querySelector('#position')?.textContent.includes('Passo 60 de 60 · Tela 3 de 17')",
 				),
-			"180 exercícios no leitor",
+			"último ponto do leitor interativo",
 		);
 		assert.equal(
 			await browser.evaluate(
-				"document.querySelectorAll('main section').length",
+				"document.querySelectorAll('#unit option').length",
 			),
-			18,
+			3,
 		);
 		assert.equal(
 			await browser.evaluate(
-				"document.querySelectorAll('main article > ol > li').length",
+				"document.querySelectorAll('#step option').length",
 			),
-			540,
-		);
-		assert.equal(
-			await browser.evaluate(
-				"document.querySelectorAll('article details[open]').length",
-			),
-			0,
+			20,
 		);
 		assert.ok(
 			await browser.evaluate(
 				"document.documentElement.scrollWidth<=window.innerWidth",
 			),
 		);
-		await browser.evaluate(
-			"document.querySelector('#passo-18').scrollIntoView()",
-		);
 		await browser.screenshot("fmc-leitor-recorrencias-celular");
 		await browser.evaluate(
-			"document.querySelector('#passo-18 article summary').click()",
+			"document.querySelector('#screen input[value=a]').click(); document.querySelector('#screen form').requestSubmit()",
 		);
-		assert.ok(
-			await browser.evaluate(
-				"document.querySelector('#passo-18 article details').open",
-			),
+		await until(
+			() =>
+				browser.evaluate(
+					"document.querySelector('#screen .feedback')?.textContent.includes('Isso mesmo')",
+				),
+			"autocorreção do leitor",
 		);
 	} finally {
 		await browser?.close();

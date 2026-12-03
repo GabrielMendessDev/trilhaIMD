@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ActionButton } from "~/app/_components/action-button";
 import {
 	adminSession,
@@ -9,7 +10,7 @@ import {
 import { readAdminMetrics } from "~/server/admin-metrics";
 import { pruneAnalytics } from "~/server/analytics";
 import { leaveAdmin } from "./actions";
-import { AdminSetup } from "./admin-setup";
+import { AdminPassword, AdminSetup } from "./admin-setup";
 import { AdminSignIn } from "./admin-sign-in";
 import { DashboardMetrics } from "./metrics-sections";
 import styles from "./styles.module.css";
@@ -26,31 +27,32 @@ const date = (day: string) => day.split("-").reverse().join("/");
 export default async function AdminDashboard({
 	searchParams,
 }: {
-	searchParams: Promise<{ erro?: string }>;
+	searchParams: Promise<{ erro?: string; senha?: string }>;
 }) {
 	const credentials = await readAdminCredentials();
 	const session = await adminSession(credentials);
+	const { erro, senha } = await searchParams;
 	if (session !== "admin") {
-		const { erro } = await searchParams;
-		if (session === "setup")
-			return (
-				<AdminSetup
-					available={adminSetupAvailable()}
-					invalid={erro === "setup"}
-					requiresToken={adminSetupRequiresToken()}
-				/>
-			);
+		if (session === "setup") return <AdminSetup invalid={erro === "setup"} />;
 		return (
 			<AdminSignIn
-				available={credentials.mode !== "unavailable"}
+				available={
+					credentials.mode !== "unavailable" &&
+					(credentials.mode !== "setup" || adminSetupAvailable())
+				}
 				firstAccess={credentials.mode === "setup"}
 				invalid={erro === "1"}
+				requiresSetupToken={
+					credentials.mode === "setup" && adminSetupRequiresToken()
+				}
 				weakEnvironmentPassword={
 					credentials.mode === "setup" && credentials.weakEnvironmentPassword
 				}
 			/>
 		);
 	}
+	if (credentials.mode === "stored" && senha === "alterar")
+		return <AdminPassword invalid={erro === "senha"} />;
 
 	const data = await readAdminMetrics().catch((error: unknown) => {
 		console.error(
@@ -74,17 +76,25 @@ export default async function AdminDashboard({
 						</p>
 					)}
 				</div>
-				<form action={leaveAdmin}>
-					<ActionButton
-						busyLabel="Saindo…"
-						className="ui-button"
-						data-variant="secondary"
-						type="submit"
-					>
-						Sair do painel
-					</ActionButton>
-				</form>
+				<div className={styles.header}>
+					{credentials.mode === "stored" && (
+						<Link className="ui-link" href="/admin/dashboard?senha=alterar">
+							Alterar senha
+						</Link>
+					)}
+					<form action={leaveAdmin}>
+						<ActionButton
+							busyLabel="Saindo…"
+							className="ui-button"
+							data-variant="secondary"
+							type="submit"
+						>
+							Sair do painel
+						</ActionButton>
+					</form>
+				</div>
 			</header>
+			{senha === "alterada" && <p role="status">Senha alterada.</p>}
 			{!data ? (
 				<p className={styles.error} role="alert">
 					Não foi possível consultar as métricas. Confira a conexão com o banco

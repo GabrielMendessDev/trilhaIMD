@@ -4,8 +4,8 @@
   "ponto": 3,
   "atividades": [
     {
-      "id": "fmc-v1-passo-03",
-      "titulo": "Bits, sinais e aproximações",
+      "id": "fmc-v2-passo-03",
+      "titulo": "Hipótese, conclusão e contrapositiva",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma soma pode ser correta nos inteiros e não caber no registro disponível. O padrão 1111 pode significar quinze ou menos um, dependendo da interpretação combinada."
+                "texto": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Distinguir valor, largura, sinal e aproximação em representações computacionais."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Conversões entre base dois e base dez."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Bits, sinais e aproximações",
+            "titulo": "Hipótese, conclusão e contrapositiva",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Com n bits sem sinal, os inteiros vão de 0 a 2ⁿ−1. Em complemento de dois, vão de −2ⁿ⁻¹ a 2ⁿ⁻¹−1: o bit mais significativo tem peso negativo. Para obter o oposto, quando ele também cabe nessa faixa, inverta os bits e some 1, mantendo a largura. O menor valor negativo não possui oposto positivo representável com a mesma largura. Na parte fracionária binária, as posições pesam 1/2,1/4,1/8,…; uma fração reduzida tem expansão binária finita quando seu denominador é potência de dois. No formato binário32 normal, o valor é (−1)ˢ·(1+f)·2^(e−127), com 1 bit de sinal, 8 de expoente e 23 de fração. Expoentes extremos têm significados especiais e não usam essa fórmula normal."
+                "texto": "Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Distinguir valor, largura, sinal e aproximação em representações computacionais.",
+                "leitura": "Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "−2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹−1"
+                    "valor": "p ⇒ q ⇔ ¬q ⇒ ¬p"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a faixa sem sinal com oito bits?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "Há 256 padrões, numerados de 0 a 2⁸−1=255.",
+            "enunciado": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A regra dá uma condição suficiente, mas pode haver outras formas de autorização.",
+            "exemplo": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? O primeiro caso tem a hipótese verdadeira e a conclusão falsa.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "De 0 a 255."
+                "texto": "Não, visitante também pode ter autorização."
               },
               {
                 "id": "b",
-                "texto": "De 0 a 256."
+                "texto": "Sim, qualquer entrada prova que é sócia."
               },
               {
                 "id": "c",
-                "texto": "De −128 a 127."
+                "texto": "Sim, se o cartão for verde."
               }
             ],
             "gabarito": "a"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Os n bits oferecem 2ⁿ padrões. O complemento de dois atribui ao bit da esquerda o peso −2ⁿ⁻¹, distribuindo-os entre valores negativos e não negativos. Representar uma fração como inteiro dividido por 2ᵏ explica por que fatores diferentes de 2 no denominador impedem uma expansão binária finita."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a faixa em complemento de dois com oito bits?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "A faixa é de −2⁷ até 2⁷−1.",
+            "enunciado": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O primeiro caso tem a hipótese verdadeira e a conclusão falsa.",
+            "exemplo": "Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase? Negar a conclusão e a hipótese na ordem inversa preserva a implicação.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "De −127 a 128."
+                "texto": "Não exportado, com extensão .txt."
               },
               {
                 "id": "b",
-                "texto": "De 0 a 255."
+                "texto": "Exportado, com extensão .csv."
               },
               {
                 "id": "c",
-                "texto": "De −128 a 127."
+                "texto": "Exportado, com extensão .txt."
               }
             ],
             "gabarito": "c"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Bits, sinais e aproximações",
-            "assunto": "Bits, sinais e aproximações",
+            "enunciado": "Exemplo guiado · Hipótese, conclusão e contrapositiva",
+            "assunto": "Hipótese, conclusão e contrapositiva",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Para representar −5 em complemento de dois com oito bits, comece por 5=00000101₂."
+                    "texto": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Inverta: 11111010. Some 1: 11111011. Mantenha exatamente oito bits."
+                    "texto": "Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "Confira pelos pesos: −128+64+32+16+8+2+1=−5. Já 0,101₂ é a fração 1/2+1/8=0,625₁₀; valor e padrão de bits são conceitos diferentes."
+                    "texto": "Não, visitante também pode ter autorização. — A regra dá uma condição suficiente, mas pode haver outras formas de autorização."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto representa 1111 em complemento de dois com quatro bits?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "Os pesos dão −8+4+2+1=−1.",
+            "enunciado": "Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Negar a conclusão e a hipótese na ordem inversa preserva a implicação.",
+            "exemplo": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? A regra dá uma condição suficiente, mas pode haver outras formas de autorização.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "−7."
+                "texto": "Se não é de prata pura, não conduz eletricidade."
               },
               {
                 "id": "b",
-                "texto": "−1."
+                "texto": "Se não conduz eletricidade, não é de prata pura."
               },
               {
                 "id": "c",
-                "texto": "15."
+                "texto": "Se conduz eletricidade, é de prata pura."
               }
             ],
             "gabarito": "b"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual padrão de oito bits representa −5 em complemento de dois?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "Inverta 00000101 e some 1: 11111011.",
+            "enunciado": "O caso dizia: Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? A resposta é “Não, visitante também pode ter autorização.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A regra dá uma condição suficiente, mas pode haver outras formas de autorização.",
+            "exemplo": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? O primeiro caso tem a hipótese verdadeira e a conclusão falsa.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "11111011."
+                "texto": "A regra dá uma condição suficiente, mas pode haver outras formas de autorização."
               },
               {
                 "id": "b",
-                "texto": "10000101."
+                "texto": "O primeiro caso tem a hipótese verdadeira e a conclusão falsa."
               },
               {
                 "id": "c",
-                "texto": "11111010."
+                "texto": "Negar a conclusão e a hipótese na ordem inversa preserva a implicação."
               }
             ],
             "gabarito": "a"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Em complemento de dois com oito bits, 127+1 não cabe como inteiro positivo: há overflow. A largura e a convenção de sinal precisam estar declaradas. Não confunda 23 bits de fração armazenados com os 24 bits de precisão dos números normais em binário32, que incluem o 1 implícito."
+                "texto": "Atalho que dá errado: Concluir que q implica p a partir de p implica q."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale 0,101₂?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "As posições 1 e 3 após a vírgula contribuem 1/2+1/8=5/8.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.",
+            "exemplo": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? A regra dá uma condição suficiente, mas pode haver outras formas de autorização.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "0,101₁₀."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "b",
-                "texto": "0,75₁₀."
+                "texto": "Concluir que q implica p a partir de p implica q."
               },
               {
                 "id": "c",
-                "texto": "0,625₁₀."
+                "texto": "Explicar a decisão com os dados do enunciado."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "b"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual fração tem expansão binária finita?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "Em forma reduzida, o denominador 8 é potência de dois. Os outros têm fatores 5 ou 3.",
+            "enunciado": "O caso dizia: Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? A resposta é “Exportado, com extensão .txt.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O primeiro caso tem a hipótese verdadeira e a conclusão falsa.",
+            "exemplo": "Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase? Negar a conclusão e a hipótese na ordem inversa preserva a implicação.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1/3."
+                "texto": "A regra dá uma condição suficiente, mas pode haver outras formas de autorização."
               },
               {
                 "id": "b",
-                "texto": "3/8."
+                "texto": "Negar a conclusão e a hipótese na ordem inversa preserva a implicação."
               },
               {
                 "id": "c",
-                "texto": "1/10."
+                "texto": "O primeiro caso tem a hipótese verdadeira e a conclusão falsa."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Antes de interpretar um arquivo, registre largura, sinal e formato. Em cálculos aproximados, diferencie o número real desejado do valor efetivamente armazenado; arredondamentos podem se acumular."
+                "texto": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O primeiro caso tem a hipótese verdadeira e a conclusão falsa."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "O que acontece com a soma inteira 127+1 em complemento de dois de oito bits?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "Nos inteiros a soma é 128, mas esse valor está fora da faixa. O padrão truncado não altera a soma matemática.",
+            "enunciado": "O caso dizia: Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase? A resposta é “Se não conduz eletricidade, não é de prata pura.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Negar a conclusão e a hipótese na ordem inversa preserva a implicação.",
+            "exemplo": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? A regra dá uma condição suficiente, mas pode haver outras formas de autorização.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "O resultado inteiro positivo não cabe: ocorre overflow."
+                "texto": "O primeiro caso tem a hipótese verdadeira e a conclusão falsa."
               },
               {
                 "id": "b",
-                "texto": "O resultado 128 é representável nesse formato."
+                "texto": "Negar a conclusão e a hipótese na ordem inversa preserva a implicação."
               },
               {
                 "id": "c",
-                "texto": "O resultado matemático é −128."
+                "texto": "A regra dá uma condição suficiente, mas pode haver outras formas de autorização."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantos padrões existem com quatro bits?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "Cada uma das quatro posições tem duas escolhas: 2⁴=16.",
+            "enunciado": "Qual ferramenta resume a regra de “Hipótese, conclusão e contrapositiva”?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.",
+            "exemplo": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? O primeiro caso tem a hipótese verdadeira e a conclusão falsa.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "15."
+                "texto": "p ⇒ q ⇔ ¬q ⇒ ¬p"
               },
               {
                 "id": "b",
-                "texto": "4."
+                "texto": "a ∈ A; A ⊆ B"
               },
               {
                 "id": "c",
-                "texto": "16."
+                "texto": "V ou F"
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Com n bits sem sinal, os inteiros vão de 0 a 2ⁿ−1. Em complemento de dois, vão de −2ⁿ⁻¹ a 2ⁿ⁻¹−1: o bit mais significativo tem peso negativo. Para obter o oposto, quando ele também cabe nessa faixa, inverta os bits e some 1, mantendo a largura. O menor valor negativo não possui oposto positivo representável com a mesma largura. Na parte fracionária binária, as posições pesam 1/2,1/4,1/8,…; uma fração reduzida tem expansão binária finita quando seu denominador é potência de dois. No formato binário32 normal, o valor é (−1)ˢ·(1+f)·2^(e−127), com 1 bit de sinal, 8 de expoente e 23 de fração. Expoentes extremos têm significados especiais e não usam essa fórmula normal."
+                "texto": "Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: Negar a conclusão e a hipótese na ordem inversa preserva a implicação."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Como se distribuem os bits de um binário32 IEEE 754?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "O formato possui três campos; para números normais, há ainda um 1 inicial implícito na significanda.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Concluir que q implica p a partir de p implica q.",
+            "exemplo": "Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase? Negar a conclusão e a hipótese na ordem inversa preserva a implicação.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "8 de sinal, 1 de expoente e 23 de fração."
+                "texto": "Concluir que q implica p a partir de p implica q."
               },
               {
                 "id": "b",
-                "texto": "1 de sinal, 8 de expoente e 23 de fração."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "c",
-                "texto": "1 de sinal, 7 de expoente e 24 de fração."
+                "texto": "Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Em um número normal binário32, s=0, e=128 e f=0 representam qual valor?",
-            "assunto": "Bits, sinais e aproximações",
-            "orientacao": "Retome a definição e as condições do problema. Distinguir valor, largura, sinal e aproximação em representações computacionais.",
-            "explicacao": "A fórmula dá (+1)·1·2^(128−127)=2. Ela pressupõe expoente normal, diferente de 0 e 255.",
+            "enunciado": "Qual é a contrapositiva de p⇒q?",
+            "assunto": "Hipótese, conclusão e contrapositiva",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A contrapositiva nega e troca hipótese e conclusão, preservando a equivalência lógica.",
+            "exemplo": "Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? O primeiro caso tem a hipótese verdadeira e a conclusão falsa.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "2."
+                "texto": "¬q⇒¬p."
               },
               {
                 "id": "b",
-                "texto": "128."
+                "texto": "q⇒p."
               },
               {
                 "id": "c",
-                "texto": "1."
+                "texto": "¬p⇒¬q."
               }
             ],
             "gabarito": "a"

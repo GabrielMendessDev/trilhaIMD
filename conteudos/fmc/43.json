@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 43,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-43",
+      "titulo": "Senhas didáticas, repetição e espaços de escolha",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Senhas didáticas, repetição e espaços de escolha",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "com repetição: a^n para n posições de a símbolos"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Cada posição oferece duas escolhas, então 2·2·2 = 8.",
+            "exemplo": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? Há três opções para a primeira posição e duas para a segunda.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "3"
+              },
+              {
+                "id": "c",
+                "texto": "8"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Há três opções para a primeira posição e duas para a segunda.",
+            "exemplo": "Os números 012 e 120 contam como o mesmo código de três dígitos? O código registra uma sequência, e a ordem faz parte do resultado.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3"
+              },
+              {
+                "id": "b",
+                "texto": "6"
+              },
+              {
+                "id": "c",
+                "texto": "9"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Senhas didáticas, repetição e espaços de escolha",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "8 — Cada posição oferece duas escolhas, então 2·2·2 = 8."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Os números 012 e 120 contam como o mesmo código de três dígitos?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O código registra uma sequência, e a ordem faz parte do resultado.",
+            "exemplo": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? Cada posição oferece duas escolhas, então 2·2·2 = 8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Não, os símbolos aparecem em posições diferentes."
+              },
+              {
+                "id": "b",
+                "texto": "Sim, porque contêm os mesmos dígitos."
+              },
+              {
+                "id": "c",
+                "texto": "Sim, porque ambos têm comprimento três."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? A resposta é “8”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada posição oferece duas escolhas, então 2·2·2 = 8.",
+            "exemplo": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? Há três opções para a primeira posição e duas para a segunda.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Há três opções para a primeira posição e duas para a segunda."
+              },
+              {
+                "id": "b",
+                "texto": "O código registra uma sequência, e a ordem faz parte do resultado."
+              },
+              {
+                "id": "c",
+                "texto": "Cada posição oferece duas escolhas, então 2·2·2 = 8."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar o mesmo número de opções em todas as posições quando a repetição está proibida."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.",
+            "exemplo": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? Cada posição oferece duas escolhas, então 2·2·2 = 8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usar o mesmo número de opções em todas as posições quando a repetição está proibida."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Há três opções para a primeira posição e duas para a segunda.",
+            "exemplo": "Os números 012 e 120 contam como o mesmo código de três dígitos? O código registra uma sequência, e a ordem faz parte do resultado.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O código registra uma sequência, e a ordem faz parte do resultado."
+              },
+              {
+                "id": "b",
+                "texto": "Há três opções para a primeira posição e duas para a segunda."
+              },
+              {
+                "id": "c",
+                "texto": "Cada posição oferece duas escolhas, então 2·2·2 = 8."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Há três opções para a primeira posição e duas para a segunda."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Os números 012 e 120 contam como o mesmo código de três dígitos? A resposta é “Não, os símbolos aparecem em posições diferentes.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O código registra uma sequência, e a ordem faz parte do resultado.",
+            "exemplo": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? Cada posição oferece duas escolhas, então 2·2·2 = 8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O código registra uma sequência, e a ordem faz parte do resultado."
+              },
+              {
+                "id": "b",
+                "texto": "Cada posição oferece duas escolhas, então 2·2·2 = 8."
+              },
+              {
+                "id": "c",
+                "texto": "Há três opções para a primeira posição e duas para a segunda."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Senhas didáticas, repetição e espaços de escolha”?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.",
+            "exemplo": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? Há três opções para a primeira posição e duas para a segunda.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "total = a·b"
+              },
+              {
+                "id": "b",
+                "texto": "opções disjuntas: total = a + b"
+              },
+              {
+                "id": "c",
+                "texto": "com repetição: a^n para n posições de a símbolos"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O código registra uma sequência, e a ordem faz parte do resultado."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §5.1. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar o mesmo número de opções em todas as posições quando a repetição está proibida.",
+            "exemplo": "Os números 012 e 120 contam como o mesmo código de três dígitos? O código registra uma sequência, e a ordem faz parte do resultado.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes."
+              },
+              {
+                "id": "c",
+                "texto": "Usar o mesmo número de opções em todas as posições quando a repetição está proibida."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se as duas letras desse código forem distintas, quantos códigos restam?",
+            "assunto": "Senhas didáticas, repetição e espaços de escolha",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A segunda letra tem três opções, portanto 4·3·10=120.",
+            "exemplo": "Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? Há três opções para a primeira posição e duas para a segunda.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "160."
+              },
+              {
+                "id": "b",
+                "texto": "80."
+              },
+              {
+                "id": "c",
+                "texto": "120."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

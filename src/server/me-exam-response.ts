@@ -1,11 +1,14 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
-import { elementarCurriculum } from "~/domain/elementar-curriculum";
-import { fmcCurriculum } from "~/domain/fmc-curriculum";
 import { type ExamTrail, type ExamUnit, examPath } from "~/domain/me-exams";
 import { auth } from "~/server/auth";
 import { db } from "~/server/db";
-import { canTakeExam, type ExamRow, readExam } from "~/server/me-exam";
+import {
+	canTakeExam,
+	type ExamRow,
+	examUnitBounds,
+	readExam,
+} from "~/server/me-exam";
 import { examScore, getExamDefinition } from "~/server/me-exam-bank.mjs";
 
 export async function submitExam(
@@ -14,24 +17,24 @@ export async function submitExam(
 	trail: ExamTrail = "elementar",
 ) {
 	const base = examPath(unit, trail);
-	const config = (
-		trail === "fmc" ? fmcCurriculum : elementarCurriculum
-	).unidades.find((u) => u.unidade === unit);
-	if (!config) return new NextResponse(null, { status: 404 });
 	const url = new URL(request.url);
-	if (request.headers.get("origin") !== url.origin)
+	const host = request.headers.get("host");
+	const origin = `${url.protocol}//${host}`;
+	if (!host || request.headers.get("origin") !== origin)
 		return new NextResponse(null, { status: 403 });
 	const user = (await auth())?.user;
 	if (!user) return new NextResponse(null, { status: 401 });
-	if (!(await canTakeExam(user.id, unit, trail)))
+	if (!(await canTakeExam(user.id, unit, trail))) {
+		const config = await examUnitBounds(unit, trail);
 		return new NextResponse(
 			`Conclua as etapas ${config.inicio} a ${config.fim} da Unidade ${unit} para acessar a prova.`,
 			{ status: 403 },
 		);
+	}
 	const form = await request.formData();
 	const action = form.get("action");
 	const go = (query: string) =>
-		NextResponse.redirect(new URL(base + query, url), 303);
+		NextResponse.redirect(new URL(base + query, origin), 303);
 	if (action === "start") {
 		const id = randomUUID();
 		const { questions, version } = getExamDefinition(unit, trail);

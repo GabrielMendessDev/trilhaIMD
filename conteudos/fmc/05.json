@@ -4,8 +4,8 @@
   "ponto": 5,
   "atividades": [
     {
-      "id": "fmc-v1-passo-05",
-      "titulo": "Indução: construir a ponte entre os casos",
+      "id": "fmc-v2-passo-05",
+      "titulo": "Conjuntos, elementos e cartões de acesso",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma escada infinita não é percorrida só por saber passar de um degrau ao próximo. Também precisamos alcançar o primeiro degrau. A indução formaliza essas duas tarefas."
+                "texto": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Demonstrações e manipulação de somas e potências."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Indução: construir a ponte entre os casos",
+            "titulo": "Conjuntos, elementos e cartões de acesso",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para provar P(n) para todo n≥n₀, demonstramos P(n₀) e, para k arbitrário com k≥n₀, provamos P(k)⇒P(k+1). A hipótese indutiva é uma suposição local usada para construir essa implicação, não a conclusão de que todos os casos já valem. Na indução forte, podemos usar os casos de n₀ até k; precisamos estabelecer todas as bases exigidas pelo passo. O princípio da boa ordenação afirma que todo subconjunto não vazio de ℕ tem menor elemento."
+                "texto": "O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
+                "leitura": "O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "P(n₀) e ∀k≥n₀: P(k)⇒P(k+1)"
+                    "valor": "a ∈ A; A ⊆ B"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Para provar P(n) para n≥1 por indução, qual é uma base adequada?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "A base precisa iniciar a cadeia no primeiro valor do domínio considerado.",
+            "enunciado": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A chave é o objeto examinado, e A é o conjunto de itens.",
+            "exemplo": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? A única permissão de A está em B, mas editar não está em A.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Supor que P(n) vale para todo n."
+                "texto": "A ∈ chave"
               },
               {
                 "id": "b",
-                "texto": "Demonstrar P(1)."
+                "texto": "chave ∈ A"
               },
               {
                 "id": "c",
-                "texto": "Demonstrar apenas P(100)."
+                "texto": "chave ⊆ A"
               }
             ],
             "gabarito": "b"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Se houvesse uma primeira falha após uma base válida, o caso anterior seria verdadeiro e o passo de indução impediria essa falha. Essa ideia do menor contraexemplo explica por que os dois componentes da prova são necessários."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a hipótese no passo usual de indução?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "A hipótese local permite demonstrar a implicação P(k)⇒P(k+1).",
+            "enunciado": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A única permissão de A está em B, mas editar não está em A.",
+            "exemplo": "Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois? A interseção retém somente os itens compartilhados.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "P(k), para um k arbitrário no domínio."
+                "texto": "A ⊆ B"
               },
               {
                 "id": "b",
-                "texto": "P(k+1), que já é o objetivo."
+                "texto": "B ⊆ A"
               },
               {
                 "id": "c",
-                "texto": "P(1) para qualquer k."
+                "texto": "A = B"
               }
             ],
             "gabarito": "a"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Indução: construir a ponte entre os casos",
-            "assunto": "Indução: construir a ponte entre os casos",
+            "enunciado": "Exemplo guiado · Conjuntos, elementos e cartões de acesso",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Provar 1+2+⋯+n=n(n+1)/2 para n≥1. Base: em n=1, ambos os lados valem 1."
+                    "texto": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Suponha 1+⋯+k=k(k+1)/2. Ao somar k+1, obtemos k(k+1)/2+(k+1)=(k+1)(k+2)/2."
+                    "texto": "O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "A expressão final é exatamente a fórmula para k+1. A base e a passagem foram justificadas; a igualdade vale para todo n≥1."
+                    "texto": "chave ∈ A — A chave é o objeto examinado, e A é o conjunto de itens."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se Sₖ=k(k+1)/2, quanto vale Sₖ+(k+1)?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "Coloque k+1 em evidência: (k+1)(k/2+1).",
+            "enunciado": "Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A interseção retém somente os itens compartilhados.",
+            "exemplo": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? A chave é o objeto examinado, e A é o conjunto de itens.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "k(k+2)/2."
+                "texto": "{a, c}"
               },
               {
                 "id": "b",
-                "texto": "(k+1)²/2."
+                "texto": "{a, b, c}"
               },
               {
                 "id": "c",
-                "texto": "(k+1)(k+2)/2."
+                "texto": "{b}"
               }
             ],
             "gabarito": "c"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a soma dos primeiros cinco inteiros positivos?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "A fórmula n(n+1)/2 dá 5·6/2=15.",
+            "enunciado": "O caso dizia: Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? A resposta é “chave ∈ A”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A chave é o objeto examinado, e A é o conjunto de itens.",
+            "exemplo": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? A única permissão de A está em B, mas editar não está em A.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "25."
+                "texto": "A interseção retém somente os itens compartilhados."
               },
               {
                 "id": "b",
-                "texto": "15."
+                "texto": "A chave é o objeto examinado, e A é o conjunto de itens."
               },
               {
                 "id": "c",
-                "texto": "10."
+                "texto": "A única permissão de A está em B, mas editar não está em A."
               }
             ],
             "gabarito": "b"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Substituir k+1 nos dois lados da igualdade que se deseja provar não é uma demonstração. É preciso partir da hipótese P(k) e construir P(k+1). Também verifique onde o passo realmente funciona: uma passagem válida só para k≥2 não conecta, sozinha, a base n=1 ao caso n=2."
+                "texto": "Atalho que dá errado: Confundir um elemento com um conjunto que contém apenas esse elemento."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a soma dos primeiros quatro números ímpares positivos?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "1+3+5+7=16, exemplo da identidade cuja soma é n².",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.",
+            "exemplo": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? A chave é o objeto examinado, e A é o conjunto de itens.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "16."
+                "texto": "Explicar a decisão com os dados do enunciado."
               },
               {
                 "id": "b",
-                "texto": "15."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "c",
-                "texto": "8."
+                "texto": "Confundir um elemento com um conjunto que contém apenas esse elemento."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "c"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se a passagem é válida somente para k≥2, uma base P(1) basta automaticamente?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "O passo não cobre k=1; é preciso demonstrar os casos iniciais necessários.",
+            "enunciado": "O caso dizia: Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? A resposta é “A ⊆ B”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A única permissão de A está em B, mas editar não está em A.",
+            "exemplo": "Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois? A interseção retém somente os itens compartilhados.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Sim; qualquer base serve."
+                "texto": "A única permissão de A está em B, mas editar não está em A."
               },
               {
                 "id": "b",
-                "texto": "Sim; não é necessário verificar P(2)."
+                "texto": "A chave é o objeto examinado, e A é o conjunto de itens."
               },
               {
                 "id": "c",
-                "texto": "Não; falta justificar a ligação até os casos cobertos pelo passo."
+                "texto": "A interseção retém somente os itens compartilhados."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Ao provar propriedades de laços ou de estruturas recursivas, procure o caso mínimo e a regra que leva de casos já resolvidos ao seguinte. Condições iniciais não são um detalhe dispensável."
+                "texto": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A única permissão de A está em B, mas editar não está em A."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "O que permite a hipótese da indução forte?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "A força está na hipótese mais ampla, não em dispensar o início da cadeia.",
+            "enunciado": "O caso dizia: Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois? A resposta é “{b}”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A interseção retém somente os itens compartilhados.",
+            "exemplo": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? A chave é o objeto examinado, e A é o conjunto de itens.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Ignorar as bases."
+                "texto": "A chave é o objeto examinado, e A é o conjunto de itens."
               },
               {
                 "id": "b",
-                "texto": "Usar todos os casos anteriores desde a base até k."
+                "texto": "A única permissão de A está em B, mas editar não está em A."
               },
               {
                 "id": "c",
-                "texto": "Usar a conclusão para k+1 sem prova."
+                "texto": "A interseção retém somente os itens compartilhados."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual afirmação corresponde à boa ordenação de ℕ?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "O conjunto precisa ser não vazio e estar contido nos naturais.",
+            "enunciado": "Qual ferramenta resume a regra de “Conjuntos, elementos e cartões de acesso”?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.",
+            "exemplo": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? A única permissão de A está em B, mas editar não está em A.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Todo subconjunto não vazio de ℕ tem menor elemento."
+                "texto": "p ⇒ q ⇔ ¬q ⇒ ¬p"
               },
               {
                 "id": "b",
-                "texto": "Todo subconjunto de ℤ tem menor elemento."
+                "texto": "a ∈ A; A ⊆ B"
               },
               {
                 "id": "c",
-                "texto": "Todo subconjunto de ℕ tem maior elemento."
+                "texto": "¬p, p ∧ q, p ∨ q"
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para provar P(n) para todo n≥n₀, demonstramos P(n₀) e, para k arbitrário com k≥n₀, provamos P(k)⇒P(k+1). A hipótese indutiva é uma suposição local usada para construir essa implicação, não a conclusão de que todos os casos já valem. Na indução forte, podemos usar os casos de n₀ até k; precisamos estabelecer todas as bases exigidas pelo passo. O princípio da boa ordenação afirma que todo subconjunto não vazio de ℕ tem menor elemento."
+                "texto": "O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: A interseção retém somente os itens compartilhados."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Na prova de 2ⁿ≥n+1 para n≥0, a base n=0 é verdadeira?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "A potência 2⁰ vale 1 e o lado direito também vale 1.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Confundir um elemento com um conjunto que contém apenas esse elemento.",
+            "exemplo": "Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois? A interseção retém somente os itens compartilhados.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Não: 0≥1."
+                "texto": "O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro."
               },
               {
                 "id": "b",
-                "texto": "Não existe 2⁰."
+                "texto": "Confundir um elemento com um conjunto que contém apenas esse elemento."
               },
               {
                 "id": "c",
-                "texto": "Sim: 1≥1."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "O que caracteriza uma prova completa por indução?",
-            "assunto": "Indução: construir a ponte entre os casos",
-            "orientacao": "Retome a definição e as condições do problema. Identificar caso inicial, hipótese e passo indutivo, respeitando o domínio.",
-            "explicacao": "Os dois componentes conectam o primeiro caso a toda a cadeia de naturais.",
+            "enunciado": "Para A={1,2} e B={1,2,3}, qual relação vale?",
+            "assunto": "Conjuntos, elementos e cartões de acesso",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada elemento de A pertence a B; 3 impede a inclusão na direção contrária.",
+            "exemplo": "Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? A única permissão de A está em B, mas editar não está em A.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Apenas escrever a fórmula para k+1."
+                "texto": "A=B."
               },
               {
                 "id": "b",
-                "texto": "Base válida e passo válido para todo k exigido."
+                "texto": "A⊆B."
               },
               {
                 "id": "c",
-                "texto": "Muitos exemplos sem passo geral."
+                "texto": "B⊆A."
               }
             ],
             "gabarito": "b"

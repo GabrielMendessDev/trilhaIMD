@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 24,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-24",
+      "titulo": "MDC: a maior medida que cabe nos dois",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "MDC: a maior medida que cabe nos dois",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "d ∣ a e d ∣ b, com d máximo"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.",
+            "exemplo": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6 cm"
+              },
+              {
+                "id": "b",
+                "texto": "9 cm"
+              },
+              {
+                "id": "c",
+                "texto": "12 cm"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.",
+            "exemplo": "Qual é o MDC de 15 e 25? Os divisores comuns são um e cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7"
+              },
+              {
+                "id": "b",
+                "texto": "21"
+              },
+              {
+                "id": "c",
+                "texto": "14"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · MDC: a maior medida que cabe nos dois",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "6 cm — Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o MDC de 15 e 25?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os divisores comuns são um e cinco.",
+            "exemplo": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "75"
+              },
+              {
+                "id": "b",
+                "texto": "5"
+              },
+              {
+                "id": "c",
+                "texto": "10"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? A resposta é “6 cm”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.",
+            "exemplo": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas."
+              },
+              {
+                "id": "b",
+                "texto": "Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC."
+              },
+              {
+                "id": "c",
+                "texto": "Os divisores comuns são um e cinco."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Somar os números e escolher o maior divisor da soma."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.",
+            "exemplo": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Somar os números e escolher o maior divisor da soma."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? A resposta é “14”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.",
+            "exemplo": "Qual é o MDC de 15 e 25? Os divisores comuns são um e cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas."
+              },
+              {
+                "id": "b",
+                "texto": "Os divisores comuns são um e cinco."
+              },
+              {
+                "id": "c",
+                "texto": "Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual é o MDC de 15 e 25? A resposta é “5”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os divisores comuns são um e cinco.",
+            "exemplo": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC."
+              },
+              {
+                "id": "b",
+                "texto": "Os divisores comuns são um e cinco."
+              },
+              {
+                "id": "c",
+                "texto": "Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “MDC: a maior medida que cabe nos dois”?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.",
+            "exemplo": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "d ∣ a e d ∣ b, com d máximo"
+              },
+              {
+                "id": "b",
+                "texto": "mmc(a,b) = ab/mdc(a,b), para a,b positivos"
+              },
+              {
+                "id": "c",
+                "texto": "mdc(a,b) = mdc(b,a mod b)"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Os divisores comuns são um e cinco."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar os números e escolher o maior divisor da soma.",
+            "exemplo": "Qual é o MDC de 15 e 25? Os divisores comuns são um e cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Somar os números e escolher o maior divisor da soma."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual par é coprimo?",
+            "assunto": "MDC: a maior medida que cabe nos dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "14=2·7 e 25=5² não têm fator primo comum.",
+            "exemplo": "Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "14 e 25."
+              },
+              {
+                "id": "b",
+                "texto": "14 e 21."
+              },
+              {
+                "id": "c",
+                "texto": "25 e 35."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

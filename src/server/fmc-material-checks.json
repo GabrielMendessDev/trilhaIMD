@@ -1,324 +1,1080 @@
 [
 	{
-		"prompt": "Qual frase é uma proposição determinada?",
+		"prompt": "O mural da biblioteca tem três recados. Qual deles é uma proposição?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "2+3=5."
+				"texto": "A biblioteca está aberta?"
 			},
 			{
 				"id": "b",
-				"texto": "Qual é seu nome?"
+				"texto": "Abra a biblioteca!"
 			},
 			{
 				"id": "c",
-				"texto": "x>3, sem domínio ou valor de x."
+				"texto": "A biblioteca abre às oito."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Só se jogar fora o convite."
+			},
+			{
+				"id": "b",
+				"texto": "Sim."
+			},
+			{
+				"id": "c",
+				"texto": "Não, porque tem os dois."
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Não, visitante também pode ter autorização."
+			},
+			{
+				"id": "b",
+				"texto": "Sim, qualquer entrada prova que é sócia."
+			},
+			{
+				"id": "c",
+				"texto": "Sim, se o cartão for verde."
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Quanto vale 1011₂ em decimal?",
+		"prompt": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "11."
+				"texto": "A afirmação é verdadeira se os outros confirmaram."
 			},
 			{
 				"id": "b",
-				"texto": "13."
+				"texto": "A afirmação ainda é verdadeira porque ninguém recusou."
 			},
 			{
 				"id": "c",
-				"texto": "1011."
+				"texto": "A afirmação é falsa."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "A ∈ chave"
+			},
+			{
+				"id": "b",
+				"texto": "chave ∈ A"
+			},
+			{
+				"id": "c",
+				"texto": "chave ⊆ A"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "5"
+			},
+			{
+				"id": "b",
+				"texto": "6"
+			},
+			{
+				"id": "c",
+				"texto": "101"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Qual é a faixa sem sinal com oito bits?",
+		"prompt": "Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "De 0 a 255."
+				"texto": "1011₂"
 			},
 			{
 				"id": "b",
-				"texto": "De 0 a 256."
+				"texto": "1110₂"
 			},
 			{
 				"id": "c",
-				"texto": "De −128 a 127."
+				"texto": "1101₂"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "14"
+			},
+			{
+				"id": "b",
+				"texto": "15"
+			},
+			{
+				"id": "c",
+				"texto": "16"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "8"
+			},
+			{
+				"id": "b",
+				"texto": "6"
+			},
+			{
+				"id": "c",
+				"texto": "7"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Qual é a definição de inteiro par?",
+		"prompt": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "n=2k para algum k∈ℤ."
+				"texto": "−7"
 			},
 			{
 				"id": "b",
-				"texto": "n=2k+1 para algum k∈ℤ."
+				"texto": "15"
 			},
 			{
 				"id": "c",
-				"texto": "n>0."
+				"texto": "−1"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "0,110₂"
+			},
+			{
+				"id": "b",
+				"texto": "0,101₂"
+			},
+			{
+				"id": "c",
+				"texto": "0,011₂"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "2a + 2b = 2(a + b)."
+			},
+			{
+				"id": "b",
+				"texto": "2a + 2b = a + b."
+			},
+			{
+				"id": "c",
+				"texto": "Basta testar 4 + 6."
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Para provar P(n) para n≥1 por indução, qual é uma base adequada?",
+		"prompt": "Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "Demonstrar P(1)."
+				"texto": "Se o total é par, o lote sempre já foi embalado."
 			},
 			{
 				"id": "b",
-				"texto": "Demonstrar apenas P(100)."
+				"texto": "Se o lote não fecha em pares, o total é par."
 			},
 			{
 				"id": "c",
-				"texto": "Supor que P(n) vale para todo n."
+				"texto": "Se o total é ímpar, o lote não fecha em pares."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Basta tentar duas organizações diferentes."
+			},
+			{
+				"id": "b",
+				"texto": "Se houvesse k duplas, 7 = 2k, o que é impossível para k inteiro."
+			},
+			{
+				"id": "c",
+				"texto": "Basta dizer que sete é uma quantidade pequena."
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Acender a primeira lâmpada."
+			},
+			{
+				"id": "b",
+				"texto": "Acender apenas a última."
+			},
+			{
+				"id": "c",
+				"texto": "Demonstrar só que uma lâmpada pode acender outra."
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Quanto vale 0! na definição usual?",
+		"prompt": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "1."
+				"texto": "10"
 			},
 			{
 				"id": "b",
-				"texto": "0."
+				"texto": "25"
 			},
 			{
 				"id": "c",
-				"texto": "Não é definido."
+				"texto": "15"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Apenas a última faixa."
+			},
+			{
+				"id": "b",
+				"texto": "Uma faixa par e uma faixa ímpar."
+			},
+			{
+				"id": "c",
+				"texto": "Duas faixas pares consecutivas na cadeia par."
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "A pilha vazia tem zero fichas."
+			},
+			{
+				"id": "b",
+				"texto": "A pilha sempre começa com uma ficha."
+			},
+			{
+				"id": "c",
+				"texto": "Retirar todas as fichas sem registrar o total."
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "A afirmação 4∣28 é verdadeira?",
+		"prompt": "Quatro cartões diferentes serão enfileirados. Qual é 4!?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "Sim, pois 28=4·7."
+				"texto": "16"
 			},
 			{
 				"id": "b",
-				"texto": "Não, pois 4<28."
+				"texto": "10"
 			},
 			{
 				"id": "c",
-				"texto": "Sim, pois 4=28·7."
+				"texto": "24"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "16"
+			},
+			{
+				"id": "b",
+				"texto": "8"
+			},
+			{
+				"id": "c",
+				"texto": "6"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "4"
+			},
+			{
+				"id": "b",
+				"texto": "3"
+			},
+			{
+				"id": "c",
+				"texto": "6"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Quanto vale mdc(48,18)?",
+		"prompt": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "6."
+				"texto": "5 completos e 13 avulsas."
 			},
 			{
 				"id": "b",
-				"texto": "12."
+				"texto": "7 completos e 3 avulsas."
 			},
 			{
 				"id": "c",
-				"texto": "3."
+				"texto": "6 completos e 5 avulsas."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "3"
+			},
+			{
+				"id": "b",
+				"texto": "9"
+			},
+			{
+				"id": "c",
+				"texto": "−3"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "6 cm"
+			},
+			{
+				"id": "b",
+				"texto": "9 cm"
+			},
+			{
+				"id": "c",
+				"texto": "12 cm"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Qual número é primo?",
+		"prompt": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "29."
+				"texto": "30 minutos."
 			},
 			{
 				"id": "b",
-				"texto": "1."
+				"texto": "216 minutos."
 			},
 			{
 				"id": "c",
-				"texto": "27."
+				"texto": "36 minutos."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "30 e 1."
+			},
+			{
+				"id": "b",
+				"texto": "30 e 12."
+			},
+			{
+				"id": "c",
+				"texto": "42 e 12."
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "2·18 − 30"
+			},
+			{
+				"id": "b",
+				"texto": "18 − 30"
+			},
+			{
+				"id": "c",
+				"texto": "30 − 18"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "O que significa a≡b (mod m)?",
+		"prompt": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "m divide a−b."
+				"texto": "Sim, em 3 grupos iguais."
 			},
 			{
 				"id": "b",
-				"texto": "a=b nos inteiros."
+				"texto": "Sim, em 7 grupos iguais."
 			},
 			{
 				"id": "c",
-				"texto": "a divide m."
+				"texto": "Não, 29 é primo."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "8"
+			},
+			{
+				"id": "b",
+				"texto": "9"
+			},
+			{
+				"id": "c",
+				"texto": "6"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "18"
+			},
+			{
+				"id": "b",
+				"texto": "36"
+			},
+			{
+				"id": "c",
+				"texto": "180"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Qual é um inverso de 3 módulo 7?",
+		"prompt": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "5."
+				"texto": "Não, porque são números diferentes."
 			},
 			{
 				"id": "b",
-				"texto": "3."
+				"texto": "Sim, porque 17 é múltiplo de sete."
 			},
 			{
 				"id": "c",
-				"texto": "2."
+				"texto": "Sim, a diferença é 14."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "2"
+			},
+			{
+				"id": "b",
+				"texto": "4"
+			},
+			{
+				"id": "c",
+				"texto": "16"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "2"
+			},
+			{
+				"id": "b",
+				"texto": "1"
+			},
+			{
+				"id": "c",
+				"texto": "6"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "No ciclo das horas 0,…,23, que hora vem 17 horas após as 19?",
+		"prompt": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "12."
+				"texto": "4"
 			},
 			{
 				"id": "b",
-				"texto": "36."
+				"texto": "6"
 			},
 			{
 				"id": "c",
-				"texto": "2."
+				"texto": "2"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "2"
+			},
+			{
+				"id": "b",
+				"texto": "5"
+			},
+			{
+				"id": "c",
+				"texto": "3"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "6"
+			},
+			{
+				"id": "b",
+				"texto": "3"
+			},
+			{
+				"id": "c",
+				"texto": "5"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Há 3 perfis e 4 temas. Quantos pares perfil-tema existem?",
+		"prompt": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "12."
+				"texto": "apenas 6"
 			},
 			{
 				"id": "b",
-				"texto": "7."
+				"texto": "3 e 10"
 			},
 			{
 				"id": "c",
-				"texto": "16."
+				"texto": "6 e 13"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "0"
+			},
+			{
+				"id": "b",
+				"texto": "1"
+			},
+			{
+				"id": "c",
+				"texto": "3"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "4"
+			},
+			{
+				"id": "b",
+				"texto": "6"
+			},
+			{
+				"id": "c",
+				"texto": "14"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Quantas filas existem com quatro pessoas distintas?",
+		"prompt": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "24."
+				"texto": "60"
 			},
 			{
 				"id": "b",
-				"texto": "16."
+				"texto": "16"
 			},
 			{
 				"id": "c",
-				"texto": "4."
+				"texto": "30"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "3"
+			},
+			{
+				"id": "b",
+				"texto": "7"
+			},
+			{
+				"id": "c",
+				"texto": "12"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "6"
+			},
+			{
+				"id": "b",
+				"texto": "5"
+			},
+			{
+				"id": "c",
+				"texto": "3"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Quanto vale C(8,3)?",
+		"prompt": "Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "56."
+				"texto": "6"
 			},
 			{
 				"id": "b",
-				"texto": "336."
+				"texto": "3"
 			},
 			{
 				"id": "c",
-				"texto": "24."
+				"texto": "8"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "10"
+			},
+			{
+				"id": "b",
+				"texto": "24"
+			},
+			{
+				"id": "c",
+				"texto": "16"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "60"
+			},
+			{
+				"id": "b",
+				"texto": "10"
+			},
+			{
+				"id": "c",
+				"texto": "120"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Se A tem 20 elementos, B tem 15 e A∩B tem 6, quantos elementos tem A∪B?",
+		"prompt": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "29."
+				"texto": "6"
 			},
 			{
 				"id": "b",
-				"texto": "35."
+				"texto": "2"
 			},
 			{
 				"id": "c",
-				"texto": "41."
+				"texto": "3"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "25"
+			},
+			{
+				"id": "b",
+				"texto": "10"
+			},
+			{
+				"id": "c",
+				"texto": "20"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Escolher as duas que não serão convocadas."
+			},
+			{
+				"id": "b",
+				"texto": "Escolher uma ordem para as oito convocadas."
+			},
+			{
+				"id": "c",
+				"texto": "Escolher quaisquer dez pessoas novamente."
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Com a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂, quanto vale a₂?",
+		"prompt": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "3."
+				"texto": "4"
 			},
 			{
 				"id": "b",
-				"texto": "2."
+				"texto": "10"
 			},
 			{
 				"id": "c",
-				"texto": "4."
+				"texto": "6"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "1"
+			},
+			{
+				"id": "b",
+				"texto": "3"
+			},
+			{
+				"id": "c",
+				"texto": "6"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "7"
+			},
+			{
+				"id": "b",
+				"texto": "10"
+			},
+			{
+				"id": "c",
+				"texto": "13"
 			}
 		],
 		"answer": "a"
 	},
 	{
-		"prompt": "Se a₀=5 e aₙ=2aₙ₋₁, qual fórmula é correta?",
+		"prompt": "Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo?",
 		"alternatives": [
 			{
 				"id": "a",
-				"texto": "aₙ=5·2ⁿ."
+				"texto": "30"
 			},
 			{
 				"id": "b",
-				"texto": "aₙ=2·5ⁿ."
+				"texto": "20"
 			},
 			{
 				"id": "c",
-				"texto": "aₙ=5+2n."
+				"texto": "25"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "22"
+			},
+			{
+				"id": "b",
+				"texto": "20"
+			},
+			{
+				"id": "c",
+				"texto": "18"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "Pelo menos duas nasceram no mesmo mês."
+			},
+			{
+				"id": "b",
+				"texto": "Todas nasceram no mesmo mês."
+			},
+			{
+				"id": "c",
+				"texto": "Algum mês tem três aniversários."
+			}
+		],
+		"answer": "a"
+	},
+	{
+		"prompt": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "a₀=2 e aₙ=aₙ₋₁+3."
+			},
+			{
+				"id": "b",
+				"texto": "aₙ=2aₙ₋₁, sem caso inicial."
+			},
+			{
+				"id": "c",
+				"texto": "a₀=3 e aₙ=aₙ₋₁+2."
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "4"
+			},
+			{
+				"id": "b",
+				"texto": "3"
+			},
+			{
+				"id": "c",
+				"texto": "2"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "a₄ + a₃"
+			},
+			{
+				"id": "b",
+				"texto": "a₄ · a₃"
+			},
+			{
+				"id": "c",
+				"texto": "a₅ + a₄"
+			}
+		],
+		"answer": "a"
+	},
+	{
+		"prompt": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "15 km"
+			},
+			{
+				"id": "b",
+				"texto": "16 km"
+			},
+			{
+				"id": "c",
+				"texto": "19 km"
+			}
+		],
+		"answer": "c"
+	},
+	{
+		"prompt": "Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "9"
+			},
+			{
+				"id": "b",
+				"texto": "7"
+			},
+			{
+				"id": "c",
+				"texto": "5"
+			}
+		],
+		"answer": "b"
+	},
+	{
+		"prompt": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?",
+		"alternatives": [
+			{
+				"id": "a",
+				"texto": "35"
+			},
+			{
+				"id": "b",
+				"texto": "210"
+			},
+			{
+				"id": "c",
+				"texto": "21"
 			}
 		],
 		"answer": "a"

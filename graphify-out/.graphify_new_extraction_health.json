@@ -1,26 +1,26 @@
 {
-  "node_count": 3648,
+  "node_count": 4558,
   "unverified_node_count": 0,
-  "raw_edge_count": 4396,
+  "raw_edge_count": 6582,
   "non_object_edges": 0,
   "missing_endpoint_edges": 0,
-  "dangling_endpoint_edges": 234,
-  "external_reference_edges": 38,
-  "self_loop_edges": 0,
-  "valid_candidate_edges": 4124,
-  "exact_duplicate_edges": 0,
-  "directed_unique_endpoint_pairs": 4095,
-  "directed_same_endpoint_collapsed_edges": 29,
-  "undirected_unique_endpoint_pairs": 4095,
-  "undirected_same_endpoint_collapsed_edges": 29,
-  "same_endpoint_group_count": 28,
-  "relation_variant_groups": 18,
+  "dangling_endpoint_edges": 415,
+  "external_reference_edges": 87,
+  "self_loop_edges": 3,
+  "valid_candidate_edges": 6080,
+  "exact_duplicate_edges": 30,
+  "directed_unique_endpoint_pairs": 5965,
+  "directed_same_endpoint_collapsed_edges": 115,
+  "undirected_unique_endpoint_pairs": 5964,
+  "undirected_same_endpoint_collapsed_edges": 116,
+  "same_endpoint_group_count": 106,
+  "relation_variant_groups": 62,
   "source_file_variant_groups": 0,
-  "source_location_variant_groups": 10,
-  "context_variant_groups": 0,
+  "source_location_variant_groups": 18,
+  "context_variant_groups": 4,
   "post_build_graph_type": "Graph",
-  "post_build_node_count": 3818,
-  "post_build_edge_count": 4365,
+  "post_build_node_count": 4764,
+  "post_build_edge_count": 6459,
   "post_build_error": "",
   "producer_suppression": {
     "path": "C:\\Users\\luizr\\AppData\\Roaming\\uv\\tools\\graphifyy\\Lib\\site-packages\\graphify\\extract.py",
@@ -113,84 +113,94 @@
         "generated/prisma/index.d.ts"
       ],
       "source_locations": [
-        "L779",
-        "L789",
-        "L798"
+        "L860",
+        "L870",
+        "L879"
       ],
       "contexts": [
         ""
       ]
     },
     {
-      "source": "generated_prisma_index_d",
-      "target": "generated_prisma_index_d_prismapromise",
-      "edge_count": 2,
+      "source": "src_app_aprender_etapa_lesson_player_lessonplayer",
+      "target": "src_app_aprender_etapa_lesson_player_lessonplayer_advance",
+      "edge_count": 3,
       "relations": [
-        "contains"
+        "calls",
+        "contains",
+        "indirect_call"
       ],
       "source_files": [
-        "generated/prisma/index.d.ts"
+        "src/app/aprender/_etapa/lesson-player.tsx"
       ],
       "source_locations": [
-        "L13",
-        "L531"
+        "L136",
+        "L198",
+        "L239"
       ],
       "contexts": [
-        ""
+        "",
+        "call",
+        "collection"
       ]
     },
     {
-      "source": "generated_prisma_index_d",
-      "target": "generated_prisma_index_d_learningentrymode",
-      "edge_count": 2,
+      "source": "src_app_login_page",
+      "target": "ref_next",
+      "edge_count": 3,
       "relations": [
-        "contains"
+        "imports_from"
       ],
       "source_files": [
-        "generated/prisma/index.d.ts"
+        "src/app/login/page.tsx"
       ],
       "source_locations": [
-        "L147",
-        "L161"
+        "L1",
+        "L2",
+        "L3"
       ],
       "contexts": [
-        ""
+        "import"
       ]
     },
     {
-      "source": "generated_prisma_index_d",
-      "target": "generated_prisma_index_d_learningquestiontype",
-      "edge_count": 2,
+      "source": "src_app_privacidade_page",
+      "target": "ref_next",
+      "edge_count": 3,
       "relations": [
-        "contains"
+        "imports_from"
       ],
       "source_files": [
-        "generated/prisma/index.d.ts"
+        "src/app/privacidade/page.tsx"
       ],
       "source_locations": [
-        "L157",
-        "L165"
+        "L1",
+        "L2",
+        "L3"
       ],
       "contexts": [
-        ""
+        "import"
       ]
     },
     {
-      "source": "generated_prisma_index_d_prismaclient",
-      "target": "generated_prisma_index_d_prismaclient_transaction",
-      "edge_count": 2,
+      "source": "src_server_lesson",
+      "target": "src_server_lesson_catalog",
+      "edge_count": 3,
       "relations": [
-        "method"
+        "imports_from",
+        "re_exports"
       ],
       "source_files": [
-        "generated/prisma/index.d.ts"
+        "src/server/lesson.ts"
       ],
       "source_locations": [
-        "L278",
-        "L280"
+        "L11",
+        "L35"
       ],
       "contexts": [
-        ""
+        "export",
+        "import",
+        "re-export"
       ]
     }
   ]

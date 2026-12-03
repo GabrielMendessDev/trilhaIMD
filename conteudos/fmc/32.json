@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 32,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-32",
+      "titulo": "Somar deslocamentos no mesmo ciclo",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Somar deslocamentos no mesmo ciclo",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "(a + b) mod m = ((a mod m) + (b mod m)) mod m"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Somar dá 16. Retirar um ciclo de 12 deixa quatro.",
+            "exemplo": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? O deslocamento total é 65 = 9·7 + 2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "4"
+              },
+              {
+                "id": "c",
+                "texto": "16"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O deslocamento total é 65 = 9·7 + 2.",
+            "exemplo": "Qual é o resto de 8 + 9 módulo 5? O total 17 tem três ciclos completos de cinco e sobra dois.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "7"
+              },
+              {
+                "id": "c",
+                "texto": "8"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Somar deslocamentos no mesmo ciclo",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "4 — Somar dá 16. Retirar um ciclo de 12 deixa quatro."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o resto de 8 + 9 módulo 5?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O total 17 tem três ciclos completos de cinco e sobra dois.",
+            "exemplo": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? Somar dá 16. Retirar um ciclo de 12 deixa quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7"
+              },
+              {
+                "id": "b",
+                "texto": "3"
+              },
+              {
+                "id": "c",
+                "texto": "2"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? A resposta é “4”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Somar dá 16. Retirar um ciclo de 12 deixa quatro.",
+            "exemplo": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? O deslocamento total é 65 = 9·7 + 2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O total 17 tem três ciclos completos de cinco e sobra dois."
+              },
+              {
+                "id": "b",
+                "texto": "Somar dá 16. Retirar um ciclo de 12 deixa quatro."
+              },
+              {
+                "id": "c",
+                "texto": "O deslocamento total é 65 = 9·7 + 2."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Somar restos e esquecer de reduzir o resultado."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.",
+            "exemplo": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? Somar dá 16. Retirar um ciclo de 12 deixa quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Somar restos e esquecer de reduzir o resultado."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? A resposta é “2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O deslocamento total é 65 = 9·7 + 2.",
+            "exemplo": "Qual é o resto de 8 + 9 módulo 5? O total 17 tem três ciclos completos de cinco e sobra dois.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O deslocamento total é 65 = 9·7 + 2."
+              },
+              {
+                "id": "b",
+                "texto": "Somar dá 16. Retirar um ciclo de 12 deixa quatro."
+              },
+              {
+                "id": "c",
+                "texto": "O total 17 tem três ciclos completos de cinco e sobra dois."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O deslocamento total é 65 = 9·7 + 2."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual é o resto de 8 + 9 módulo 5? A resposta é “2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O total 17 tem três ciclos completos de cinco e sobra dois.",
+            "exemplo": "No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? Somar dá 16. Retirar um ciclo de 12 deixa quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Somar dá 16. Retirar um ciclo de 12 deixa quatro."
+              },
+              {
+                "id": "b",
+                "texto": "O deslocamento total é 65 = 9·7 + 2."
+              },
+              {
+                "id": "c",
+                "texto": "O total 17 tem três ciclos completos de cinco e sobra dois."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Somar deslocamentos no mesmo ciclo”?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.",
+            "exemplo": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? O deslocamento total é 65 = 9·7 + 2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "a ≡ b (mod m) ⇔ m ∣ (a−b)"
+              },
+              {
+                "id": "b",
+                "texto": "(a + b) mod m = ((a mod m) + (b mod m)) mod m"
+              },
+              {
+                "id": "c",
+                "texto": "a^(u+v) = a^u·a^v"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O total 17 tem três ciclos completos de cinco e sobra dois."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar restos e esquecer de reduzir o resultado.",
+            "exemplo": "Qual é o resto de 8 + 9 módulo 5? O total 17 tem três ciclos completos de cinco e sobra dois.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta."
+              },
+              {
+                "id": "b",
+                "texto": "Somar restos e esquecer de reduzir o resultado."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quanto vale o resto de 38+27 por 5?",
+            "assunto": "Somar deslocamentos no mesmo ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "38≡3 e 27≡2; a soma é congruente a 5, ou 0.",
+            "exemplo": "Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? O deslocamento total é 65 = 9·7 + 2.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2."
+              },
+              {
+                "id": "b",
+                "texto": "0."
+              },
+              {
+                "id": "c",
+                "texto": "3."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 57,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-57",
+      "titulo": "Última decisão e construção de recorrências",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Última decisão e construção de recorrências",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "total = soma dos casos de última decisão"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A peça final deixa um prefixo de comprimento quatro ou três.",
+            "exemplo": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? O único padrão proibido é 11. O penúltimo 0 evita a proibição.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "a₄ + a₃"
+              },
+              {
+                "id": "b",
+                "texto": "a₄ · a₃"
+              },
+              {
+                "id": "c",
+                "texto": "a₅ + a₄"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O único padrão proibido é 11. O penúltimo 0 evita a proibição.",
+            "exemplo": "Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1? A construção sem peças é uma possibilidade bem definida e serve como caso inicial.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "1"
+              },
+              {
+                "id": "b",
+                "texto": "Pode ser qualquer um."
+              },
+              {
+                "id": "c",
+                "texto": "0"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Última decisão e construção de recorrências",
+            "assunto": "Última decisão e construção de recorrências",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "a₄ + a₃ — A peça final deixa um prefixo de comprimento quatro ou três."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A construção sem peças é uma possibilidade bem definida e serve como caso inicial.",
+            "exemplo": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? A peça final deixa um prefixo de comprimento quatro ou três.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Todo caso vazio deve ter zero soluções."
+              },
+              {
+                "id": "b",
+                "texto": "Há uma única montagem vazia."
+              },
+              {
+                "id": "c",
+                "texto": "Existe uma peça visível de comprimento zero."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? A resposta é “a₄ + a₃”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A peça final deixa um prefixo de comprimento quatro ou três.",
+            "exemplo": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? O único padrão proibido é 11. O penúltimo 0 evita a proibição.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A peça final deixa um prefixo de comprimento quatro ou três."
+              },
+              {
+                "id": "b",
+                "texto": "O único padrão proibido é 11. O penúltimo 0 evita a proibição."
+              },
+              {
+                "id": "c",
+                "texto": "A construção sem peças é uma possibilidade bem definida e serve como caso inicial."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Somar casos que podem descrever a mesma solução."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.",
+            "exemplo": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? A peça final deixa um prefixo de comprimento quatro ou três.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Somar casos que podem descrever a mesma solução."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? A resposta é “0”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O único padrão proibido é 11. O penúltimo 0 evita a proibição.",
+            "exemplo": "Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1? A construção sem peças é uma possibilidade bem definida e serve como caso inicial.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A peça final deixa um prefixo de comprimento quatro ou três."
+              },
+              {
+                "id": "b",
+                "texto": "A construção sem peças é uma possibilidade bem definida e serve como caso inicial."
+              },
+              {
+                "id": "c",
+                "texto": "O único padrão proibido é 11. O penúltimo 0 evita a proibição."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O único padrão proibido é 11. O penúltimo 0 evita a proibição."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1? A resposta é “Há uma única montagem vazia.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A construção sem peças é uma possibilidade bem definida e serve como caso inicial.",
+            "exemplo": "Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? A peça final deixa um prefixo de comprimento quatro ou três.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O único padrão proibido é 11. O penúltimo 0 evita a proibição."
+              },
+              {
+                "id": "b",
+                "texto": "A construção sem peças é uma possibilidade bem definida e serve como caso inicial."
+              },
+              {
+                "id": "c",
+                "texto": "A peça final deixa um prefixo de comprimento quatro ou três."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Última decisão e construção de recorrências”?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.",
+            "exemplo": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? O único padrão proibido é 11. O penúltimo 0 evita a proibição.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "total = soma dos casos de última decisão"
+              },
+              {
+                "id": "b",
+                "texto": "aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2"
+              },
+              {
+                "id": "c",
+                "texto": "aₙ em função de valores anteriores"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A construção sem peças é uma possibilidade bem definida e serve como caso inicial."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §7.1. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar casos que podem descrever a mesma solução.",
+            "exemplo": "Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1? A construção sem peças é uma possibilidade bem definida e serve como caso inicial.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Somar casos que podem descrever a mesma solução."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Por que os casos “começa por 0” e “começa por 10” podem ser somados para n≥2?",
+            "assunto": "Última decisão e construção de recorrências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Toda sequência válida começa por 0 ou, se começa por 1, precisa ter 0 na segunda posição.",
+            "exemplo": "Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? O único padrão proibido é 11. O penúltimo 0 evita a proibição.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "São disjuntos e cobrem todas as sequências válidas."
+              },
+              {
+                "id": "b",
+                "texto": "Porque têm necessariamente a mesma quantidade."
+              },
+              {
+                "id": "c",
+                "texto": "Porque toda sequência contém 10."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

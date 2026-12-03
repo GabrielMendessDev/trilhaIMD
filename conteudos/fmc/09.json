@@ -4,8 +4,8 @@
   "ponto": 9,
   "atividades": [
     {
-      "id": "fmc-v1-passo-09",
-      "titulo": "Primos e fatoração: as peças dos inteiros",
+      "id": "fmc-v2-passo-09",
+      "titulo": "Bits, combinações e limites sem sinal",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para verificar se 97 é primo, é preciso tentar dividi-lo por todos os inteiros menores? Um argumento sobre pares de fatores reduz muito essa investigação."
+                "texto": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Reconhecer primos e compostos e aplicar a unicidade da fatoração."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Divisibilidade e MDC."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Primos e fatoração: as peças dos inteiros",
+            "titulo": "Bits, combinações e limites sem sinal",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Um inteiro p>1 é primo quando seus únicos divisores positivos são 1 e p. Um inteiro maior que 1 que não é primo é composto; 1 não pertence a nenhuma dessas duas classes. Pelo teorema fundamental da aritmética, todo inteiro maior que 1 tem fatoração em primos única, a menos da ordem dos fatores. Se n é composto, tem um divisor primo não maior que √n. Se p é primo e p∣ab, então p divide a ou b."
+                "texto": "Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
+                "leitura": "Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "n=∏ pᵢ^eᵢ"
+                    "valor": "0 ≤ x ≤ 2ⁿ − 1"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual número é primo?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "29 não é divisível por 2,3 ou 5, os primos até sua raiz quadrada.",
+            "enunciado": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Cada alavanca dobra o total, de modo que 2·2·2 = 8.",
+            "exemplo": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? Os dezesseis padrões começam em zero e terminam em quinze.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "29."
+                "texto": "8"
               },
               {
                 "id": "b",
-                "texto": "1."
+                "texto": "6"
               },
               {
                 "id": "c",
-                "texto": "27."
+                "texto": "7"
               }
             ],
             "gabarito": "a"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Se n=ab, com a,b>1, não podem ambos ser maiores que √n, pois o produto excederia n. Um fator não maior que √n possui um divisor primo também nessa faixa. A primalidade é crucial no lema sobre produtos: um fator composto pode dividir um produto sem dividir nenhum fator individualmente."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Como se classifica o número 1?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "As duas definições exigem inteiro maior que 1.",
+            "enunciado": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os dezesseis padrões começam em zero e terminam em quinze.",
+            "exemplo": "Qual é o menor número de bits que permite marcar dez estados diferentes? Três bits dão oito estados; quatro dão dezesseis.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Primo."
+                "texto": "16"
               },
               {
                 "id": "b",
-                "texto": "Composto."
+                "texto": "14"
               },
               {
                 "id": "c",
-                "texto": "Nem primo nem composto."
+                "texto": "15"
               }
             ],
             "gabarito": "c"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Primos e fatoração: as peças dos inteiros",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
+            "enunciado": "Exemplo guiado · Bits, combinações e limites sem sinal",
+            "assunto": "Bits, combinações e limites sem sinal",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Para testar 97, basta examinar os primos até √97<10: 2,3,5 e 7."
+                    "texto": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "97 é ímpar, sua soma de algarismos é 16, não termina em 0 ou 5, e 7·13=91 deixa resto 6. Nenhum desses primos o divide."
+                    "texto": "Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "Portanto 97 é primo. Em contraste, 84=2²·3·7 é composto, e os expoentes dessa fatoração descrevem seus divisores."
+                    "texto": "8 — Cada alavanca dobra o total, de modo que 2·2·2 = 8."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a fatoração prima de 84?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "4·3·7=84.",
+            "enunciado": "Qual é o menor número de bits que permite marcar dez estados diferentes?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Três bits dão oito estados; quatro dão dezesseis.",
+            "exemplo": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? Cada alavanca dobra o total, de modo que 2·2·2 = 8.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "2²·3·5."
+                "texto": "10"
               },
               {
                 "id": "b",
-                "texto": "2²·3·7."
+                "texto": "4"
               },
               {
                 "id": "c",
-                "texto": "2·3²·7."
+                "texto": "3"
               }
             ],
             "gabarito": "b"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Para testar se 97 é primo por divisões, quais primos bastam?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "Um composto possui divisor primo até sua raiz; √97 é menor que 10.",
+            "enunciado": "O caso dizia: Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? A resposta é “8”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada alavanca dobra o total, de modo que 2·2·2 = 8.",
+            "exemplo": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? Os dezesseis padrões começam em zero e terminam em quinze.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "2,3,5 e 7."
+                "texto": "Cada alavanca dobra o total, de modo que 2·2·2 = 8."
               },
               {
                 "id": "b",
-                "texto": "Somente 2."
+                "texto": "Os dezesseis padrões começam em zero e terminam em quinze."
               },
               {
                 "id": "c",
-                "texto": "Todos os primos até 97."
+                "texto": "Três bits dão oito estados; quatro dão dezesseis."
               }
             ],
             "gabarito": "a"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Ser ímpar não garante ser primo: 9 e 15 são compostos. O número 1 não é primo; incluí-lo como primo destruiria a unicidade da fatoração ao permitir acrescentar fatores 1 arbitrariamente."
+                "texto": "Atalho que dá errado: Confundir a quantidade de padrões com o maior valor."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se p é primo e divide ab, o que se conclui?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "O lema exige primalidade e usa “ou” inclusivo.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.",
+            "exemplo": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? Cada alavanca dobra o total, de modo que 2·2·2 = 8.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "p divide necessariamente a e b."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "b",
-                "texto": "a=b."
+                "texto": "Confundir a quantidade de padrões com o maior valor."
               },
               {
                 "id": "c",
-                "texto": "p divide a ou p divide b."
+                "texto": "Explicar a decisão com os dados do enunciado."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "b"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual exemplo mostra que a conclusão anterior falha para divisor composto?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "O divisor composto 6 pode distribuir seus fatores primos entre os dois fatores do produto.",
+            "enunciado": "O caso dizia: Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? A resposta é “15”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os dezesseis padrões começam em zero e terminam em quinze.",
+            "exemplo": "Qual é o menor número de bits que permite marcar dez estados diferentes? Três bits dão oito estados; quatro dão dezesseis.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "3∣9."
+                "texto": "Cada alavanca dobra o total, de modo que 2·2·2 = 8."
               },
               {
                 "id": "b",
-                "texto": "6∣(2·3), mas 6 não divide 2 nem 3."
+                "texto": "Três bits dão oito estados; quatro dão dezesseis."
               },
               {
                 "id": "c",
-                "texto": "2∣(2·3)."
+                "texto": "Os dezesseis padrões começam em zero e terminam em quinze."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Fatorações ajudam a calcular MDC, MMC e a compreender denominadores e resíduos. Distinguir “parece primo” de “foi testado até um limite justificado” é parte do raciocínio matemático."
+                "texto": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Os dezesseis padrões começam em zero e terminam em quinze."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantos divisores positivos possui 12=2²·3?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "Escolhemos expoente 0,1 ou 2 para 2 e 0 ou 1 para 3: 3·2=6.",
+            "enunciado": "O caso dizia: Qual é o menor número de bits que permite marcar dez estados diferentes? A resposta é “4”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Três bits dão oito estados; quatro dão dezesseis.",
+            "exemplo": "Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? Cada alavanca dobra o total, de modo que 2·2·2 = 8.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "6."
+                "texto": "Os dezesseis padrões começam em zero e terminam em quinze."
               },
               {
                 "id": "b",
-                "texto": "5."
+                "texto": "Três bits dão oito estados; quatro dão dezesseis."
               },
               {
                 "id": "c",
-                "texto": "12."
+                "texto": "Cada alavanca dobra o total, de modo que 2·2·2 = 8."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual número é composto e ímpar?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "15=3·5, mostrando que ser ímpar não basta para primalidade.",
+            "enunciado": "Qual ferramenta resume a regra de “Bits, combinações e limites sem sinal”?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.",
+            "exemplo": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? Os dezesseis padrões começam em zero e terminam em quinze.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "13."
+                "texto": "0 ≤ x ≤ 2ⁿ − 1"
               },
               {
                 "id": "b",
-                "texto": "2."
+                "texto": "0,101₂ = 1/2 + 1/8"
               },
               {
                 "id": "c",
-                "texto": "15."
+                "texto": "−2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1"
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Um inteiro p>1 é primo quando seus únicos divisores positivos são 1 e p. Um inteiro maior que 1 que não é primo é composto; 1 não pertence a nenhuma dessas duas classes. Pelo teorema fundamental da aritmética, todo inteiro maior que 1 tem fatoração em primos única, a menos da ordem dos fatores. Se n é composto, tem um divisor primo não maior que √n. Se p é primo e p∣ab, então p divide a ou b."
+                "texto": "Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §3.5. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: Três bits dão oito estados; quatro dão dezesseis."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "O que significa a unicidade da fatoração prima?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "Trocar a ordem dos fatores não gera uma fatoração essencialmente diferente.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Confundir a quantidade de padrões com o maior valor.",
+            "exemplo": "Qual é o menor número de bits que permite marcar dez estados diferentes? Três bits dão oito estados; quatro dão dezesseis.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Todo número tem exatamente dois fatores primos distintos."
+                "texto": "Confundir a quantidade de padrões com o maior valor."
               },
               {
                 "id": "b",
-                "texto": "Os fatores primos e seus expoentes são determinados, ignorando a ordem."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "c",
-                "texto": "Só existe uma ordem possível para multiplicá-los."
+                "texto": "Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Há um maior número primo?",
-            "assunto": "Primos e fatoração: as peças dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Reconhecer primos e compostos e aplicar a unicidade da fatoração.",
-            "explicacao": "Um divisor primo do produto mais 1 não pertence à lista, pois deixaria resto 1 em cada primo listado.",
+            "enunciado": "Qual é a faixa sem sinal com oito bits?",
+            "assunto": "Bits, combinações e limites sem sinal",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Há 256 padrões, numerados de 0 a 2⁸−1=255.",
+            "exemplo": "Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? Os dezesseis padrões começam em zero e terminam em quinze.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Não; o argumento do produto de uma lista de primos mais 1 refuta qualquer lista completa finita."
+                "texto": "De 0 a 255."
               },
               {
                 "id": "b",
-                "texto": "Sim, mas ele é desconhecido."
+                "texto": "De 0 a 256."
               },
               {
                 "id": "c",
-                "texto": "Sim, o maior é 97."
+                "texto": "De −128 a 127."
               }
             ],
             "gabarito": "a"

@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 55,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-55",
+      "titulo": "Recorrências: do cenário para a regra",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Recorrências: do cenário para a regra",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "aₙ em função de valores anteriores"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O estado inicial guarda três peças; o acréscimo diário é dois.",
+            "exemplo": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? Começar em zero e somar cinco quatro vezes produz vinte.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "a₀=2 e aₙ=aₙ₋₁+3."
+              },
+              {
+                "id": "b",
+                "texto": "aₙ=2aₙ₋₁, sem caso inicial."
+              },
+              {
+                "id": "c",
+                "texto": "a₀=3 e aₙ=aₙ₋₁+2."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Começar em zero e somar cinco quatro vezes produz vinte.",
+            "exemplo": "Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem? A regra determina como avançar, mas o valor inicial define a sequência particular.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "9"
+              },
+              {
+                "id": "b",
+                "texto": "20"
+              },
+              {
+                "id": "c",
+                "texto": "25"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Recorrências: do cenário para a regra",
+            "assunto": "Recorrências: do cenário para a regra",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "a₀=3 e aₙ=aₙ₋₁+2. — O estado inicial guarda três peças; o acréscimo diário é dois."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A regra determina como avançar, mas o valor inicial define a sequência particular.",
+            "exemplo": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? O estado inicial guarda três peças; o acréscimo diário é dois.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os valores iniciais são diferentes."
+              },
+              {
+                "id": "b",
+                "texto": "A regra sempre produz o mesmo resultado depois do primeiro termo."
+              },
+              {
+                "id": "c",
+                "texto": "Só importa o expoente n."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? A resposta é “a₀=3 e aₙ=aₙ₋₁+2.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O estado inicial guarda três peças; o acréscimo diário é dois.",
+            "exemplo": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? Começar em zero e somar cinco quatro vezes produz vinte.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Começar em zero e somar cinco quatro vezes produz vinte."
+              },
+              {
+                "id": "b",
+                "texto": "A regra determina como avançar, mas o valor inicial define a sequência particular."
+              },
+              {
+                "id": "c",
+                "texto": "O estado inicial guarda três peças; o acréscimo diário é dois."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Escrever uma regra sem dar um ponto de partida."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.",
+            "exemplo": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? O estado inicial guarda três peças; o acréscimo diário é dois.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escrever uma regra sem dar um ponto de partida."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? A resposta é “20”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Começar em zero e somar cinco quatro vezes produz vinte.",
+            "exemplo": "Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem? A regra determina como avançar, mas o valor inicial define a sequência particular.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A regra determina como avançar, mas o valor inicial define a sequência particular."
+              },
+              {
+                "id": "b",
+                "texto": "Começar em zero e somar cinco quatro vezes produz vinte."
+              },
+              {
+                "id": "c",
+                "texto": "O estado inicial guarda três peças; o acréscimo diário é dois."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Começar em zero e somar cinco quatro vezes produz vinte."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem? A resposta é “Os valores iniciais são diferentes.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A regra determina como avançar, mas o valor inicial define a sequência particular.",
+            "exemplo": "Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? O estado inicial guarda três peças; o acréscimo diário é dois.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A regra determina como avançar, mas o valor inicial define a sequência particular."
+              },
+              {
+                "id": "b",
+                "texto": "O estado inicial guarda três peças; o acréscimo diário é dois."
+              },
+              {
+                "id": "c",
+                "texto": "Começar em zero e somar cinco quatro vezes produz vinte."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Recorrências: do cenário para a regra”?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.",
+            "exemplo": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? Começar em zero e somar cinco quatro vezes produz vinte.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "total = soma dos casos de última decisão"
+              },
+              {
+                "id": "b",
+                "texto": "aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2"
+              },
+              {
+                "id": "c",
+                "texto": "aₙ em função de valores anteriores"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A regra determina como avançar, mas o valor inicial define a sequência particular."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §7.1. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Escrever uma regra sem dar um ponto de partida.",
+            "exemplo": "Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem? A regra determina como avançar, mas o valor inicial define a sequência particular.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa."
+              },
+              {
+                "id": "c",
+                "texto": "Escrever uma regra sem dar um ponto de partida."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Com b₀=3 e bₙ=bₙ₋₁+2 para n≥1, quanto vale b₃?",
+            "assunto": "Recorrências: do cenário para a regra",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A sequência começa 3,5,7,9.",
+            "exemplo": "Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? Começar em zero e somar cinco quatro vezes produz vinte.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6."
+              },
+              {
+                "id": "b",
+                "texto": "11."
+              },
+              {
+                "id": "c",
+                "texto": "9."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

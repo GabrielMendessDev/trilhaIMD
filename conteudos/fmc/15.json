@@ -4,8 +4,8 @@
   "ponto": 15,
   "atividades": [
     {
-      "id": "fmc-v1-passo-15",
-      "titulo": "Combinações e coeficientes binomiais",
+      "id": "fmc-v2-passo-15",
+      "titulo": "Indução: a primeira peça do dominó",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "A equipe {Ana,Bia,Caio} é a mesma se os nomes forem listados em outra ordem. Uma contagem que distingue essas listas precisa ser corrigida antes de contar equipes."
+                "texto": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Contar seleções sem ordem e reconhecer identidades binomiais básicas."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Permutações, fatorial e princípio aditivo."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Combinações e coeficientes binomiais",
+            "titulo": "Indução: a primeira peça do dominó",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma seleção de r objetos entre n distintos, sem ordem e sem reposição, tem C(n,r)=n!/[r!(n−r)!] possibilidades. Vale C(n,r)=C(n,n−r), pois escolher quem entra determina quem fica fora. A identidade de Pascal é C(n,r)=C(n−1,r−1)+C(n−1,r), nos índices aplicáveis. No desenvolvimento de (x+y)ⁿ, o coeficiente de xⁿ⁻ʳyʳ é C(n,r). Quando são escolhidos r objetos indistinguíveis de n tipos, com repetição permitida e sem limites por tipo, a contagem é C(n+r−1,r)."
+                "texto": "A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
+                "leitura": "A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "C(n,r)=n!/[r!(n−r)!]"
+                    "valor": "P(n₀), P(k) ⇒ P(k+1)"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale C(8,3)?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "8·7·6 dividido por 3·2·1 resulta em 56.",
+            "enunciado": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.",
+            "exemplo": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? O menor comprimento coberto pela afirmação é um.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "56."
+                "texto": "Acender a primeira lâmpada."
               },
               {
                 "id": "b",
-                "texto": "336."
+                "texto": "Acender apenas a última."
               },
               {
                 "id": "c",
-                "texto": "24."
+                "texto": "Demonstrar só que uma lâmpada pode acender outra."
               }
             ],
             "gabarito": "a"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Uma escolha ordenada de r objetos conta cada subconjunto r! vezes, uma por ordem interna; dividir corrige a multiplicidade. Na identidade de Pascal, separe as seleções que incluem um objeto fixado das que não incluem. As categorias são disjuntas e cobrem todas as possibilidades."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantos pares sem ordem podem ser escolhidos entre cinco pessoas?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "C(5,2)=5·4/2=10.",
+            "enunciado": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O menor comprimento coberto pela afirmação é um.",
+            "exemplo": "Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente? A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "20."
+                "texto": "Uma lista de tamanho arbitrariamente grande."
               },
               {
                 "id": "b",
-                "texto": "25."
+                "texto": "Somente uma lista vazia, fora do domínio informado."
               },
               {
                 "id": "c",
-                "texto": "10."
+                "texto": "Uma lista com um elemento."
               }
             ],
             "gabarito": "c"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Combinações e coeficientes binomiais",
-            "assunto": "Combinações e coeficientes binomiais",
+            "enunciado": "Exemplo guiado · Indução: a primeira peça do dominó",
+            "assunto": "Indução: a primeira peça do dominó",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Escolher três pessoas entre oito, sem cargos, é uma seleção sem ordem."
+                    "texto": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "A contagem ordenada 8·7·6 conta a mesma equipe de 3!=6 maneiras. Dividindo: C(8,3)=56."
+                    "texto": "A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "Confira pela divisão de casos sobre uma pessoa fixa: C(7,2)+C(7,3)=21+35=56. As duas justificativas descrevem a mesma família de equipes."
+                    "texto": "Acender a primeira lâmpada. — Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale C(6,0)?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "Há um único subconjunto vazio.",
+            "enunciado": "Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.",
+            "exemplo": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "6."
+                "texto": "Que toda a prova já terminou."
               },
               {
                 "id": "b",
-                "texto": "1."
+                "texto": "P(k)."
               },
               {
                 "id": "c",
-                "texto": "0."
+                "texto": "P(k+1)."
               }
             ],
             "gabarito": "b"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale C(6,6)?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "Existe uma única seleção que inclui todos os seis objetos.",
+            "enunciado": "O caso dizia: Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? A resposta é “Acender a primeira lâmpada.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.",
+            "exemplo": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? O menor comprimento coberto pela afirmação é um.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida."
               },
               {
                 "id": "b",
-                "texto": "6."
+                "texto": "O menor comprimento coberto pela afirmação é um."
               },
               {
                 "id": "c",
-                "texto": "720."
+                "texto": "A hipótese P(k) é a ponte usada para demonstrar o caso seguinte."
               }
             ],
             "gabarito": "a"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "C(n,r) não serve automaticamente para posições distintas ou para escolhas com repetição. Antes da fórmula, escreva se a ordem importa, se objetos podem se repetir e se há limites por tipo."
+                "texto": "Atalho que dá errado: Provar a transição sem verificar se a partida já funciona."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual igualdade expressa a simetria das combinações?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "A escolha de quem entra equivale à escolha do complemento.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.",
+            "exemplo": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "C(n,r)=nʳ, sempre."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "b",
-                "texto": "C(n,r)=r!."
+                "texto": "Provar a transição sem verificar se a partida já funciona."
               },
               {
                 "id": "c",
-                "texto": "C(n,r)=C(n,n−r)."
+                "texto": "Explicar a decisão com os dados do enunciado."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "b"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é o coeficiente de x³y² em (x+y)⁵?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "É C(5,2)=10, escolhendo em quais dois fatores aparece y.",
+            "enunciado": "O caso dizia: Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? A resposta é “Uma lista com um elemento.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O menor comprimento coberto pela afirmação é um.",
+            "exemplo": "Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente? A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "5."
+                "texto": "Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida."
               },
               {
                 "id": "b",
-                "texto": "10."
+                "texto": "A hipótese P(k) é a ponte usada para demonstrar o caso seguinte."
               },
               {
                 "id": "c",
-                "texto": "20."
+                "texto": "O menor comprimento coberto pela afirmação é um."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Use combinações para comissões, amostras sem ordem e coeficientes. Para misturas de tipos com repetição, estabeleça explicitamente se as cópias de cada tipo são indistinguíveis."
+                "texto": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O menor comprimento coberto pela afirmação é um."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale C(5,2)+C(5,3)?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "Ambos valem 10; pela identidade de Pascal a soma é C(6,3)=20.",
+            "enunciado": "O caso dizia: Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente? A resposta é “P(k).”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.",
+            "exemplo": "Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "20."
+                "texto": "O menor comprimento coberto pela afirmação é um."
               },
               {
                 "id": "b",
-                "texto": "10."
+                "texto": "A hipótese P(k) é a ponte usada para demonstrar o caso seguinte."
               },
               {
                 "id": "c",
-                "texto": "30."
+                "texto": "Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantas soluções inteiras não negativas tem a+b+c=4?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "Distribuir quatro unidades indistinguíveis entre três variáveis dá C(4+3−1,3−1)=C(6,2)=15.",
+            "enunciado": "Qual ferramenta resume a regra de “Indução: a primeira peça do dominó”?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.",
+            "exemplo": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? O menor comprimento coberto pela afirmação é um.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "12."
+                "texto": "P(n₀), P(k) ⇒ P(k+1)"
               },
               {
                 "id": "b",
-                "texto": "81."
+                "texto": "P(n₀), …, P(k) ⇒ P(k+1)"
               },
               {
                 "id": "c",
-                "texto": "15."
+                "texto": "1 + ⋯ + n = n(n+1)/2"
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma seleção de r objetos entre n distintos, sem ordem e sem reposição, tem C(n,r)=n!/[r!(n−r)!] possibilidades. Vale C(n,r)=C(n,n−r), pois escolher quem entra determina quem fica fora. A identidade de Pascal é C(n,r)=C(n−1,r−1)+C(n−1,r), nos índices aplicáveis. No desenvolvimento de (x+y)ⁿ, o coeficiente de xⁿ⁻ʳyʳ é C(n,r). Quando são escolhidos r objetos indistinguíveis de n tipos, com repetição permitida e sem limites por tipo, a contagem é C(n+r−1,r)."
+                "texto": "A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: A hipótese P(k) é a ponte usada para demonstrar o caso seguinte."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Escolher três sabores distintos entre sete, sem importar a ordem, exige qual expressão?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "É uma seleção de três elementos distintos sem ordem nem repetição.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Provar a transição sem verificar se a partida já funciona.",
+            "exemplo": "Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente? A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "7³."
+                "texto": "Provar a transição sem verificar se a partida já funciona."
               },
               {
                 "id": "b",
-                "texto": "C(7,3)."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "c",
-                "texto": "P(7,3)."
+                "texto": "A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Em uma prova de Pascal, por que os casos “inclui o objeto fixado” e “não inclui” podem ser somados?",
-            "assunto": "Combinações e coeficientes binomiais",
-            "orientacao": "Retome a definição e as condições do problema. Contar seleções sem ordem e reconhecer identidades binomiais básicas.",
-            "explicacao": "O princípio aditivo é válido porque nenhuma seleção pertence aos dois casos.",
+            "enunciado": "Para provar P(n) para n≥1 por indução, qual é uma base adequada?",
+            "assunto": "Indução: a primeira peça do dominó",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A base precisa iniciar a cadeia no primeiro valor do domínio considerado.",
+            "exemplo": "Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? O menor comprimento coberto pela afirmação é um.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "São disjuntos e cobrem todas as seleções."
+                "texto": "Demonstrar P(1)."
               },
               {
                 "id": "b",
-                "texto": "Porque a ordem dos objetos passou a importar."
+                "texto": "Demonstrar apenas P(100)."
               },
               {
                 "id": "c",
-                "texto": "Porque têm sempre o mesmo tamanho."
+                "texto": "Supor que P(n) vale para todo n."
               }
             ],
             "gabarito": "a"

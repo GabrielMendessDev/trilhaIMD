@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 37,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-37",
+      "titulo": "Equações com várias soluções ou nenhuma",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Equações com várias soluções ou nenhuma",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "d ∣ b é a condição de existência"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.",
+            "exemplo": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? O MDC de quatro e dez é dois, que não divide três.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "apenas 6"
+              },
+              {
+                "id": "b",
+                "texto": "3 e 10"
+              },
+              {
+                "id": "c",
+                "texto": "6 e 13"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O MDC de quatro e dez é dois, que não divide três.",
+            "exemplo": "Quantas classes módulo 12 resolvem 8x ≡ 4? O MDC é quatro e divide o lado direito, então há quatro classes distintas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Duas."
+              },
+              {
+                "id": "b",
+                "texto": "Nenhuma."
+              },
+              {
+                "id": "c",
+                "texto": "Uma."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Equações com várias soluções ou nenhuma",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "6 e 13 — Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas classes módulo 12 resolvem 8x ≡ 4?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O MDC é quatro e divide o lado direito, então há quatro classes distintas.",
+            "exemplo": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "2"
+              },
+              {
+                "id": "c",
+                "texto": "0"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? A resposta é “6 e 13”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.",
+            "exemplo": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? O MDC de quatro e dez é dois, que não divide três.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O MDC de quatro e dez é dois, que não divide três."
+              },
+              {
+                "id": "b",
+                "texto": "O MDC é quatro e divide o lado direito, então há quatro classes distintas."
+              },
+              {
+                "id": "c",
+                "texto": "Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Cancelar um fator sem ajustar o módulo e perder soluções."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.",
+            "exemplo": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Cancelar um fator sem ajustar o módulo e perder soluções."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? A resposta é “Nenhuma.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O MDC de quatro e dez é dois, que não divide três.",
+            "exemplo": "Quantas classes módulo 12 resolvem 8x ≡ 4? O MDC é quatro e divide o lado direito, então há quatro classes distintas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O MDC é quatro e divide o lado direito, então há quatro classes distintas."
+              },
+              {
+                "id": "b",
+                "texto": "O MDC de quatro e dez é dois, que não divide três."
+              },
+              {
+                "id": "c",
+                "texto": "Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O MDC de quatro e dez é dois, que não divide três."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quantas classes módulo 12 resolvem 8x ≡ 4? A resposta é “4”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O MDC é quatro e divide o lado direito, então há quatro classes distintas.",
+            "exemplo": "Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O MDC é quatro e divide o lado direito, então há quatro classes distintas."
+              },
+              {
+                "id": "b",
+                "texto": "Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete."
+              },
+              {
+                "id": "c",
+                "texto": "O MDC de quatro e dez é dois, que não divide três."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Equações com várias soluções ou nenhuma”?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.",
+            "exemplo": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? O MDC de quatro e dez é dois, que não divide três.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "a^(p−1) ≡ 1 (mod p)"
+              },
+              {
+                "id": "b",
+                "texto": "soma ponderada mod m"
+              },
+              {
+                "id": "c",
+                "texto": "d ∣ b é a condição de existência"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O MDC é quatro e divide o lado direito, então há quatro classes distintas."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Cancelar um fator sem ajustar o módulo e perder soluções.",
+            "exemplo": "Quantas classes módulo 12 resolvem 8x ≡ 4? O MDC é quatro e divide o lado direito, então há quatro classes distintas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m."
+              },
+              {
+                "id": "c",
+                "texto": "Cancelar um fator sem ajustar o módulo e perder soluções."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas classes módulo 9 resolvem 3x≡0?",
+            "assunto": "Equações com várias soluções ou nenhuma",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "3x múltiplo de 9 equivale a x múltiplo de 3; há três representantes no sistema de resíduos.",
+            "exemplo": "Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? O MDC de quatro e dez é dois, que não divide três.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Uma: apenas 0."
+              },
+              {
+                "id": "b",
+                "texto": "Nove."
+              },
+              {
+                "id": "c",
+                "texto": "Três: 0,3 e 6."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

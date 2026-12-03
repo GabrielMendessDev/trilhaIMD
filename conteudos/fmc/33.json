@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 33,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-33",
+      "titulo": "Multiplicar em ciclos sem números gigantes",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Multiplicar em ciclos sem números gigantes",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "ab mod m = ((a mod m)(b mod m)) mod m"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "9·8 = 72 e 72 = 7·10 + 2.",
+            "exemplo": "Um verificador calcula 23·17 módulo 5. Qual é o valor? Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um verificador calcula 23·17 módulo 5. Qual é o valor?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um verificador calcula 23·17 módulo 5. Qual é o valor?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.",
+            "exemplo": "Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado? 18 deixa resto quatro e 29 deixa resto um módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "0"
+              },
+              {
+                "id": "b",
+                "texto": "4"
+              },
+              {
+                "id": "c",
+                "texto": "1"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Multiplicar em ciclos sem números gigantes",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "2 — 9·8 = 72 e 72 = 7·10 + 2."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "18 deixa resto quatro e 29 deixa resto um módulo sete.",
+            "exemplo": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? 9·8 = 72 e 72 = 7·10 + 2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2·1"
+              },
+              {
+                "id": "b",
+                "texto": "4·1"
+              },
+              {
+                "id": "c",
+                "texto": "4·2"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? A resposta é “2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "9·8 = 72 e 72 = 7·10 + 2.",
+            "exemplo": "Um verificador calcula 23·17 módulo 5. Qual é o valor? Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "9·8 = 72 e 72 = 7·10 + 2."
+              },
+              {
+                "id": "b",
+                "texto": "Reduzir a 3·2 = 6 e depois reduzir novamente dá 1."
+              },
+              {
+                "id": "c",
+                "texto": "18 deixa resto quatro e 29 deixa resto um módulo sete."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Misturar restos de módulos diferentes no mesmo produto."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.",
+            "exemplo": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? 9·8 = 72 e 72 = 7·10 + 2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Misturar restos de módulos diferentes no mesmo produto."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um verificador calcula 23·17 módulo 5. Qual é o valor? A resposta é “1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.",
+            "exemplo": "Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado? 18 deixa resto quatro e 29 deixa resto um módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "9·8 = 72 e 72 = 7·10 + 2."
+              },
+              {
+                "id": "b",
+                "texto": "18 deixa resto quatro e 29 deixa resto um módulo sete."
+              },
+              {
+                "id": "c",
+                "texto": "Reduzir a 3·2 = 6 e depois reduzir novamente dá 1."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um verificador calcula 23·17 módulo 5. Qual é o valor?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Reduzir a 3·2 = 6 e depois reduzir novamente dá 1."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado? A resposta é “4·1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "18 deixa resto quatro e 29 deixa resto um módulo sete.",
+            "exemplo": "Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? 9·8 = 72 e 72 = 7·10 + 2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Reduzir a 3·2 = 6 e depois reduzir novamente dá 1."
+              },
+              {
+                "id": "b",
+                "texto": "18 deixa resto quatro e 29 deixa resto um módulo sete."
+              },
+              {
+                "id": "c",
+                "texto": "9·8 = 72 e 72 = 7·10 + 2."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Multiplicar em ciclos sem números gigantes”?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.",
+            "exemplo": "Um verificador calcula 23·17 módulo 5. Qual é o valor? Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "ab mod m = ((a mod m)(b mod m)) mod m"
+              },
+              {
+                "id": "b",
+                "texto": "a ≡ b (mod m) ⇔ m ∣ (a−b)"
+              },
+              {
+                "id": "c",
+                "texto": "(a + b) mod m = ((a mod m) + (b mod m)) mod m"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: 18 deixa resto quatro e 29 deixa resto um módulo sete."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Misturar restos de módulos diferentes no mesmo produto.",
+            "exemplo": "Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado? 18 deixa resto quatro e 29 deixa resto um módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Misturar restos de módulos diferentes no mesmo produto."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "De a≡b (mod m), para inteiro n≥1, o que sempre vale?",
+            "assunto": "Multiplicar em ciclos sem números gigantes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Multiplicar congruências repetidamente preserva o módulo; divisão exige condições adicionais.",
+            "exemplo": "Um verificador calcula 23·17 módulo 5. Qual é o valor? Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "aⁿ≡bⁿ (mod m)."
+              },
+              {
+                "id": "b",
+                "texto": "a/n≡b/n em qualquer caso."
+              },
+              {
+                "id": "c",
+                "texto": "a=b."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

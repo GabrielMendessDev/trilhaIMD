@@ -16,8 +16,8 @@ for (const unit of [1, 2, 3])
 	test(`FMC Prova ${unit}: liberação, salvamento, entrega, histórico e isolamento`, async () => {
 		const db = new PrismaClient();
 		const questions = getExamDefinition(unit, "fmc").questions;
-		const begin = (unit - 1) * 6 + 1,
-			end = unit * 6;
+		const begin = (unit - 1) * 20 + 1,
+			end = unit * 20;
 		const base = `${origin}/aprender/fmc/prova-${unit}`;
 		const id = `teste-fmc-prova-${randomUUID()}`,
 			token = randomUUID();
@@ -37,7 +37,7 @@ for (const unit of [1, 2, 3])
 		try {
 			await db.$transaction([
 				db.$executeRaw`INSERT INTO "User" (id,name) VALUES (${id},'Teste Prova')`,
-				db.$executeRaw`INSERT INTO "Session" (id,"sessionToken","userId",expires) VALUES (${randomUUID()},${token},${id},now()+interval '1 hour')`,
+				db.$executeRaw`INSERT INTO "Session" (id,"sessionToken","userId",expires) VALUES (${randomUUID()},${token},${id},timezone('UTC',now()+interval '1 hour'))`,
 			]);
 			const unauth = await fetch(endpoint, {
 				method: "POST",
@@ -182,7 +182,7 @@ for (const unit of [1, 2, 3])
 			const other = unit === 3 ? 1 : unit + 1;
 			const otherBase = `${origin}/aprender/fmc/prova-${other}`;
 			const otherQuestion = getExamDefinition(other, "fmc").questions[0];
-			await db.$executeRaw`INSERT INTO "LearningPointProgress" ("userId","pointId","completedAt") SELECT ${id},id,now() FROM "TrailPoint" WHERE "trailSlug"='fmc' AND number BETWEEN ${(other - 1) * 6 + 1} AND ${other * 6}`;
+			await db.$executeRaw`INSERT INTO "LearningPointProgress" ("userId","pointId","completedAt") SELECT ${id},id,now() FROM "TrailPoint" WHERE "trailSlug"='fmc' AND number BETWEEN ${(other - 1) * 20 + 1} AND ${other * 20}`;
 			const cross = await fetch(`${otherBase}/responder`, {
 				method: "POST",
 				headers: { cookie, origin },

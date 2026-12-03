@@ -33,14 +33,24 @@ test("primeiro acesso protege as métricas, exige a troca e invalida o login tem
 				text,
 			);
 		const submit = (fields) =>
-			evaluate(`(() => {
-			const form = document.querySelector('main form');
-			for (const [name, value] of Object.entries(${JSON.stringify(fields)})) form.elements.namedItem(name).value = value;
-			form.requestSubmit();
-		})()`);
+			until(
+				() =>
+					evaluate(`(() => {
+						const form = document.querySelector('main form');
+						const button = form?.querySelector('button[type="submit"]');
+						const fields = Object.entries(${JSON.stringify(fields)});
+						if (!button || button.disabled || fields.some(([name]) => !form.elements.namedItem(name))) return false;
+						for (const [name, value] of fields) form.elements.namedItem(name).value = value;
+						button.click();
+						return true;
+					})()`),
+				"formulário pronto para envio",
+			);
 		const login = (username, password) => submit({ username, password });
 		await go(url, "Painel administrativo");
 		await login("admin", "admin");
+		await see("Usuário ou senha incorretos.");
+		await login("admin", setupToken);
 		await see("Configure seu acesso ao painel");
 		assert.equal(
 			await evaluate("document.querySelector('main dl') === null"),
@@ -55,12 +65,16 @@ test("primeiro acesso protege as métricas, exige a troca e invalida o login tem
 			password,
 			confirmPassword: password,
 		};
-		await submit({ ...credentials, setupToken: "incorreto" });
+		assert.equal(
+			await evaluate("document.querySelector('[name=setupToken]') === null"),
+			true,
+		);
+		await submit({ ...credentials, confirmPassword: "confirmacao-invalida" });
 		await see("Confira o usuário");
 		const [pending] =
 			await db.$queryRaw`SELECT count(*)::int AS count FROM "AdminCredential"`;
 		assert.equal(pending.count, 0);
-		await submit({ ...credentials, setupToken });
+		await submit(credentials);
 		await see("Métricas do trilbit");
 		const [saved] =
 			await db.$queryRaw`SELECT username, salt, "passwordHash" FROM "AdminCredential" WHERE id=1`;
@@ -79,6 +93,55 @@ test("primeiro acesso protege as métricas, exige a troca e invalida o login tem
 		await login("admin", "admin");
 		await see("Usuário ou senha incorretos.");
 		await login(credentials.username, password);
+		await see("Métricas do trilbit");
+
+		const beforeRotation = (
+			await send("Network.getCookies", { urls: [url] })
+		).cookies.find(({ name }) => name === "trilbit-admin");
+		assert.ok(beforeRotation?.httpOnly);
+		const changeUrl = `${url}?senha=alterar`;
+		const newPassword = "nova-senha-exclusiva-de-teste";
+		await go(changeUrl, "Alterar senha do painel");
+		await submit({
+			currentPassword: "senha-atual-incorreta",
+			password: newPassword,
+			confirmPassword: newPassword,
+		});
+		await see("Confira a senha atual");
+		await submit({
+			currentPassword: password,
+			password: newPassword,
+			confirmPassword: newPassword,
+		});
+		await see("Senha alterada.");
+		const rotated = (
+			await send("Network.getCookies", { urls: [url] })
+		).cookies.find(({ name }) => name === "trilbit-admin");
+		assert.ok(rotated?.httpOnly);
+		assert.notEqual(rotated.value, beforeRotation.value);
+
+		const staleSession = await fetch(url, {
+			headers: {
+				cookie: `${beforeRotation.name}=${beforeRotation.value}`,
+			},
+		});
+		assert.match(await staleSession.text(), /<h1>Painel administrativo<\/h1>/);
+
+		await evaluate(
+			"document.querySelector('main header form').requestSubmit()",
+		);
+		await see("Painel administrativo");
+		await login(credentials.username, password);
+		await see("Usuário ou senha incorretos.");
+		await go(url, "Painel administrativo");
+		await until(
+			() =>
+				evaluate(
+					"location.search === '' && document.readyState === 'complete'",
+				),
+			"novo formulário de login",
+		);
+		await login(credentials.username, newPassword);
 		await see("Métricas do trilbit");
 	} finally {
 		await browser?.close();

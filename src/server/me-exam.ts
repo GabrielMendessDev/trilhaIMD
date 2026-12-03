@@ -1,14 +1,20 @@
-import { fmcCurriculum } from "~/domain/fmc-curriculum";
+import { fmcUnits } from "~/domain/fmc-curriculum";
 import type { ExamTrail, ExamUnit } from "~/domain/me-exams";
 import "server-only";
 import { elementarCurriculum } from "~/domain/elementar-curriculum";
 import { db } from "./db";
+import { getPublishedPoints } from "./learning";
 import { answersSchema, examSchema } from "./me-exam-bank.mjs";
 
-function curriculumUnit(number: ExamUnit, trail: ExamTrail) {
-	const unit = (
-		trail === "fmc" ? fmcCurriculum : elementarCurriculum
-	).unidades.find((unit) => unit.unidade === number);
+export async function examUnitBounds(number: ExamUnit, trail: ExamTrail) {
+	const units =
+		trail === "fmc"
+			? fmcUnits(
+					(await getPublishedPoints())?.filter((point) => point.trail === "fmc")
+						.length ?? 0,
+				)
+			: elementarCurriculum.unidades;
+	const unit = units.find((unit) => unit.unidade === number);
 	if (!unit)
 		throw new Error(`Unidade ${number} ausente do manifesto de ${trail}`);
 	return unit;
@@ -51,7 +57,7 @@ export async function canTakeExam(
 	number: ExamUnit,
 	trail: ExamTrail = "elementar",
 ) {
-	const unitOne = curriculumUnit(number, trail);
+	const unitOne = await examUnitBounds(number, trail);
 	const rows = await db.$queryRaw<{ unlocked: boolean }[]>`
  SELECT count(*) = ${unitOne.fim - unitOne.inicio + 1} AND count(g."completedAt") = ${unitOne.fim - unitOne.inicio + 1} AS unlocked
  FROM "TrailPoint" p LEFT JOIN "LearningPointProgress" g

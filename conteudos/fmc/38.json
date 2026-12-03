@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 38,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-38",
+      "titulo": "Períodos e repetições de potências",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Períodos e repetições de potências",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "a^(p−1) ≡ 1 (mod p)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.",
+            "exemplo": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? Onze é primo e não divide dois; a potência de expoente dez deixa resto um.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "0"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Onze é primo e não divide dois; a potência de expoente dez deixa resto um.",
+            "exemplo": "Por que a regra não garante que 7⁶ deixe resto um módulo 7? Nesse caso todas as potências positivas da base deixam resto zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "1"
+              },
+              {
+                "id": "b",
+                "texto": "2"
+              },
+              {
+                "id": "c",
+                "texto": "10"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Períodos e repetições de potências",
+            "assunto": "Períodos e repetições de potências",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "1 — Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Por que a regra não garante que 7⁶ deixe resto um módulo 7?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Nesse caso todas as potências positivas da base deixam resto zero.",
+            "exemplo": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O expoente é par."
+              },
+              {
+                "id": "b",
+                "texto": "Sete não é primo."
+              },
+              {
+                "id": "c",
+                "texto": "A base 7 é divisível pelo módulo."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? A resposta é “1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.",
+            "exemplo": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? Onze é primo e não divide dois; a potência de expoente dez deixa resto um.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Nesse caso todas as potências positivas da base deixam resto zero."
+              },
+              {
+                "id": "b",
+                "texto": "Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica."
+              },
+              {
+                "id": "c",
+                "texto": "Onze é primo e não divide dois; a potência de expoente dez deixa resto um."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Aplicar a regra quando o módulo é composto ou quando o primo divide a base."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.",
+            "exemplo": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Aplicar a regra quando o módulo é composto ou quando o primo divide a base."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? A resposta é “1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Onze é primo e não divide dois; a potência de expoente dez deixa resto um.",
+            "exemplo": "Por que a regra não garante que 7⁶ deixe resto um módulo 7? Nesse caso todas as potências positivas da base deixam resto zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Onze é primo e não divide dois; a potência de expoente dez deixa resto um."
+              },
+              {
+                "id": "b",
+                "texto": "Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica."
+              },
+              {
+                "id": "c",
+                "texto": "Nesse caso todas as potências positivas da base deixam resto zero."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Onze é primo e não divide dois; a potência de expoente dez deixa resto um."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Por que a regra não garante que 7⁶ deixe resto um módulo 7? A resposta é “A base 7 é divisível pelo módulo.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Nesse caso todas as potências positivas da base deixam resto zero.",
+            "exemplo": "Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica."
+              },
+              {
+                "id": "b",
+                "texto": "Onze é primo e não divide dois; a potência de expoente dez deixa resto um."
+              },
+              {
+                "id": "c",
+                "texto": "Nesse caso todas as potências positivas da base deixam resto zero."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Períodos e repetições de potências”?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.",
+            "exemplo": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? Onze é primo e não divide dois; a potência de expoente dez deixa resto um.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "decompor → reduzir → verificar"
+              },
+              {
+                "id": "b",
+                "texto": "a^(p−1) ≡ 1 (mod p)"
+              },
+              {
+                "id": "c",
+                "texto": "soma ponderada mod m"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Nesse caso todas as potências positivas da base deixam resto zero."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Aplicar a regra quando o módulo é composto ou quando o primo divide a base.",
+            "exemplo": "Por que a regra não garante que 7⁶ deixe resto um módulo 7? Nesse caso todas as potências positivas da base deixam resto zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p."
+              },
+              {
+                "id": "b",
+                "texto": "Aplicar a regra quando o módulo é composto ou quando o primo divide a base."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quais hipóteses permitem usar a^(p−1)≡1 (mod p)?",
+            "assunto": "Períodos e repetições de potências",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A primalidade do módulo e a não divisibilidade são as condições do pequeno teorema de Fermat.",
+            "exemplo": "Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? Onze é primo e não divide dois; a potência de expoente dez deixa resto um.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "a=p."
+              },
+              {
+                "id": "b",
+                "texto": "p primo e p não divide a."
+              },
+              {
+                "id": "c",
+                "texto": "p positivo, sem outras condições."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -3,13 +3,24 @@ import { fileURLToPath } from "node:url";
 import { pointSchema } from "./esquema-conteudo.mjs";
 
 const directory = new URL("../conteudos/fmc/", import.meta.url);
+const manifest = JSON.parse(
+	await readFile(new URL("manifesto.json", directory), "utf8"),
+);
 const importRequested = process.argv.slice(2).join(" ") === "--importar";
 if (process.argv.length > 2 && !importRequested)
 	throw new Error(
 		"Use sem argumentos para validar, ou --importar para publicar.",
 	);
+if (
+	manifest.versao !== 2 ||
+	manifest.passos.length !== 60 ||
+	manifest.unidades.length !== 3
+)
+	throw new Error(
+		"O manifesto de FMC 1 deve conter três unidades e 60 pontos.",
+	);
 const files = await Promise.all(
-	Array.from({ length: 18 }, async (_, i) =>
+	manifest.passos.map(async (_, i) =>
 		pointSchema.parse(
 			JSON.parse(
 				await readFile(
@@ -20,10 +31,20 @@ const files = await Promise.all(
 		),
 	),
 );
-for (const [i, f] of files.entries())
-	if (f.trilha !== "fmc" || f.ponto !== i + 1)
+for (const [i, f] of files.entries()) {
+	const [activity] = f.atividades;
+	if (
+		f.trilha !== "fmc" ||
+		f.ponto !== i + 1 ||
+		manifest.passos[i].ponto !== f.ponto ||
+		f.atividades.length !== 1 ||
+		activity.id !== `fmc-v2-passo-${String(f.ponto).padStart(2, "0")}` ||
+		activity.questoes.length !== manifest.passos[i].telas ||
+		activity.questoes.length < 10
+	)
 		throw new Error("Sequência de passos inválida.");
-console.log("Validados 18 passos antes de qualquer gravação.");
+}
+console.log(`Validados ${files.length} pontos antes de qualquer gravação.`);
 
 const modes = { conteudo: "CONTENT", questao: "QUESTION", mista: "MIXED" };
 const types = {
@@ -78,7 +99,7 @@ if (importRequested) {
 					catalog.map((a) => [`${a.number}:${a.slug}`, a]),
 				);
 				const same =
-					catalog.length === 18 &&
+					catalog.length === files.length &&
 					content.length === 0 &&
 					files.every((f) =>
 						f.atividades.every((a) => {
@@ -110,7 +131,15 @@ if (importRequested) {
 				);
 				console.log(`Backup do catálogo anterior: ${fileURLToPath(backup)}`);
 				if (usage.progress || usage.readings || usage.supports) {
-					const archiveSlug = "fmc-v0-20261124";
+					if (catalog.some(({ slug }) => slug.startsWith("fmc-v2-")))
+						throw new Error(
+							"Esta versão de FMC 1 já tem progresso. Uma reestruturação precisa de uma nova versão do catálogo.",
+						);
+					const version = catalog.some(({ slug }) => slug.startsWith("fmc-v1-"))
+						? 1
+						: 0;
+					const archiveSlug =
+						version === 1 ? "fmc-v1-20261203" : "fmc-v0-20261124";
 					const priorArchive =
 						await tx.$queryRaw`SELECT slug FROM "LearningTrail" WHERE slug=${archiveSlug}`;
 					if (priorArchive.length)
@@ -123,25 +152,63 @@ if (importRequested) {
 						`Versão anterior arquivada com ${usage.progress} registros de progresso. IDs, tentativas, conclusões, XP, leituras e auxílios foram preservados.`,
 					);
 				}
+				const points = files.map(({ ponto }) => ponto);
+				const activities = JSON.stringify(
+					files.flatMap(({ ponto, atividades }) =>
+						atividades.map(({ id, titulo, questoes }) => ({
+							point: ponto,
+							slug: id,
+							title: titulo,
+							entries: questoes.map(dataOf),
+						})),
+					),
+				);
 				await tx.$executeRaw`INSERT INTO "LearningTrail" (slug,name) VALUES ('fmc','Fundamentos Matemáticos da Computação I') ON CONFLICT (slug) DO NOTHING`;
-				for (const f of files) {
-					await tx.$executeRaw`INSERT INTO "TrailPoint" ("trailSlug",number) VALUES ('fmc',${f.ponto}) ON CONFLICT ("trailSlug",number) DO NOTHING`;
-					const [point] =
-						await tx.$queryRaw`SELECT id FROM "TrailPoint" WHERE "trailSlug"='fmc' AND number=${f.ponto}`;
-					await tx.$executeRaw`DELETE FROM "TrailPointContent" WHERE "pointId"=${point.id}`;
-					for (const a of f.atividades) {
-						await tx.$executeRaw`DELETE FROM "LearningActivity" WHERE "pointId"=${point.id} AND slug<>${a.id}`;
-						const [saved] =
-							await tx.$queryRaw`INSERT INTO "LearningActivity" ("pointId",slug,title) VALUES (${point.id},${a.id},${a.titulo}) ON CONFLICT ("pointId",slug) DO UPDATE SET title=EXCLUDED.title RETURNING id`;
-						for (const e of a.questoes) {
-							const d = dataOf(e);
-							await tx.$executeRaw`INSERT INTO "LearningEntry" ("activityId",number,position,mode,type,prompt,media,payload,answer,content) VALUES (${saved.id},${d.number},${d.position},${d.mode}::"LearningEntryMode",${d.type}::"LearningQuestionType",${d.prompt},${d.media === null ? null : JSON.stringify(d.media)}::jsonb,${d.payload === null ? null : JSON.stringify(d.payload)}::jsonb,${d.answer === null ? null : JSON.stringify(d.answer)}::jsonb,${d.content === null ? null : JSON.stringify(d.content)}::jsonb) ON CONFLICT ("activityId",number) DO UPDATE SET position=EXCLUDED.position,mode=EXCLUDED.mode,type=EXCLUDED.type,prompt=EXCLUDED.prompt,media=EXCLUDED.media,payload=EXCLUDED.payload,answer=EXCLUDED.answer,content=EXCLUDED.content`;
-						}
-						await tx.$executeRaw`DELETE FROM "LearningEntry" WHERE "activityId"=${saved.id} AND number>17`;
-					}
-				}
+				await tx.$executeRaw`
+					INSERT INTO "TrailPoint" ("trailSlug",number)
+					SELECT 'fmc', number FROM unnest(${points}::int[]) AS point(number)
+					ON CONFLICT ("trailSlug",number) DO NOTHING`;
+				await tx.$executeRaw`
+					DELETE FROM "TrailPointContent" c USING "TrailPoint" p
+					WHERE c."pointId"=p.id AND p."trailSlug"='fmc' AND p.number=ANY(${points}::int[])`;
+				await tx.$executeRaw`
+					DELETE FROM "LearningActivity" a USING "TrailPoint" p
+					WHERE a."pointId"=p.id AND p."trailSlug"='fmc' AND p.number=ANY(${points}::int[])
+						AND NOT EXISTS (
+							SELECT 1 FROM jsonb_to_recordset(${activities}::jsonb) AS incoming(point int, slug text)
+							WHERE incoming.point=p.number AND incoming.slug=a.slug
+						)`;
+				await tx.$executeRaw`
+					INSERT INTO "LearningActivity" ("pointId",slug,title)
+					SELECT p.id, incoming.slug, incoming.title
+					FROM jsonb_to_recordset(${activities}::jsonb) AS incoming(point int, slug text, title text)
+					JOIN "TrailPoint" p ON p."trailSlug"='fmc' AND p.number=incoming.point
+					ON CONFLICT ("pointId",slug) DO UPDATE SET title=EXCLUDED.title`;
+				await tx.$executeRaw`
+					INSERT INTO "LearningEntry" ("activityId",number,position,mode,type,prompt,media,payload,answer,content)
+					SELECT a.id, e.number, e.position, e.mode::"LearningEntryMode", e.type::"LearningQuestionType",
+						e.prompt, e.media, e.payload, e.answer, e.content
+					FROM jsonb_to_recordset(${activities}::jsonb) AS incoming(point int, slug text, entries jsonb)
+					JOIN "TrailPoint" p ON p."trailSlug"='fmc' AND p.number=incoming.point
+					JOIN "LearningActivity" a ON a."pointId"=p.id AND a.slug=incoming.slug
+					CROSS JOIN LATERAL jsonb_to_recordset(incoming.entries) AS e(
+						number int, position int, mode text, type text, prompt text, media jsonb, payload jsonb, answer jsonb, content jsonb
+					)
+					ON CONFLICT ("activityId",number) DO UPDATE SET
+						position=EXCLUDED.position,mode=EXCLUDED.mode,type=EXCLUDED.type,prompt=EXCLUDED.prompt,
+						media=EXCLUDED.media,payload=EXCLUDED.payload,answer=EXCLUDED.answer,content=EXCLUDED.content`;
+				await tx.$executeRaw`
+					DELETE FROM "LearningEntry" e USING "LearningActivity" a, "TrailPoint" p
+					WHERE e."activityId"=a.id AND a."pointId"=p.id
+						AND p."trailSlug"='fmc' AND p.number=ANY(${points}::int[])
+						AND NOT EXISTS (
+							SELECT 1
+							FROM jsonb_to_recordset(${activities}::jsonb) AS incoming(point int, slug text, entries jsonb)
+							CROSS JOIN LATERAL jsonb_to_recordset(incoming.entries) AS expected(number int)
+							WHERE incoming.point=p.number AND incoming.slug=a.slug AND expected.number=e.number
+						)`;
 				console.log(
-					"Publicados 18 passos em uma transação, sem alterar as outras trilhas.",
+					`Publicados ${files.length} pontos em uma transação, sem alterar as outras trilhas.`,
 				);
 			},
 			{ isolationLevel: "Serializable", timeout: 120000 },

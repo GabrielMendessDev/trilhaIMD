@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 28,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-28",
+      "titulo": "Primos, compostos e o caso do um",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Primos, compostos e o caso do um",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "p primo ⇒ divisores positivos {1,p}"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.",
+            "exemplo": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? Como 49 = 7·7, há um divisor além de um e do próprio número.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Sim, em 3 grupos iguais."
+              },
+              {
+                "id": "b",
+                "texto": "Sim, em 7 grupos iguais."
+              },
+              {
+                "id": "c",
+                "texto": "Não, 29 é primo."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Como 49 = 7·7, há um divisor além de um e do próprio número.",
+            "exemplo": "Qual número é primo? Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "7"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Primos, compostos e o caso do um",
+            "assunto": "Primos, compostos e o caso do um",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "Não, 29 é primo. — Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual número é primo?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.",
+            "exemplo": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "21"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? A resposta é “Não, 29 é primo.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.",
+            "exemplo": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? Como 49 = 7·7, há um divisor além de um e do próprio número.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Como 49 = 7·7, há um divisor além de um e do próprio número."
+              },
+              {
+                "id": "b",
+                "texto": "Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto."
+              },
+              {
+                "id": "c",
+                "texto": "Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Chamar 1 de primo ou dizer que todo ímpar é primo."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.",
+            "exemplo": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Chamar 1 de primo ou dizer que todo ímpar é primo."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Como 49 = 7·7, há um divisor além de um e do próprio número.",
+            "exemplo": "Qual número é primo? Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto."
+              },
+              {
+                "id": "b",
+                "texto": "Como 49 = 7·7, há um divisor além de um e do próprio número."
+              },
+              {
+                "id": "c",
+                "texto": "Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Como 49 = 7·7, há um divisor além de um e do próprio número."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual número é primo? A resposta é “2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.",
+            "exemplo": "Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto."
+              },
+              {
+                "id": "b",
+                "texto": "Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada."
+              },
+              {
+                "id": "c",
+                "texto": "Como 49 = 7·7, há um divisor além de um e do próprio número."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Primos, compostos e o caso do um”?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.",
+            "exemplo": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? Como 49 = 7·7, há um divisor além de um e do próprio número.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)"
+              },
+              {
+                "id": "b",
+                "texto": "mdc: mínimo; mmc: máximo"
+              },
+              {
+                "id": "c",
+                "texto": "p primo ⇒ divisores positivos {1,p}"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Chamar 1 de primo ou dizer que todo ímpar é primo.",
+            "exemplo": "Qual número é primo? Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário."
+              },
+              {
+                "id": "c",
+                "texto": "Chamar 1 de primo ou dizer que todo ímpar é primo."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Para testar se 97 é primo por divisões, quais primos bastam?",
+            "assunto": "Primos, compostos e o caso do um",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um composto possui divisor primo até sua raiz; √97 é menor que 10.",
+            "exemplo": "Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? Como 49 = 7·7, há um divisor além de um e do próprio número.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Somente 2."
+              },
+              {
+                "id": "b",
+                "texto": "Todos os primos até 97."
+              },
+              {
+                "id": "c",
+                "texto": "2,3,5 e 7."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,8 +4,8 @@
   "ponto": 12,
   "atividades": [
     {
-      "id": "fmc-v1-passo-12",
-      "titulo": "Ciclos, códigos e missão dos inteiros",
+      "id": "fmc-v2-passo-12",
+      "titulo": "Prova direta e paridade",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Um calendário, um dígito verificador e uma cifra podem compartilhar a mesma ideia: descartar parte da informação e trabalhar com restos. É preciso saber o que cada modelo realmente garante."
+                "texto": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Primos, potências modulares e inversos."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Ciclos, códigos e missão dos inteiros",
+            "titulo": "Prova direta e paridade",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma posição circular é calculada reduzindo deslocamentos módulo o tamanho do ciclo. Um dígito verificador simples pode ser escolhido para que uma soma ponderada seja congruente a zero; essa regra detecta certos erros, mas não todos. Para primo p e a não múltiplo de p, o pequeno teorema de Fermat dá a^(p−1)≡1 (mod p). Em um exemplo didático RSA, dois primos distintos p,q dão n=pq e φ(n)=(p−1)(q−1); escolhemos e coprimo a φ(n) e d inverso de e nesse módulo. Mensagens são resíduos módulo n e a operação envolve exponenciação modular. Os números pequenos usados aqui servem apenas para estudo."
+                "texto": "A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
+                "leitura": "A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "a^(p−1)≡1 (mod p), p primo e p∤a"
+                    "valor": "n par ⇔ n = 2k, k ∈ ℤ"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "No ciclo das horas 0,…,23, que hora vem 17 horas após as 19?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "19+17=36 e 36≡12 (mod 24).",
+            "enunciado": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A soma a + b é inteira, então o resultado é um múltiplo de dois.",
+            "exemplo": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? A própria expressão coincide com a definição de número par.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "12."
+                "texto": "2a + 2b = 2(a + b)."
               },
               {
                 "id": "b",
-                "texto": "36."
+                "texto": "2a + 2b = a + b."
               },
               {
                 "id": "c",
-                "texto": "2."
+                "texto": "Basta testar 4 + 6."
               }
             ],
             "gabarito": "a"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Ciclos descartam voltas completas, que são múltiplos do tamanho do ciclo. A condição de coprimalidade permite desfazer uma multiplicação no anel de resíduos. No exemplo RSA, a relação ed≡1 (mod φ(n)) é o vínculo entre os expoentes; a justificativa completa também considera separadamente os fatores primos do módulo."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual d∈{0,…,9} torna 7+8+d congruente a 0 módulo 10?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "A soma inicial é 15; somar 5 leva a 20, múltiplo de 10.",
+            "enunciado": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A própria expressão coincide com a definição de número par.",
+            "exemplo": "Como representar um inteiro ímpar qualquer? Todo inteiro ímpar deixa resto um na divisão por dois.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "3."
+                "texto": "A tela exibiu 4 e 6 em dois testes."
               },
               {
                 "id": "b",
-                "texto": "0."
+                "texto": "O contador nunca vale zero."
               },
               {
                 "id": "c",
-                "texto": "5."
+                "texto": "O dobro é 2n com n inteiro."
               }
             ],
             "gabarito": "c"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Ciclos, códigos e missão dos inteiros",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
+            "enunciado": "Exemplo guiado · Prova direta e paridade",
+            "assunto": "Prova direta e paridade",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Use p=5 e q=11: n=55 e φ(n)=4·10=40. Escolha e=3."
+                    "texto": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "O inverso é d=27, pois 3·27=81≡1 (mod 40). Para a mensagem 7, calcule c=7³ mod 55=13."
+                    "texto": "A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "A decodificação calcula 13²⁷ mod 55=7. Faça as potências por quadrados sucessivos e reduza a cada multiplicação; não confunda φ(n)=40 com o módulo das mensagens, n=55."
+                    "texto": "2a + 2b = 2(a + b). — A soma a + b é inteira, então o resultado é um múltiplo de dois."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Duas mensagens têm a mesma soma módulo 10. O que podemos concluir?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "Mensagens diferentes podem produzir o mesmo resto; isso é uma colisão da checagem.",
+            "enunciado": "Como representar um inteiro ímpar qualquer?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Todo inteiro ímpar deixa resto um na divisão por dois.",
+            "exemplo": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? A soma a + b é inteira, então o resultado é um múltiplo de dois.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "A checagem detecta todo erro possível."
+                "texto": "Somente 3 e 5."
               },
               {
                 "id": "b",
-                "texto": "A checagem sozinha não garante que as mensagens sejam iguais."
+                "texto": "2k + 1, com k inteiro."
               },
               {
                 "id": "c",
-                "texto": "As mensagens são necessariamente iguais."
+                "texto": "2k, com k inteiro."
               }
             ],
             "gabarito": "b"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quais hipóteses permitem usar a^(p−1)≡1 (mod p)?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "A primalidade do módulo e a não divisibilidade são as condições do pequeno teorema de Fermat.",
+            "enunciado": "O caso dizia: Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? A resposta é “2a + 2b = 2(a + b).”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A soma a + b é inteira, então o resultado é um múltiplo de dois.",
+            "exemplo": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? A própria expressão coincide com a definição de número par.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "p primo e p não divide a."
+                "texto": "A soma a + b é inteira, então o resultado é um múltiplo de dois."
               },
               {
                 "id": "b",
-                "texto": "p positivo, sem outras condições."
+                "texto": "A própria expressão coincide com a definição de número par."
               },
               {
                 "id": "c",
-                "texto": "a=p."
+                "texto": "Todo inteiro ímpar deixa resto um na divisão por dois."
               }
             ],
             "gabarito": "a"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma soma verificadora igual não prova que dois arquivos são iguais. E as hipóteses de Fermat importam: a^(p−1)≡1 requer p primo e a não divisível por p. O exemplo de criptografia com números pequenos não é uma receita de segurança para sistemas reais."
+                "texto": "Atalho que dá errado: Testar três exemplos e apresentar isso como prova universal."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é o resto de 3¹⁰⁰ por 7?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "3⁶≡1 e 100 deixa resto 4 na divisão por 6. Assim 3¹⁰⁰≡3⁴=81≡4.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.",
+            "exemplo": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? A soma a + b é inteira, então o resultado é um múltiplo de dois.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "b",
-                "texto": "3."
+                "texto": "Testar três exemplos e apresentar isso como prova universal."
               },
               {
                 "id": "c",
-                "texto": "4."
+                "texto": "Explicar a decisão com os dados do enunciado."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "b"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "No exemplo p=5 e q=11, quanto valem n e φ(n)?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "n é o produto dos primos; φ(n) é (5−1)(11−1)=40.",
+            "enunciado": "O caso dizia: Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? A resposta é “O dobro é 2n com n inteiro.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A própria expressão coincide com a definição de número par.",
+            "exemplo": "Como representar um inteiro ímpar qualquer? Todo inteiro ímpar deixa resto um na divisão por dois.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "n=16 e φ(n)=10."
+                "texto": "A soma a + b é inteira, então o resultado é um múltiplo de dois."
               },
               {
                 "id": "b",
-                "texto": "n=55 e φ(n)=40."
+                "texto": "Todo inteiro ímpar deixa resto um na divisão por dois."
               },
               {
                 "id": "c",
-                "texto": "n=40 e φ(n)=55."
+                "texto": "A própria expressão coincide com a definição de número par."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Modele ciclos de horários e checagens aritméticas declarando exatamente o módulo. Ao explicar um algoritmo, separe a propriedade matemática demonstrada das garantias adicionais exigidas por uma aplicação real."
+                "texto": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A própria expressão coincide com a definição de número par."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Por que e=3 admite inverso módulo 40?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "A coprimalidade é exatamente a condição de existência do inverso.",
+            "enunciado": "O caso dizia: Como representar um inteiro ímpar qualquer? A resposta é “2k + 1, com k inteiro.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Todo inteiro ímpar deixa resto um na divisão por dois.",
+            "exemplo": "Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? A soma a + b é inteira, então o resultado é um múltiplo de dois.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Porque mdc(3,40)=1."
+                "texto": "A própria expressão coincide com a definição de número par."
               },
               {
                 "id": "b",
-                "texto": "Porque 3 divide 40."
+                "texto": "Todo inteiro ímpar deixa resto um na divisão por dois."
               },
               {
                 "id": "c",
-                "texto": "Porque 40 é primo."
+                "texto": "A soma a + b é inteira, então o resultado é um múltiplo de dois."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual d resolve 3d≡1 (mod 40)?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "3·27=81=2·40+1.",
+            "enunciado": "Qual ferramenta resume a regra de “Prova direta e paridade”?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.",
+            "exemplo": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? A própria expressão coincide com a definição de número par.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "13."
+                "texto": "n par ⇔ n = 2k, k ∈ ℤ"
               },
               {
                 "id": "b",
-                "texto": "3."
+                "texto": "p ⇒ q equivale a ¬q ⇒ ¬p"
               },
               {
                 "id": "c",
-                "texto": "27."
+                "texto": "p e ¬p não podem valer juntos"
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma posição circular é calculada reduzindo deslocamentos módulo o tamanho do ciclo. Um dígito verificador simples pode ser escolhido para que uma soma ponderada seja congruente a zero; essa regra detecta certos erros, mas não todos. Para primo p e a não múltiplo de p, o pequeno teorema de Fermat dá a^(p−1)≡1 (mod p). Em um exemplo didático RSA, dois primos distintos p,q dão n=pq e φ(n)=(p−1)(q−1); escolhemos e coprimo a φ(n) e d inverso de e nesse módulo. Mensagens são resíduos módulo n e a operação envolve exponenciação modular. Os números pequenos usados aqui servem apenas para estudo."
+                "texto": "A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: Todo inteiro ímpar deixa resto um na divisão por dois."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§1.6–1.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale 7³ mod 55?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "7³=343=6·55+13.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Testar três exemplos e apresentar isso como prova universal.",
+            "exemplo": "Como representar um inteiro ímpar qualquer? Todo inteiro ímpar deixa resto um na divisão por dois.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "18."
+                "texto": "Testar três exemplos e apresentar isso como prova universal."
               },
               {
                 "id": "b",
-                "texto": "13."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "c",
-                "texto": "7."
+                "texto": "A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Na missão RSA didática, quais módulos têm papéis diferentes?",
-            "assunto": "Ciclos, códigos e missão dos inteiros",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar aritmética modular em ciclos, verificação e um exemplo didático de criptografia.",
-            "explicacao": "O produto n=pq é o módulo da exponenciação; φ(n) orienta a escolha dos expoentes inversos.",
+            "enunciado": "Se n=2k+1, qual expressão mostra que n² é ímpar?",
+            "assunto": "Prova direta e paridade",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Expandir (2k+1)² dá 4k²+4k+1, que tem a forma 2m+1.",
+            "exemplo": "Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? A própria expressão coincide com a definição de número par.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "55 para as mensagens e 40 para relacionar os expoentes."
+                "texto": "n²=2(2k²+2k)+1."
               },
               {
                 "id": "b",
-                "texto": "40 para as mensagens e 55 para os expoentes."
+                "texto": "n²=2k²+1."
               },
               {
                 "id": "c",
-                "texto": "Apenas o módulo 3 é utilizado."
+                "texto": "n²=4k²+1, sempre."
               }
             ],
             "gabarito": "a"

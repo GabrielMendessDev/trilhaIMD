@@ -4,8 +4,8 @@
   "ponto": 16,
   "atividades": [
     {
-      "id": "fmc-v1-passo-16",
-      "titulo": "Restrições, sobreposições e princípio das gavetas",
+      "id": "fmc-v2-passo-16",
+      "titulo": "Indução aplicada a somas",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Vinte alunos usam uma ferramenta e quinze usam outra. A soma 35 não informa quantos alunos distintos usam alguma delas: pessoas podem estar nas duas listas."
+                "texto": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Conjuntos, contagem aditiva e combinações."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Restrições, sobreposições e princípio das gavetas",
+            "titulo": "Indução aplicada a somas",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para conjuntos finitos, a cardinalidade da união de dois conjuntos é a soma de suas cardinalidades menos a da interseção. Para três conjuntos, somamos os tamanhos individuais, subtraímos as três interseções de pares e adicionamos a interseção tripla. No princípio das gavetas, distribuir N objetos em k≥1 caixas garante uma caixa com pelo menos ⌈N/k⌉ objetos. São garantias de existência, não uma indicação de qual caixa atingirá o limite."
+                "texto": "Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
+                "leitura": "Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "card(A∪B)=card(A)+card(B)−card(A∩B)"
+                    "valor": "1 + ⋯ + n = n(n+1)/2"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se A tem 20 elementos, B tem 15 e A∩B tem 6, quantos elementos tem A∪B?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "20+15−6=29, corrigindo a dupla contagem dos elementos comuns.",
+            "enunciado": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.",
+            "exemplo": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? O limite superior aumenta exatamente em uma unidade.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "35."
+                "texto": "10"
               },
               {
                 "id": "b",
-                "texto": "41."
+                "texto": "25"
               },
               {
                 "id": "c",
-                "texto": "29."
+                "texto": "15"
               }
             ],
             "gabarito": "c"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Na soma de dois tamanhos, um elemento da interseção aparece duas vezes e deve ficar uma. Com três conjuntos, um elemento da interseção tripla é contado três vezes, subtraído três vezes e, por isso, precisa ser adicionado uma vez. Para as gavetas, se todas as caixas tivessem menos que o limite necessário, a capacidade total não comportaria os N objetos."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Entre 1 e 30, quantos inteiros são divisíveis por 2 ou por 3?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "Há 15 múltiplos de 2, 10 de 3 e 5 de 6: 15+10−5=20.",
+            "enunciado": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O limite superior aumenta exatamente em uma unidade.",
+            "exemplo": "Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1? Colocando k + 1 em evidência, resta k/2 + 1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "15."
+                "texto": "2k + 1"
               },
               {
                 "id": "b",
-                "texto": "20."
+                "texto": "k + 1"
               },
               {
                 "id": "c",
-                "texto": "25."
+                "texto": "k"
               }
             ],
             "gabarito": "b"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Restrições, sobreposições e princípio das gavetas",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
+            "enunciado": "Exemplo guiado · Indução aplicada a somas",
+            "assunto": "Indução aplicada a somas",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Entre os inteiros de 1 a 30, quantos são divisíveis por 2 ou por 3? Há 15 múltiplos de 2 e 10 de 3."
+                    "texto": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Os múltiplos comuns são os múltiplos de 6: existem 5. Subtraia a contagem repetida: 15+10−5=20."
+                    "texto": "Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "O “ou” é inclusivo: 6 e 12 entram uma vez. Como há 30 inteiros no universo, 10 não são divisíveis por nenhum dos dois."
+                    "texto": "15 — Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Em um universo de 30 elementos, a união tem 20. Quantos estão fora dela?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "O complemento tem 30−20=10 elementos.",
+            "enunciado": "Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Colocando k + 1 em evidência, resta k/2 + 1.",
+            "exemplo": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "10."
+                "texto": "(k+1)(k+2)/2"
               },
               {
                 "id": "b",
-                "texto": "20."
+                "texto": "k(k+2)/2"
               },
               {
                 "id": "c",
-                "texto": "50."
+                "texto": "(k+1)²/2"
               }
             ],
             "gabarito": "a"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Treze pessoas são agrupadas por mês de nascimento. O que é garantido?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "Há 13 pessoas para 12 categorias, então alguma categoria contém ao menos duas.",
+            "enunciado": "O caso dizia: Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? A resposta é “15”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.",
+            "exemplo": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? O limite superior aumenta exatamente em uma unidade.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Todas nasceram no mesmo mês."
+                "texto": "O limite superior aumenta exatamente em uma unidade."
               },
               {
                 "id": "b",
-                "texto": "Cada mês tem ao menos uma pessoa."
+                "texto": "Colocando k + 1 em evidência, resta k/2 + 1."
               },
               {
                 "id": "c",
-                "texto": "Pelo menos duas nasceram no mesmo mês."
+                "texto": "Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15."
               }
             ],
             "gabarito": "c"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Não use inclusão-exclusão sem identificar o universo e as interseções. No princípio das gavetas, a garantia depende da pior distribuição possível; uma distribuição particular mais concentrada não muda esse limite garantido."
+                "texto": "Atalho que dá errado: Acrescentar o termo errado na passagem de k para k+1."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Dez objetos são distribuídos em três caixas. Qual ocupação mínima é garantida em alguma caixa?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "O teto de 10/3 é 4. A distribuição 4,3,3 mostra que não se garante 5.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.",
+            "exemplo": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Pelo menos 5 objetos."
+                "texto": "Acrescentar o termo errado na passagem de k para k+1."
               },
               {
                 "id": "b",
-                "texto": "Pelo menos 4 objetos."
+                "texto": "Explicar a decisão com os dados do enunciado."
               },
               {
                 "id": "c",
-                "texto": "Pelo menos 3 objetos."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "a"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Para garantir três objetos em alguma de cinco caixas, quantos objetos bastam e são necessários no pior caso?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "Com dez, é possível colocar dois por caixa. O décimo primeiro força uma caixa a chegar a três.",
+            "enunciado": "O caso dizia: Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? A resposta é “k + 1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O limite superior aumenta exatamente em uma unidade.",
+            "exemplo": "Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1? Colocando k + 1 em evidência, resta k/2 + 1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "11."
+                "texto": "Colocando k + 1 em evidência, resta k/2 + 1."
               },
               {
                 "id": "b",
-                "texto": "10."
+                "texto": "O limite superior aumenta exatamente em uma unidade."
               },
               {
                 "id": "c",
-                "texto": "15."
+                "texto": "Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Aplique essas ideias a listas sobrepostas, restrições de senhas e colisões em categorias. Distinguir “há uma repetição garantida” de “todos os grupos têm repetição” evita conclusões excessivas."
+                "texto": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O limite superior aumenta exatamente em uma unidade."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Na inclusão-exclusão de três conjuntos, o que fazemos com a interseção tripla após subtrair as interseções de pares?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "O elemento triplo teve saldo zero após as duas etapas anteriores; precisa aparecer uma vez.",
+            "enunciado": "O caso dizia: Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1? A resposta é “(k+1)(k+2)/2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Colocando k + 1 em evidência, resta k/2 + 1.",
+            "exemplo": "Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Subtraímos mais uma vez."
+                "texto": "Colocando k + 1 em evidência, resta k/2 + 1."
               },
               {
                 "id": "b",
-                "texto": "Ignoramos sempre."
+                "texto": "Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15."
               },
               {
                 "id": "c",
-                "texto": "Adicionamos uma vez."
+                "texto": "O limite superior aumenta exatamente em uma unidade."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantas sequências de quatro bits possuem ao menos um bit 1?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "Do total 2⁴=16, retire apenas 0000.",
+            "enunciado": "Qual ferramenta resume a regra de “Indução aplicada a somas”?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.",
+            "exemplo": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? O limite superior aumenta exatamente em uma unidade.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "14."
+                "texto": "P(n₀), P(k) ⇒ P(k+1)"
               },
               {
                 "id": "b",
-                "texto": "15."
+                "texto": "P(n₀), …, P(k) ⇒ P(k+1)"
               },
               {
                 "id": "c",
-                "texto": "16."
+                "texto": "1 + ⋯ + n = n(n+1)/2"
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para conjuntos finitos, a cardinalidade da união de dois conjuntos é a soma de suas cardinalidades menos a da interseção. Para três conjuntos, somamos os tamanhos individuais, subtraímos as três interseções de pares e adicionamos a interseção tripla. No princípio das gavetas, distribuir N objetos em k≥1 caixas garante uma caixa com pelo menos ⌈N/k⌉ objetos. São garantias de existência, não uma indicação de qual caixa atingirá o limite."
+                "texto": "Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: Colocando k + 1 em evidência, resta k/2 + 1."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se A e B são disjuntos, quanto vale a cardinalidade de A∪B?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "A interseção tem tamanho zero, então não há dupla contagem a corrigir.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Acrescentar o termo errado na passagem de k para k+1.",
+            "exemplo": "Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1? Colocando k + 1 em evidência, resta k/2 + 1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "A soma das cardinalidades de A e B."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "b",
-                "texto": "A soma mais 1."
+                "texto": "Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese."
               },
               {
                 "id": "c",
-                "texto": "O produto das cardinalidades."
+                "texto": "Acrescentar o termo errado na passagem de k para k+1."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se um cadastro associa 101 pessoas a apenas 100 códigos possíveis, o que é garantido?",
-            "assunto": "Restrições, sobreposições e princípio das gavetas",
-            "orientacao": "Retome a definição e as condições do problema. Aplicar inclusão-exclusão e o princípio das gavetas com domínios finitos.",
-            "explicacao": "As gavetas garantem pelo menos uma colisão, mas não determinam a quantidade exata de colisões.",
+            "enunciado": "Qual é a soma dos primeiros quatro números ímpares positivos?",
+            "assunto": "Indução aplicada a somas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "1+3+5+7=16, exemplo da identidade cuja soma é n².",
+            "exemplo": "Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? O limite superior aumenta exatamente em uma unidade.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Todas recebem códigos distintos."
+                "texto": "15."
               },
               {
                 "id": "b",
-                "texto": "Exatamente duas pessoas recebem o mesmo código, necessariamente."
+                "texto": "8."
               },
               {
                 "id": "c",
-                "texto": "Duas pessoas recebem o mesmo código."
+                "texto": "16."
               }
             ],
             "gabarito": "c"

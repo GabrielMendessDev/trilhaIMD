@@ -23,11 +23,12 @@ type StoredCredential = {
 	salt: string;
 	passwordHash: string;
 };
+type StoredAdmin = { mode: "stored" } & StoredCredential;
 type AdminCredentials =
 	| { mode: "setup"; weakEnvironmentPassword: boolean }
 	| { mode: "unavailable" }
 	| { mode: "environment"; username: string; password: string }
-	| ({ mode: "stored" } & StoredCredential);
+	| StoredAdmin;
 
 export async function readAdminCredentials(): Promise<AdminCredentials> {
 	const username = process.env.ADMIN_USERNAME?.trim();
@@ -92,14 +93,16 @@ export async function adminCredentialsMatch(
 			equal(username, expected.username) && equal(hash, expected.passwordHash)
 		);
 	}
-	const userMatch = equal(
-		username,
-		expected.mode === "setup" ? "admin" : expected.username,
-	);
-	const passMatch = equal(
-		password,
-		expected.mode === "setup" ? "admin" : expected.password,
-	);
+	if (expected.mode === "setup") {
+		const setupPassword = adminSetupPassword();
+		return (
+			setupPassword !== null &&
+			equal(username, "admin") &&
+			equal(password, setupPassword)
+		);
+	}
+	const userMatch = equal(username, expected.username);
+	const passMatch = equal(password, expected.password);
 	return userMatch && passMatch;
 }
 
@@ -110,46 +113,81 @@ export function adminSetupRequiresToken() {
 	);
 }
 
+function adminSetupPassword() {
+	if (!adminSetupRequiresToken()) return "admin";
+	const token = process.env.ADMIN_SETUP_TOKEN;
+	return token && token.length >= 24 && token.length <= 1024 ? token : null;
+}
+
 export function adminSetupAvailable() {
+	return adminSetupPassword() !== null;
+}
+
+function validAdminPassword(username: string, password: string) {
 	return (
-		!adminSetupRequiresToken() ||
-		(process.env.ADMIN_SETUP_TOKEN?.length ?? 0) >= 24
+		password.length >= 16 &&
+		password.length <= 1024 &&
+		Boolean(password.trim()) &&
+		username !== password
 	);
 }
 
-export async function initializeAdmin(
+async function newStoredCredential(
 	username: string,
 	password: string,
-	token: string,
-) {
+): Promise<StoredAdmin> {
+	const salt = randomBytes(16).toString("hex");
+	const passwordHash = await hashPassword(password, salt);
+	return { mode: "stored", username, salt, passwordHash };
+}
+
+export async function initializeAdmin(username: string, password: string) {
 	if (
 		username.length < 3 ||
 		username.length > 128 ||
-		password.length < 16 ||
-		password.length > 1024 ||
-		!password.trim() ||
-		username === password ||
-		(adminSetupRequiresToken() &&
-			(!adminSetupAvailable() ||
-				token.length > 1024 ||
-				!equal(token, process.env.ADMIN_SETUP_TOKEN ?? "")))
+		!validAdminPassword(username, password)
 	)
-		return false;
+		return null;
 
-	const salt = randomBytes(16).toString("hex");
-	const hash = await hashPassword(password, salt);
-	return (
-		(await db.$executeRaw`
+	const credential = await newStoredCredential(username, password);
+	const inserted = await db.$executeRaw`
 		INSERT INTO "AdminCredential" (id, username, salt, "passwordHash")
-		VALUES (1, ${username}, ${salt}, ${hash})
+		VALUES (1, ${username}, ${credential.salt}, ${credential.passwordHash})
 		ON CONFLICT (id) DO NOTHING
-	`) === 1
-	);
+	`;
+	return inserted === 1 ? credential : null;
+}
+
+export async function replaceAdminPassword(
+	credential: StoredAdmin,
+	currentPassword: string,
+	password: string,
+) {
+	if (
+		!validAdminPassword(credential.username, password) ||
+		currentPassword === password ||
+		!(await adminCredentialsMatch(
+			credential,
+			credential.username,
+			currentPassword,
+		))
+	)
+		return null;
+
+	const updated = await newStoredCredential(credential.username, password);
+	const changed = await db.$executeRaw`
+		UPDATE "AdminCredential"
+		SET salt = ${updated.salt}, "passwordHash" = ${updated.passwordHash}
+		WHERE id = 1 AND username = ${credential.username}
+			AND salt = ${credential.salt} AND "passwordHash" = ${credential.passwordHash}
+	`;
+	return changed === 1 ? updated : null;
 }
 
 function scope(expected: AdminCredentials) {
 	if (expected.mode === "unavailable") return null;
-	return expected.mode === "setup" ? "setup" : "admin";
+	if (expected.mode === "setup") return adminSetupAvailable() ? "setup" : null;
+	return "admin";
 }
 
 function sign(expected: AdminCredentials, expiry: number) {
@@ -166,7 +204,7 @@ function sign(expected: AdminCredentials, expiry: number) {
 						expected.username,
 						expected.passwordHash,
 					]
-				: ["trilbit-admin", "setup", expiry];
+				: ["trilbit-admin", "setup", expiry, adminSetupPassword()];
 	return createHmac("sha256", secret)
 		.update(JSON.stringify(payload))
 		.digest("hex");

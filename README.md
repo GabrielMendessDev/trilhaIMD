@@ -34,7 +34,7 @@ O trilbit transforma as disciplinas do BTI em trilhas de etapas, com conteúdos 
 | | Disciplina | |
 |:-:|---|---|
 | **Σ** | Matemática Elementar | 60 passos · 600 questões |
-| **01** | Fundamentos de Matemática para Computação | 18 passos |
+| **01** | Fundamentos de Matemática para Computação | 60 passos · 600 questões |
 | **n!** | Análise Combinatória | <sub>em preparação</sub> |
 | **∫** | Cálculo 1 | <sub>em preparação</sub> |
 | **x,y** | Vetores e Geometria Analítica | <sub>em preparação</sub> |

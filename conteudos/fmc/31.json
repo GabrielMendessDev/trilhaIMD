@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 31,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-31",
+      "titulo": "Congruências: compare posições de um ciclo",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Congruências: compare posições de um ciclo",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "a ≡ b (mod m) ⇔ m ∣ (a−b)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Duas semanas inteiras separam os dias, preservando a posição no ciclo.",
+            "exemplo": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? A diferença entre 17 e 2 é 15, múltipla de cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Não, porque são números diferentes."
+              },
+              {
+                "id": "b",
+                "texto": "Sim, porque 17 é múltiplo de sete."
+              },
+              {
+                "id": "c",
+                "texto": "Sim, a diferença é 14."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A diferença entre 17 e 2 é 15, múltipla de cinco.",
+            "exemplo": "Qual número é congruente a −8 módulo 7? A diferença entre −8 e 6 é −14, múltipla de sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2 e 18"
+              },
+              {
+                "id": "b",
+                "texto": "2 e 17"
+              },
+              {
+                "id": "c",
+                "texto": "2 e 15"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Congruências: compare posições de um ciclo",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "Sim, a diferença é 14. — Duas semanas inteiras separam os dias, preservando a posição no ciclo."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual número é congruente a −8 módulo 7?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A diferença entre −8 e 6 é −14, múltipla de sete.",
+            "exemplo": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? Duas semanas inteiras separam os dias, preservando a posição no ciclo.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "5"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? A resposta é “Sim, a diferença é 14.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Duas semanas inteiras separam os dias, preservando a posição no ciclo.",
+            "exemplo": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? A diferença entre 17 e 2 é 15, múltipla de cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A diferença entre 17 e 2 é 15, múltipla de cinco."
+              },
+              {
+                "id": "b",
+                "texto": "A diferença entre −8 e 6 é −14, múltipla de sete."
+              },
+              {
+                "id": "c",
+                "texto": "Duas semanas inteiras separam os dias, preservando a posição no ciclo."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Confundir congruência com igualdade ordinária."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.",
+            "exemplo": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? Duas semanas inteiras separam os dias, preservando a posição no ciclo.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Confundir congruência com igualdade ordinária."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? A resposta é “2 e 17”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A diferença entre 17 e 2 é 15, múltipla de cinco.",
+            "exemplo": "Qual número é congruente a −8 módulo 7? A diferença entre −8 e 6 é −14, múltipla de sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A diferença entre −8 e 6 é −14, múltipla de sete."
+              },
+              {
+                "id": "b",
+                "texto": "A diferença entre 17 e 2 é 15, múltipla de cinco."
+              },
+              {
+                "id": "c",
+                "texto": "Duas semanas inteiras separam os dias, preservando a posição no ciclo."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A diferença entre 17 e 2 é 15, múltipla de cinco."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual número é congruente a −8 módulo 7? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A diferença entre −8 e 6 é −14, múltipla de sete.",
+            "exemplo": "Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? Duas semanas inteiras separam os dias, preservando a posição no ciclo.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A diferença entre −8 e 6 é −14, múltipla de sete."
+              },
+              {
+                "id": "b",
+                "texto": "Duas semanas inteiras separam os dias, preservando a posição no ciclo."
+              },
+              {
+                "id": "c",
+                "texto": "A diferença entre 17 e 2 é 15, múltipla de cinco."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Congruências: compare posições de um ciclo”?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.",
+            "exemplo": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? A diferença entre 17 e 2 é 15, múltipla de cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "ab mod m = ((a mod m)(b mod m)) mod m"
+              },
+              {
+                "id": "b",
+                "texto": "a^(u+v) = a^u·a^v"
+              },
+              {
+                "id": "c",
+                "texto": "a ≡ b (mod m) ⇔ m ∣ (a−b)"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A diferença entre −8 e 6 é −14, múltipla de sete."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Confundir congruência com igualdade ordinária.",
+            "exemplo": "Qual número é congruente a −8 módulo 7? A diferença entre −8 e 6 é −14, múltipla de sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m."
+              },
+              {
+                "id": "c",
+                "texto": "Confundir congruência com igualdade ordinária."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quais inteiros são congruentes a 3 módulo 5?",
+            "assunto": "Congruências: compare posições de um ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A diferença para 3 deve ser um múltiplo inteiro de 5.",
+            "exemplo": "Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? A diferença entre 17 e 2 é 15, múltipla de cinco.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Somente o inteiro 3."
+              },
+              {
+                "id": "b",
+                "texto": "Os da forma 5+3k, sempre."
+              },
+              {
+                "id": "c",
+                "texto": "Os da forma 3+5k, k∈ℤ."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

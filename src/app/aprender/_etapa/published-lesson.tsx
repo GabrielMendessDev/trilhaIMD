@@ -1,6 +1,6 @@
 import Link from "~/app/_components/action-link";
 import { elementarCurriculum } from "~/domain/elementar-curriculum";
-import { fmcCurriculum } from "~/domain/fmc-curriculum";
+import { fmcUnits } from "~/domain/fmc-curriculum";
 import { livesOf } from "~/domain/lesson-lives.mjs";
 import { examPath, examUnits } from "~/domain/me-exams";
 import { auth } from "~/server/auth";
@@ -149,8 +149,10 @@ export async function PublishedLesson({
 	const examTrail =
 		trail === "elementar" || trail === "fmc" ? trail : undefined;
 	const unit = (
-		examTrail === "fmc" ? fmcCurriculum : elementarCurriculum
-	).unidades.find(({ fim }) => fim === number)?.unidade;
+		examTrail === "fmc"
+			? fmcUnits(published.length)
+			: elementarCurriculum.unidades
+	).find(({ fim }) => fim === number)?.unidade;
 	const examUnit = examUnits.find((candidate) => candidate === unit);
 	const exam =
 		examTrail && examUnit

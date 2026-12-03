@@ -1,4 +1,4 @@
-import { fmcCurriculum } from "~/domain/fmc-curriculum";
+import { fmcStepsPerUnit, fmcUnits } from "~/domain/fmc-curriculum";
 import type { PublishedPoint } from "~/server/learning";
 import Link from "./action-link";
 import { Icon } from "./icon";
@@ -25,7 +25,7 @@ export function CourseChapters({
 					},
 				]
 			: trail === "fmc"
-				? fmcCurriculum.unidades.map((u) => ({
+				? fmcUnits(points.length).map((u) => ({
 						name: `Unidade ${u.unidade} · ${u.titulo}`,
 						start: u.inicio,
 						end: u.fim,
@@ -121,7 +121,7 @@ export function CourseChapters({
 																				(trail === "elementar"
 																					? 20
 																					: trail === "fmc"
-																						? 6
+																						? fmcStepsPerUnit(points.length)
 																						: 5) ===
 																			0
 																		? "star"

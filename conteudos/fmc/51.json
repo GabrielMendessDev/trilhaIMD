@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 51,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-51",
+      "titulo": "Restrições: conte o que sobra depois do veto",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Restrições: conte o que sobra depois do veto",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "válidos = total − proibidos"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O total já conta os três cancelados, então basta retirá-los.",
+            "exemplo": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? Dos oito códigos binários possíveis, apenas 000 é excluído.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7"
+              },
+              {
+                "id": "b",
+                "texto": "10"
+              },
+              {
+                "id": "c",
+                "texto": "13"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Dos oito códigos binários possíveis, apenas 000 é excluído.",
+            "exemplo": "Quantas sequências de três faces de moeda têm pelo menos uma cara? Há oito sequências ao todo e só uma sem cara.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "8"
+              },
+              {
+                "id": "c",
+                "texto": "7"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Restrições: conte o que sobra depois do veto",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "7 — O total já conta os três cancelados, então basta retirá-los."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas sequências de três faces de moeda têm pelo menos uma cara?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Há oito sequências ao todo e só uma sem cara.",
+            "exemplo": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? O total já conta os três cancelados, então basta retirá-los.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "8"
+              },
+              {
+                "id": "b",
+                "texto": "7"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O total já conta os três cancelados, então basta retirá-los.",
+            "exemplo": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? Dos oito códigos binários possíveis, apenas 000 é excluído.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O total já conta os três cancelados, então basta retirá-los."
+              },
+              {
+                "id": "b",
+                "texto": "Dos oito códigos binários possíveis, apenas 000 é excluído."
+              },
+              {
+                "id": "c",
+                "texto": "Há oito sequências ao todo e só uma sem cara."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Subtrair resultados proibidos que não pertenciam ao total inicial."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.",
+            "exemplo": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? O total já conta os três cancelados, então basta retirá-los.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Subtrair resultados proibidos que não pertenciam ao total inicial."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Dos oito códigos binários possíveis, apenas 000 é excluído.",
+            "exemplo": "Quantas sequências de três faces de moeda têm pelo menos uma cara? Há oito sequências ao todo e só uma sem cara.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O total já conta os três cancelados, então basta retirá-los."
+              },
+              {
+                "id": "b",
+                "texto": "Há oito sequências ao todo e só uma sem cara."
+              },
+              {
+                "id": "c",
+                "texto": "Dos oito códigos binários possíveis, apenas 000 é excluído."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Dos oito códigos binários possíveis, apenas 000 é excluído."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quantas sequências de três faces de moeda têm pelo menos uma cara? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Há oito sequências ao todo e só uma sem cara.",
+            "exemplo": "Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? O total já conta os três cancelados, então basta retirá-los.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dos oito códigos binários possíveis, apenas 000 é excluído."
+              },
+              {
+                "id": "b",
+                "texto": "Há oito sequências ao todo e só uma sem cara."
+              },
+              {
+                "id": "c",
+                "texto": "O total já conta os três cancelados, então basta retirá-los."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Restrições: conte o que sobra depois do veto”?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.",
+            "exemplo": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? Dos oito códigos binários possíveis, apenas 000 é excluído.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "válidos = total − proibidos"
+              },
+              {
+                "id": "b",
+                "texto": "card(A∪B) = card(A) + card(B) − card(A∩B)"
+              },
+              {
+                "id": "c",
+                "texto": "A+B+C − AB−AC−BC + ABC"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Há oito sequências ao todo e só uma sem cara."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Subtrair resultados proibidos que não pertenciam ao total inicial.",
+            "exemplo": "Quantas sequências de três faces de moeda têm pelo menos uma cara? Há oito sequências ao todo e só uma sem cara.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Subtrair resultados proibidos que não pertenciam ao total inicial."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas sequências de quatro bits possuem ao menos um bit 1?",
+            "assunto": "Restrições: conte o que sobra depois do veto",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Do total 2⁴=16, retire apenas 0000.",
+            "exemplo": "Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? Dos oito códigos binários possíveis, apenas 000 é excluído.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "15."
+              },
+              {
+                "id": "b",
+                "texto": "16."
+              },
+              {
+                "id": "c",
+                "texto": "14."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 39,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-39",
+      "titulo": "Códigos de verificação e seus limites",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Códigos de verificação e seus limites",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "soma ponderada mod m"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os dígitos somam 14 e a redução por dez dá quatro.",
+            "exemplo": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? Adicionar um múltiplo do módulo deixa a classe de resto inalterada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "6"
+              },
+              {
+                "id": "c",
+                "texto": "14"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Adicionar um múltiplo do módulo deixa a classe de resto inalterada.",
+            "exemplo": "Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado? A soma simples não conserva a informação da ordem dos dígitos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Uma que aumente a soma em apenas um."
+              },
+              {
+                "id": "b",
+                "texto": "Toda alteração de exatamente um bit."
+              },
+              {
+                "id": "c",
+                "texto": "Uma que aumente a soma total em 256."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Códigos de verificação e seus limites",
+            "assunto": "Códigos de verificação e seus limites",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "4 — Os dígitos somam 14 e a redução por dez dá quatro."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A soma simples não conserva a informação da ordem dos dígitos.",
+            "exemplo": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? Os dígitos somam 14 e a redução por dez dá quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Só se o resto original for zero."
+              },
+              {
+                "id": "b",
+                "texto": "Não."
+              },
+              {
+                "id": "c",
+                "texto": "Sim, sempre."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? A resposta é “4”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os dígitos somam 14 e a redução por dez dá quatro.",
+            "exemplo": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? Adicionar um múltiplo do módulo deixa a classe de resto inalterada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os dígitos somam 14 e a redução por dez dá quatro."
+              },
+              {
+                "id": "b",
+                "texto": "Adicionar um múltiplo do módulo deixa a classe de resto inalterada."
+              },
+              {
+                "id": "c",
+                "texto": "A soma simples não conserva a informação da ordem dos dígitos."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Tratar o código de verificação como garantia absoluta de integridade."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.",
+            "exemplo": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? Os dígitos somam 14 e a redução por dez dá quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Tratar o código de verificação como garantia absoluta de integridade."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? A resposta é “Uma que aumente a soma total em 256.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Adicionar um múltiplo do módulo deixa a classe de resto inalterada.",
+            "exemplo": "Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado? A soma simples não conserva a informação da ordem dos dígitos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os dígitos somam 14 e a redução por dez dá quatro."
+              },
+              {
+                "id": "b",
+                "texto": "A soma simples não conserva a informação da ordem dos dígitos."
+              },
+              {
+                "id": "c",
+                "texto": "Adicionar um múltiplo do módulo deixa a classe de resto inalterada."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Adicionar um múltiplo do módulo deixa a classe de resto inalterada."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado? A resposta é “Não.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A soma simples não conserva a informação da ordem dos dígitos.",
+            "exemplo": "Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? Os dígitos somam 14 e a redução por dez dá quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Adicionar um múltiplo do módulo deixa a classe de resto inalterada."
+              },
+              {
+                "id": "b",
+                "texto": "A soma simples não conserva a informação da ordem dos dígitos."
+              },
+              {
+                "id": "c",
+                "texto": "Os dígitos somam 14 e a redução por dez dá quatro."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Códigos de verificação e seus limites”?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.",
+            "exemplo": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? Adicionar um múltiplo do módulo deixa a classe de resto inalterada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "soma ponderada mod m"
+              },
+              {
+                "id": "b",
+                "texto": "decompor → reduzir → verificar"
+              },
+              {
+                "id": "c",
+                "texto": "ax ≡ 1 (mod m) ⇔ x é inverso de a"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A soma simples não conserva a informação da ordem dos dígitos."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Tratar o código de verificação como garantia absoluta de integridade.",
+            "exemplo": "Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado? A soma simples não conserva a informação da ordem dos dígitos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Tratar o código de verificação como garantia absoluta de integridade."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Duas mensagens têm a mesma soma módulo 10. O que podemos concluir?",
+            "assunto": "Códigos de verificação e seus limites",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Mensagens diferentes podem produzir o mesmo resto; isso é uma colisão da checagem.",
+            "exemplo": "Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? Adicionar um múltiplo do módulo deixa a classe de resto inalterada.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A checagem sozinha não garante que as mensagens sejam iguais."
+              },
+              {
+                "id": "b",
+                "texto": "As mensagens são necessariamente iguais."
+              },
+              {
+                "id": "c",
+                "texto": "A checagem detecta todo erro possível."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

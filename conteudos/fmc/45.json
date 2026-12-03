@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 45,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-45",
+      "titulo": "Arranjos: escolher e ordenar só algumas posições",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Arranjos: escolher e ordenar só algumas posições",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "P(n,r) = n!/(n−r)!"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Há 5·4·3 atribuições aos três lugares distintos.",
+            "exemplo": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? A posição de cima tem seis opções e a de baixo tem cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "60"
+              },
+              {
+                "id": "b",
+                "texto": "10"
+              },
+              {
+                "id": "c",
+                "texto": "120"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A posição de cima tem seis opções e a de baixo tem cinco.",
+            "exemplo": "Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro? Preenchemos somente duas posições, sem repetir a pessoa.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "15"
+              },
+              {
+                "id": "b",
+                "texto": "36"
+              },
+              {
+                "id": "c",
+                "texto": "30"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Arranjos: escolher e ordenar só algumas posições",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "60 — Há 5·4·3 atribuições aos três lugares distintos."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Preenchemos somente duas posições, sem repetir a pessoa.",
+            "exemplo": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? Há 5·4·3 atribuições aos três lugares distintos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4·3·2·1"
+              },
+              {
+                "id": "b",
+                "texto": "4·3"
+              },
+              {
+                "id": "c",
+                "texto": "4·4"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? A resposta é “60”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Há 5·4·3 atribuições aos três lugares distintos.",
+            "exemplo": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? A posição de cima tem seis opções e a de baixo tem cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Há 5·4·3 atribuições aos três lugares distintos."
+              },
+              {
+                "id": "b",
+                "texto": "A posição de cima tem seis opções e a de baixo tem cinco."
+              },
+              {
+                "id": "c",
+                "texto": "Preenchemos somente duas posições, sem repetir a pessoa."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Tratar primeiro e segundo lugares como um grupo sem ordem."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.",
+            "exemplo": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? Há 5·4·3 atribuições aos três lugares distintos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Tratar primeiro e segundo lugares como um grupo sem ordem."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? A resposta é “30”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A posição de cima tem seis opções e a de baixo tem cinco.",
+            "exemplo": "Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro? Preenchemos somente duas posições, sem repetir a pessoa.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Há 5·4·3 atribuições aos três lugares distintos."
+              },
+              {
+                "id": "b",
+                "texto": "Preenchemos somente duas posições, sem repetir a pessoa."
+              },
+              {
+                "id": "c",
+                "texto": "A posição de cima tem seis opções e a de baixo tem cinco."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A posição de cima tem seis opções e a de baixo tem cinco."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro? A resposta é “4·3”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Preenchemos somente duas posições, sem repetir a pessoa.",
+            "exemplo": "Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? Há 5·4·3 atribuições aos três lugares distintos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A posição de cima tem seis opções e a de baixo tem cinco."
+              },
+              {
+                "id": "b",
+                "texto": "Preenchemos somente duas posições, sem repetir a pessoa."
+              },
+              {
+                "id": "c",
+                "texto": "Há 5·4·3 atribuições aos três lugares distintos."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Arranjos: escolher e ordenar só algumas posições”?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.",
+            "exemplo": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? A posição de cima tem seis opções e a de baixo tem cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "P(n,r) = n!/(n−r)!"
+              },
+              {
+                "id": "b",
+                "texto": "n!/(m₁!·m₂!·…)"
+              },
+              {
+                "id": "c",
+                "texto": "P(n,n) = n!"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Preenchemos somente duas posições, sem repetir a pessoa."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§5.3 e 5.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Tratar primeiro e segundo lugares como um grupo sem ordem.",
+            "exemplo": "Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro? Preenchemos somente duas posições, sem repetir a pessoa.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Tratar primeiro e segundo lugares como um grupo sem ordem."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Escolher presidente e secretário entre cinco pessoas exige qual contagem?",
+            "assunto": "Arranjos: escolher e ordenar só algumas posições",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os cargos distinguem as posições e a mesma pessoa não ocupa ambos nessa escolha.",
+            "exemplo": "Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? A posição de cima tem seis opções e a de baixo tem cinco.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "5·4."
+              },
+              {
+                "id": "b",
+                "texto": "5+4."
+              },
+              {
+                "id": "c",
+                "texto": "5·5, sem restrição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

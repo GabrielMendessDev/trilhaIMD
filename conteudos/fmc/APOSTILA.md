@@ -1,2307 +1,15017 @@
-# FMC 1 · Conteúdo de estudo
+# FMC 1 · Representar, demonstrar e contar
 
-Texto, exemplos e exercícios autorais baseados no recorte do Rosen descrito em FONTES.md. A divisão em unidades é uma proposta do Trilbit, não o calendário oficial de uma turma.
+Três unidades com 20 pontos cada. Em cada ponto, passe da situação cotidiana para a aplicação em TI, resolva um exemplo e tente as questões antes de abrir as respostas.
 
-## 1. Linguagem matemática: ler antes de calcular
+- Unidade 1 · Representar e justificar (pontos 1–20)
+- Unidade 2 · Entender os números inteiros (pontos 21–40)
+- Unidade 3 · Contar e reconhecer padrões (pontos 41–60)
 
-Uma inscrição exige que todos os campos estejam preenchidos. Encontrar um formulário completo confirma que todos estão completos? Traduzir “todos” e “existe” muda o que precisamos verificar.
+## Ponto 1 · Frases que podem ser verdadeiras ou falsas
 
-Uma proposição é uma afirmação com valor de verdade; perguntas e expressões com variável livre não são proposições determinadas. Em p⇒q, p é hipótese e q é conclusão; a implicação só é falsa quando p é verdadeira e q é falsa. ∀ significa “para todo”; ∃, “existe”. O domínio precisa estar declarado. a∈A compara elemento e conjunto; A⊆B compara conjuntos. Adotamos ℕ={0,1,2,…}.
+### Tela 1 · Frases que podem ser verdadeiras ou falsas
 
-Uma afirmação universal precisa valer para cada elemento do domínio. Um único contraexemplo a refuta. Já uma existência é estabelecida por uma testemunha. Negar “todos têm P” significa “existe alguém sem P”, e não “ninguém tem P”.
+O mural da biblioteca tem três recados. Qual deles é uma proposição?
 
-### Exemplo guiado
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Considere a afirmação: para todo n∈ℕ, n²≥n. Identifique o domínio ℕ e a propriedade n²≥n.
+### Tela 2 · Dar nome à ideia
 
-Para refutar uma universal, procuraríamos um n∈ℕ com n²<n. Testar alguns números orienta a investigação, mas não prova todos os casos.
+Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
 
-Aqui n²−n=n(n−1)≥0: para n=0 o produto é 0; para n≥1 ambos os fatores são não negativos. A afirmação foi justificada para todo o domínio.
+**V ou F**
 
-### Atenção
+### Tela 3 · Pratique
 
-Trocar ∀ por ∃ enfraquece a afirmação. Além disso, a contrapositiva de p⇒q é ¬q⇒¬p; a recíproca q⇒p não é automaticamente equivalente.
+O mural da biblioteca tem três recados. Qual deles é uma proposição?
 
-### Aplicação
+a) A biblioteca está aberta?
 
-Leia requisitos de um sistema separando condição necessária, condição suficiente e domínio. Um teste que encontra um erro refuta “o programa funciona para toda entrada”; alguns testes bem-sucedidos não demonstram essa frase universal.
+b) Abra a biblioteca!
 
-### Exercícios comentados
+c) A biblioteca abre às oito.
 
-1. Qual frase é uma proposição determinada?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) Qual é seu nome?
-   b) x>3, sem domínio ou valor de x.
-   c) 2+3=5.
+**c) A biblioteca abre às oito.**
 
-Resposta: 2+3=5.
+A primeira frase afirma um horário que pode ser conferido.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** O mural da biblioteca tem três recados. Qual deles é uma proposição? Recupere a condição usada neste caso.
+
+**Em TI.** Em um relatório de testes, qual mensagem declara um resultado? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Em um relatório de testes, qual mensagem declara um resultado?
+
+a) Execute o teste novamente.
+
+b) O teste terminou em 2 segundos.
+
+c) Quanto o teste demorou?
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O teste terminou em 2 segundos.**
+
+O tempo informado pode ser comparado ao registro de execução.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+O mural da biblioteca tem três recados. Qual deles é uma proposição?
+
+**2. Escolha a ferramenta**
+
+Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
+
+**3. Conclua e confira**
+
+A biblioteca abre às oito. — A primeira frase afirma um horário que pode ser conferido.
+
+### Tela 7 · Pratique
+
+Numa ficha aparece x + 2 = 5 sem dizer quanto vale x. O que falta para conferir a frase para um caso?
+
+a) Atribuir um valor a x.
+
+b) Trocar a igualdade por uma pergunta.
+
+c) Declarar que x pode ser qualquer coisa e marcar verdadeiro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Atribuir um valor a x.**
+
+Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: O mural da biblioteca tem três recados. Qual deles é uma proposição? A resposta é “A biblioteca abre às oito.”. Qual justificativa usa os dados desse caso?
+
+a) O tempo informado pode ser comparado ao registro de execução.
+
+b) Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+c) A primeira frase afirma um horário que pode ser conferido.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A primeira frase afirma um horário que pode ser conferido.**
+
+A primeira frase afirma um horário que pode ser conferido.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tratar uma pergunta como se ela afirmasse uma resposta.
+
+Condição para recomeçar: Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Tratar uma pergunta como se ela afirmasse uma resposta.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Tratar uma pergunta como se ela afirmasse uma resposta.**
+
+Compare o atalho com a regra: Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Em um relatório de testes, qual mensagem declara um resultado? A resposta é “O teste terminou em 2 segundos.”. Qual justificativa usa os dados desse caso?
+
+a) Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+b) O tempo informado pode ser comparado ao registro de execução.
+
+c) A primeira frase afirma um horário que pode ser conferido.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O tempo informado pode ser comparado ao registro de execução.**
+
+O tempo informado pode ser comparado ao registro de execução.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Em um relatório de testes, qual mensagem declara um resultado?
+
+Conferência: O tempo informado pode ser comparado ao registro de execução.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Numa ficha aparece x + 2 = 5 sem dizer quanto vale x. O que falta para conferir a frase para um caso? A resposta é “Atribuir um valor a x.”. Qual justificativa usa os dados desse caso?
+
+a) Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+b) A primeira frase afirma um horário que pode ser conferido.
+
+c) O tempo informado pode ser comparado ao registro de execução.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Com x = 3 a igualdade vale. Com x = 4 ela não vale.**
+
+Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Frases que podem ser verdadeiras ou falsas”?
+
+a) p ⇒ q ⇔ ¬q ⇒ ¬p
+
+b) ¬∀x P(x) ⇔ ∃x ¬P(x)
+
+c) V ou F
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) V ou F**
+
+Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
+
+Um caso para relembrar: Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.
+
+c) Tratar uma pergunta como se ela afirmasse uma resposta.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado.**
+
+A condição da regra é o que decide. Evite este atalho: Tratar uma pergunta como se ela afirmasse uma resposta.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual frase é uma proposição determinada?
+
+a) Qual é seu nome?
+
+b) x>3, sem domínio ou valor de x.
+
+c) 2+3=5.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 2+3=5.**
 
 A igualdade tem valor de verdade. A pergunta não é uma afirmação, e x>3 é uma sentença aberta.
 
-2. Em p⇒q, quando a implicação é falsa?
+</details>
 
-   a) p e q falsas.
-   b) p verdadeira e q falsa.
-   c) p falsa e q verdadeira.
+---
 
-Resposta: p verdadeira e q falsa.
+## Ponto 2 · Negação, e e ou no cotidiano
 
-Uma hipótese verdadeira não pode levar a conclusão falsa numa implicação verdadeira.
+### Tela 1 · Negação, e e ou no cotidiano
 
-3. Qual é a negação de “todo aluno enviou o arquivo”?
+Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar?
 
-   a) Existe aluno que não enviou o arquivo.
-   b) Nenhum aluno enviou o arquivo.
-   c) Todo aluno enviou dois arquivos.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Existe aluno que não enviou o arquivo.
+### Tela 2 · Dar nome à ideia
 
-Para negar uma universal, basta afirmar a existência de um contraexemplo.
+A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
 
-4. Qual é a negação de “existe n∈ℕ com P(n)”?
+**¬p, p ∧ q, p ∨ q**
 
-   a) Existe n∈ℕ com não P(n).
-   b) Para todo n∈ℕ, P(n).
-   c) Para todo n∈ℕ, não P(n).
+### Tela 3 · Pratique
 
-Resposta: Para todo n∈ℕ, não P(n).
+Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar?
 
-Negar a existência exige que nenhum elemento tenha a propriedade.
+a) Só se jogar fora o convite.
 
-5. Se A={1,2}, qual afirmação é verdadeira?
+b) Sim.
 
-   a) 3∈A.
-   b) 1∈A.
-   c) {1}=1.
+c) Não, porque tem os dois.
 
-Resposta: 1∈A.
+<details>
+<summary>Resposta comentada</summary>
 
-O número 1 é um elemento de A; um conjunto unitário não é o mesmo objeto que seu elemento.
+**b) Sim.**
 
-6. Para A={1,2} e B={1,2,3}, qual relação vale?
+Ter os dois documentos satisfaz a regra de pelo menos um.
 
-   a) A⊆B.
-   b) B⊆A.
-   c) A=B.
+</details>
 
-Resposta: A⊆B.
+### Tela 4 · A mesma ideia em dois cenários
 
-Cada elemento de A pertence a B; 3 impede a inclusão na direção contrária.
+**No dia a dia.** Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar? Recupere a condição usada neste caso.
 
-7. Como refutar uma afirmação universal sobre inteiros?
+**Em TI.** A sincronização exige internet e espaço livre. Há internet, mas acabou o espaço. O sistema atende à condição? Identifique onde a mesma condição aparece.
 
-   a) Exibir três inteiros que a satisfaçam.
-   b) Testar só os positivos.
-   c) Exibir um inteiro que a viole.
+### Tela 5 · Pratique
 
-Resposta: Exibir um inteiro que a viole.
+A sincronização exige internet e espaço livre. Há internet, mas acabou o espaço. O sistema atende à condição?
 
-Um contraexemplo no domínio declarado basta; exemplos favoráveis não cobrem todos os inteiros.
+a) Não.
 
-8. Qual é a contrapositiva de p⇒q?
+b) Sim, porque uma condição vale.
 
-   a) ¬p⇒¬q.
-   b) ¬q⇒¬p.
-   c) q⇒p.
+c) Sim, porque as condições são independentes.
 
-Resposta: ¬q⇒¬p.
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Não.**
+
+Com E, faltar uma condição torna o resultado falso.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar?
+
+**2. Escolha a ferramenta**
+
+A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
+
+**3. Conclua e confira**
+
+Sim. — Ter os dois documentos satisfaz a regra de pelo menos um.
+
+### Tela 7 · Pratique
+
+Se p é a frase “a rua está seca”, qual é ¬p?
+
+a) A rua está seca e limpa.
+
+b) Talvez a rua esteja seca.
+
+c) A rua não está seca.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A rua não está seca.**
+
+A negação contradiz exatamente a condição de estar seca.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar? A resposta é “Sim.”. Qual justificativa usa os dados desse caso?
+
+a) A negação contradiz exatamente a condição de estar seca.
+
+b) Ter os dois documentos satisfaz a regra de pelo menos um.
+
+c) Com E, faltar uma condição torna o resultado falso.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Ter os dois documentos satisfaz a regra de pelo menos um.**
+
+Ter os dois documentos satisfaz a regra de pelo menos um.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Ler todo OU como escolha exclusiva.
+
+Condição para recomeçar: A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Ler todo OU como escolha exclusiva.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Ler todo OU como escolha exclusiva.**
+
+Compare o atalho com a regra: A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: A sincronização exige internet e espaço livre. Há internet, mas acabou o espaço. O sistema atende à condição? A resposta é “Não.”. Qual justificativa usa os dados desse caso?
+
+a) Com E, faltar uma condição torna o resultado falso.
+
+b) Ter os dois documentos satisfaz a regra de pelo menos um.
+
+c) A negação contradiz exatamente a condição de estar seca.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Com E, faltar uma condição torna o resultado falso.**
+
+Com E, faltar uma condição torna o resultado falso.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+A sincronização exige internet e espaço livre. Há internet, mas acabou o espaço. O sistema atende à condição?
+
+Conferência: Com E, faltar uma condição torna o resultado falso.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se p é a frase “a rua está seca”, qual é ¬p? A resposta é “A rua não está seca.”. Qual justificativa usa os dados desse caso?
+
+a) Ter os dois documentos satisfaz a regra de pelo menos um.
+
+b) Com E, faltar uma condição torna o resultado falso.
+
+c) A negação contradiz exatamente a condição de estar seca.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A negação contradiz exatamente a condição de estar seca.**
+
+A negação contradiz exatamente a condição de estar seca.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Negação, e e ou no cotidiano”?
+
+a) a ∈ A; A ⊆ B
+
+b) ¬p, p ∧ q, p ∨ q
+
+c) ¬∀x P(x) ⇔ ∃x ¬P(x)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) ¬p, p ∧ q, p ∨ q**
+
+A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
+
+Um caso para relembrar: A negação contradiz exatamente a condição de estar seca.
+
+Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.
+
+b) Ler todo OU como escolha exclusiva.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem.**
+
+A condição da regra é o que decide. Evite este atalho: Ler todo OU como escolha exclusiva.
+
+</details>
+
+### Tela 17 · Pratique
+
+Um laboratório pede crachá e inscrição. Rui tem inscrição, mas esqueceu o crachá. Ele atende ao requisito?
+
+a) Sim, porque cada condição é opcional.
+
+b) Não, falta o crachá.
+
+c) Sim, porque a inscrição é suficiente.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Não, falta o crachá.**
+
+A conjunção exige as duas condições. Apenas a inscrição está confirmada.
+
+</details>
+
+---
+
+## Ponto 3 · Hipótese, conclusão e contrapositiva
+
+### Tela 1 · Hipótese, conclusão e contrapositiva
+
+Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+**p ⇒ q ⇔ ¬q ⇒ ¬p**
+
+### Tela 3 · Pratique
+
+Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?
+
+a) Não, visitante também pode ter autorização.
+
+b) Sim, qualquer entrada prova que é sócia.
+
+c) Sim, se o cartão for verde.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Não, visitante também pode ter autorização.**
+
+A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? Recupere a condição usada neste caso.
+
+**Em TI.** Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra?
+
+a) Não exportado, com extensão .txt.
+
+b) Exportado, com extensão .csv.
+
+c) Exportado, com extensão .txt.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Exportado, com extensão .txt.**
+
+O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia?
+
+**2. Escolha a ferramenta**
+
+Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+**3. Conclua e confira**
+
+Não, visitante também pode ter autorização. — A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+
+### Tela 7 · Pratique
+
+Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase?
+
+a) Se não é de prata pura, não conduz eletricidade.
+
+b) Se não conduz eletricidade, não é de prata pura.
+
+c) Se conduz eletricidade, é de prata pura.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Se não conduz eletricidade, não é de prata pura.**
+
+Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? A resposta é “Não, visitante também pode ter autorização.”. Qual justificativa usa os dados desse caso?
+
+a) A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+
+b) O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+
+c) Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A regra dá uma condição suficiente, mas pode haver outras formas de autorização.**
+
+A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Concluir que q implica p a partir de p implica q.
+
+Condição para recomeçar: Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Concluir que q implica p a partir de p implica q.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Concluir que q implica p a partir de p implica q.**
+
+Compare o atalho com a regra: Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? A resposta é “Exportado, com extensão .txt.”. Qual justificativa usa os dados desse caso?
+
+a) A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+
+b) Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+c) O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O primeiro caso tem a hipótese verdadeira e a conclusão falsa.**
+
+O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra?
+
+Conferência: O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase? A resposta é “Se não conduz eletricidade, não é de prata pura.”. Qual justificativa usa os dados desse caso?
+
+a) O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+
+b) Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+c) A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Negar a conclusão e a hipótese na ordem inversa preserva a implicação.**
+
+Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Hipótese, conclusão e contrapositiva”?
+
+a) p ⇒ q ⇔ ¬q ⇒ ¬p
+
+b) a ∈ A; A ⊆ B
+
+c) V ou F
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) p ⇒ q ⇔ ¬q ⇒ ¬p**
+
+Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+Um caso para relembrar: Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Concluir que q implica p a partir de p implica q.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente.**
+
+A condição da regra é o que decide. Evite este atalho: Concluir que q implica p a partir de p implica q.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é a contrapositiva de p⇒q?
+
+a) ¬q⇒¬p.
+
+b) q⇒p.
+
+c) ¬p⇒¬q.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) ¬q⇒¬p.**
 
 A contrapositiva nega e troca hipótese e conclusão, preservando a equivalência lógica.
 
-9. Quantos elementos possui {∅}?
+</details>
 
-   a) 1.
-   b) 0.
-   c) 2.
+---
 
-Resposta: 1.
+## Ponto 4 · Todos, existe e contraexemplos
 
-O conjunto tem um único elemento: o conjunto vazio. Ele é diferente de ∅.
+### Tela 1 · Todos, existe e contraexemplos
 
-10. Em ℕ={0,1,2,…}, qual frase é verdadeira?
+Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?
 
-   a) Todo n∈ℕ satisfaz n²=0.
-   b) Não existe n∈ℕ com n²=0.
-   c) Existe n∈ℕ com n²=0.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Existe n∈ℕ com n²=0.
+### Tela 2 · Dar nome à ideia
 
-n=0 é uma testemunha da existência; n=1 refuta a afirmação universal.
+Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
 
-Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2
+**¬∀x P(x) ⇔ ∃x ¬P(x)**
 
-## 2. Bases numéricas: o valor de cada posição
+### Tela 3 · Pratique
 
-O texto 101 não identifica sozinho uma quantidade: em base dez vale cento e um; em base dois vale cinco. O computador não muda a matemática, mas a convenção de escrita.
+Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?
 
-Na base b≥2, os algarismos permitidos são 0,…,b−1 e o valor de aₖ…a₁a₀ é a soma aᵢbⁱ. Em hexadecimal, A,…,F representam 10,…,15. Para converter um inteiro não negativo da base dez, divida sucessivamente por b e leia os restos de baixo para cima. Cada grupo de quatro bits corresponde a um dígito hexadecimal.
+a) A afirmação é verdadeira se os outros confirmaram.
 
-A divisão euclidiana escreve n=bq+r, com 0≤r<b. O resto é o algarismo das unidades; aplicar a mesma decomposição ao quociente encontra a posição seguinte. O processo termina porque os quocientes positivos diminuem.
+b) A afirmação ainda é verdadeira porque ninguém recusou.
 
-### Exemplo guiado
+c) A afirmação é falsa.
 
-Converter 45₁₀ para base 2: 45=2·22+1; 22=2·11+0; 11=2·5+1.
+<details>
+<summary>Resposta comentada</summary>
 
-Continue: 5=2·2+1; 2=2·1+0; 1=2·0+1. Os restos, na ordem inversa, formam 101101₂.
+**c) A afirmação é falsa.**
 
-Confira: 32+8+4+1=45. Agrupando 0010 1101, a mesma quantidade é 2D₁₆.
+Um convidado sem confirmação basta como contraexemplo.
 
-### Atenção
+</details>
 
-Não leia os restos na ordem em que foram produzidos. E 102₂ é inválido, pois a base 2 não admite o algarismo 2. Zeros à esquerda não mudam o valor numérico, embora possam indicar a largura de um registro.
+### Tela 4 · A mesma ideia em dois cenários
 
-### Aplicação
+**No dia a dia.** Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? Recupere a condição usada neste caso.
 
-Use agrupamentos de bits para ler endereços e cores em hexadecimal, sempre distinguindo valor, base e quantidade de bits do armazenamento.
+**Em TI.** Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? Identifique onde a mesma condição aparece.
 
-### Exercícios comentados
+### Tela 5 · Pratique
 
-1. Quanto vale 1011₂ em decimal?
+Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar?
 
-   a) 1011.
-   b) 11.
-   c) 13.
+a) Que várias entradas funcionam.
 
-Resposta: 11.
+b) Uma entrada reproduzível que gera o travamento.
 
-1·8+0·4+1·2+1=11.
+c) Que toda entrada possível trava.
 
-2. Qual é a escrita binária de 13₁₀?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 1101₂.
-   b) 1011₂.
-   c) 1110₂.
+**b) Uma entrada reproduzível que gera o travamento.**
 
-Resposta: 1101₂.
+Para existência, uma testemunha no domínio é suficiente.
 
-13=8+4+1, portanto os bits são 1101.
+</details>
 
-3. Quanto vale 2A₁₆?
+### Tela 6 · Exemplo guiado
 
-   a) 26₁₀.
-   b) 210₁₀.
-   c) 42₁₀.
+**1. Leia a situação**
 
-Resposta: 42₁₀.
+Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?
 
-2·16+10=42, pois A representa dez.
+**2. Escolha a ferramenta**
 
-4. Qual escrita é inválida na base indicada?
+Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
 
-   a) 102₁₀.
-   b) 102₂.
-   c) 102₃.
+**3. Conclua e confira**
 
-Resposta: 102₂.
+A afirmação é falsa. — Um convidado sem confirmação basta como contraexemplo.
+
+### Tela 7 · Pratique
+
+Qual é a negação de “existe uma mochila azul nesta sala”?
+
+a) Nenhuma mochila nesta sala é azul.
+
+b) Existe uma mochila de outra cor.
+
+c) Todas as mochilas nesta sala são azuis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Nenhuma mochila nesta sala é azul.**
+
+Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? A resposta é “A afirmação é falsa.”. Qual justificativa usa os dados desse caso?
+
+a) Para existência, uma testemunha no domínio é suficiente.
+
+b) Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+c) Um convidado sem confirmação basta como contraexemplo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Um convidado sem confirmação basta como contraexemplo.**
+
+Um convidado sem confirmação basta como contraexemplo.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Negar “todos” dizendo que “nenhum” atende à condição.
+
+Condição para recomeçar: Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Negar “todos” dizendo que “nenhum” atende à condição.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Negar “todos” dizendo que “nenhum” atende à condição.**
+
+Compare o atalho com a regra: Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? A resposta é “Uma entrada reproduzível que gera o travamento.”. Qual justificativa usa os dados desse caso?
+
+a) Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+b) Para existência, uma testemunha no domínio é suficiente.
+
+c) Um convidado sem confirmação basta como contraexemplo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Para existência, uma testemunha no domínio é suficiente.**
+
+Para existência, uma testemunha no domínio é suficiente.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar?
+
+Conferência: Para existência, uma testemunha no domínio é suficiente.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é a negação de “existe uma mochila azul nesta sala”? A resposta é “Nenhuma mochila nesta sala é azul.”. Qual justificativa usa os dados desse caso?
+
+a) Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+b) Um convidado sem confirmação basta como contraexemplo.
+
+c) Para existência, uma testemunha no domínio é suficiente.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Negar a existência exclui a propriedade azul de cada mochila do domínio.**
+
+Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Todos, existe e contraexemplos”?
+
+a) V ou F
+
+b) ¬p, p ∧ q, p ∨ q
+
+c) ¬∀x P(x) ⇔ ∃x ¬P(x)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) ¬∀x P(x) ⇔ ∃x ¬P(x)**
+
+Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
+
+Um caso para relembrar: Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.
+
+c) Negar “todos” dizendo que “nenhum” atende à condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.**
+
+A condição da regra é o que decide. Evite este atalho: Negar “todos” dizendo que “nenhum” atende à condição.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é a negação de “existe n∈ℕ com P(n)”?
+
+a) Existe n∈ℕ com não P(n).
+
+b) Para todo n∈ℕ, P(n).
+
+c) Para todo n∈ℕ, não P(n).
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Para todo n∈ℕ, não P(n).**
+
+Negar a existência exige que nenhum elemento tenha a propriedade.
+
+</details>
+
+---
+
+## Ponto 5 · Conjuntos, elementos e cartões de acesso
+
+### Tela 1 · Conjuntos, elementos e cartões de acesso
+
+Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+**a ∈ A; A ⊆ B**
+
+### Tela 3 · Pratique
+
+Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?
+
+a) A ∈ chave
+
+b) chave ∈ A
+
+c) chave ⊆ A
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) chave ∈ A**
+
+A chave é o objeto examinado, e A é o conjunto de itens.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? Recupere a condição usada neste caso.
+
+**Em TI.** Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam?
+
+a) A ⊆ B
+
+b) B ⊆ A
+
+c) A = B
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A ⊆ B**
+
+A única permissão de A está em B, mas editar não está em A.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A?
+
+**2. Escolha a ferramenta**
+
+O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+**3. Conclua e confira**
+
+chave ∈ A — A chave é o objeto examinado, e A é o conjunto de itens.
+
+### Tela 7 · Pratique
+
+Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois?
+
+a) {a, c}
+
+b) {a, b, c}
+
+c) {b}
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) {b}**
+
+A interseção retém somente os itens compartilhados.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? A resposta é “chave ∈ A”. Qual justificativa usa os dados desse caso?
+
+a) A interseção retém somente os itens compartilhados.
+
+b) A chave é o objeto examinado, e A é o conjunto de itens.
+
+c) A única permissão de A está em B, mas editar não está em A.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A chave é o objeto examinado, e A é o conjunto de itens.**
+
+A chave é o objeto examinado, e A é o conjunto de itens.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Confundir um elemento com um conjunto que contém apenas esse elemento.
+
+Condição para recomeçar: O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Confundir um elemento com um conjunto que contém apenas esse elemento.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Confundir um elemento com um conjunto que contém apenas esse elemento.**
+
+Compare o atalho com a regra: O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? A resposta é “A ⊆ B”. Qual justificativa usa os dados desse caso?
+
+a) A única permissão de A está em B, mas editar não está em A.
+
+b) A chave é o objeto examinado, e A é o conjunto de itens.
+
+c) A interseção retém somente os itens compartilhados.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A única permissão de A está em B, mas editar não está em A.**
+
+A única permissão de A está em B, mas editar não está em A.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam?
+
+Conferência: A única permissão de A está em B, mas editar não está em A.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois? A resposta é “{b}”. Qual justificativa usa os dados desse caso?
+
+a) A chave é o objeto examinado, e A é o conjunto de itens.
+
+b) A única permissão de A está em B, mas editar não está em A.
+
+c) A interseção retém somente os itens compartilhados.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A interseção retém somente os itens compartilhados.**
+
+A interseção retém somente os itens compartilhados.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Conjuntos, elementos e cartões de acesso”?
+
+a) p ⇒ q ⇔ ¬q ⇒ ¬p
+
+b) a ∈ A; A ⊆ B
+
+c) ¬p, p ∧ q, p ∨ q
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) a ∈ A; A ⊆ B**
+
+O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+Um caso para relembrar: A interseção retém somente os itens compartilhados.
+
+Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.
+
+b) Confundir um elemento com um conjunto que contém apenas esse elemento.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro.**
+
+A condição da regra é o que decide. Evite este atalho: Confundir um elemento com um conjunto que contém apenas esse elemento.
+
+</details>
+
+### Tela 17 · Pratique
+
+Para A={1,2} e B={1,2,3}, qual relação vale?
+
+a) A=B.
+
+b) A⊆B.
+
+c) B⊆A.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A⊆B.**
+
+Cada elemento de A pertence a B; 3 impede a inclusão na direção contrária.
+
+</details>
+
+---
+
+## Ponto 6 · A mesma quantidade, outra escrita
+
+### Tela 1 · A mesma quantidade, outra escrita
+
+Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+**a₂b² + a₁b + a₀**
+
+### Tela 3 · Pratique
+
+Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?
+
+a) 5
+
+b) 6
+
+c) 101
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 5**
+
+As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? Recupere a condição usada neste caso.
+
+**Em TI.** Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico?
+
+a) Entrada válida, equivalente a seis.
+
+b) Entrada válida se começar com 1.
+
+c) Entrada inválida: 2 não é um dígito binário.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Entrada inválida: 2 não é um dígito binário.**
+
+A base dois usa somente os dígitos 0 e 1.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?
+
+**2. Escolha a ferramenta**
+
+Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+**3. Conclua e confira**
+
+5 — As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+
+### Tela 7 · Pratique
+
+Uma loja conta 132 em base quatro. Qual é o valor em base dez?
+
+a) 132
+
+b) 30
+
+c) 24
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 30**
+
+O cálculo é 1·16 + 3·4 + 2 = 30.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? A resposta é “5”. Qual justificativa usa os dados desse caso?
+
+a) As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+
+b) A base dois usa somente os dígitos 0 e 1.
+
+c) O cálculo é 1·16 + 3·4 + 2 = 30.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.**
+
+As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Ler os pesos de uma base como se fossem sempre centenas e dezenas.
+
+Condição para recomeçar: Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Ler os pesos de uma base como se fossem sempre centenas e dezenas.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Ler os pesos de uma base como se fossem sempre centenas e dezenas.**
+
+Compare o atalho com a regra: Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? A resposta é “Entrada inválida: 2 não é um dígito binário.”. Qual justificativa usa os dados desse caso?
+
+a) As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+
+b) O cálculo é 1·16 + 3·4 + 2 = 30.
+
+c) A base dois usa somente os dígitos 0 e 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A base dois usa somente os dígitos 0 e 1.**
+
+A base dois usa somente os dígitos 0 e 1.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico?
+
+Conferência: A base dois usa somente os dígitos 0 e 1.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Uma loja conta 132 em base quatro. Qual é o valor em base dez? A resposta é “30”. Qual justificativa usa os dados desse caso?
+
+a) A base dois usa somente os dígitos 0 e 1.
+
+b) O cálculo é 1·16 + 3·4 + 2 = 30.
+
+c) As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O cálculo é 1·16 + 3·4 + 2 = 30.**
+
+O cálculo é 1·16 + 3·4 + 2 = 30.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “A mesma quantidade, outra escrita”?
+
+a) a₂b² + a₁b + a₀
+
+b) n = 2q + r, r ∈ {0,1}
+
+c) 2⁴ = 16
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) a₂b² + a₁b + a₀**
+
+Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+Um caso para relembrar: O cálculo é 1·16 + 3·4 + 2 = 30.
+
+Em octal, os dígitos válidos vão de 0 a 7. Como 8 = 2³, cada dígito octal substitui um grupo de três bits. Exemplo: 001 111₂ vira 17₈, que vale quinze.
+
+Referência: Rosen, 6ª ed., §3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Ler os pesos de uma base como se fossem sempre centenas e dezenas.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.**
+
+A condição da regra é o que decide. Evite este atalho: Ler os pesos de uma base como se fossem sempre centenas e dezenas.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual escrita é inválida na base indicada?
+
+a) 102₂.
+
+b) 102₃.
+
+c) 102₁₀.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 102₂.**
 
 Na base 2, os únicos algarismos são 0 e 1.
 
-5. Quanto vale 10000₂?
+</details>
 
-   a) 16₁₀.
-   b) 8₁₀.
-   c) 32₁₀.
+---
 
-Resposta: 16₁₀.
+## Ponto 7 · Conversões binárias com divisões
 
-O único bit 1 ocupa a posição 4: 2⁴=16.
+### Tela 1 · Conversões binárias com divisões
 
-6. Quanto vale 17₈?
+Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve?
 
-   a) 17₁₀.
-   b) 9₁₀.
-   c) 15₁₀.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 15₁₀.
+### Tela 2 · Dar nome à ideia
 
-1·8+7=15.
+Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
 
-7. Na conversão por divisões sucessivas, como ler os restos?
+**n = 2q + r, r ∈ {0,1}**
 
-   a) Somando todos.
-   b) Do último para o primeiro.
-   c) Do primeiro para o último.
+### Tela 3 · Pratique
 
-Resposta: Do último para o primeiro.
+Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve?
+
+a) 1011₂
+
+b) 1110₂
+
+c) 1101₂
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 1101₂**
+
+O valor de 1101 é 8 + 4 + 1 = 13.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve? Recupere a condição usada neste caso.
+
+**Em TI.** Um conversor encontra os restos 0, 1, 1 e 1 nessa ordem. Qual texto deve retornar? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um conversor encontra os restos 0, 1, 1 e 1 nessa ordem. Qual texto deve retornar?
+
+a) 1101₂
+
+b) 1110₂
+
+c) 0111₂
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 1110₂**
+
+O primeiro resto é o bit de menor peso e aparece por último.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve?
+
+**2. Escolha a ferramenta**
+
+Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
+
+**3. Conclua e confira**
+
+1101₂ — O valor de 1101 é 8 + 4 + 1 = 13.
+
+### Tela 7 · Pratique
+
+Qual é a primeira decomposição ao converter 21 para binário?
+
+a) 21 = 2·10 + 1
+
+b) 21 = 2·11 − 1
+
+c) 21 = 2·9 + 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 21 = 2·10 + 1**
+
+O resto da divisão por dois deve ser 0 ou 1.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve? A resposta é “1101₂”. Qual justificativa usa os dados desse caso?
+
+a) O primeiro resto é o bit de menor peso e aparece por último.
+
+b) O resto da divisão por dois deve ser 0 ou 1.
+
+c) O valor de 1101 é 8 + 4 + 1 = 13.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O valor de 1101 é 8 + 4 + 1 = 13.**
+
+O valor de 1101 é 8 + 4 + 1 = 13.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Escrever os restos na ordem de produção.
+
+Condição para recomeçar: Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Escrever os restos na ordem de produção.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Escrever os restos na ordem de produção.**
+
+Compare o atalho com a regra: Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um conversor encontra os restos 0, 1, 1 e 1 nessa ordem. Qual texto deve retornar? A resposta é “1110₂”. Qual justificativa usa os dados desse caso?
+
+a) O resto da divisão por dois deve ser 0 ou 1.
+
+b) O primeiro resto é o bit de menor peso e aparece por último.
+
+c) O valor de 1101 é 8 + 4 + 1 = 13.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O primeiro resto é o bit de menor peso e aparece por último.**
+
+O primeiro resto é o bit de menor peso e aparece por último.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um conversor encontra os restos 0, 1, 1 e 1 nessa ordem. Qual texto deve retornar?
+
+Conferência: O primeiro resto é o bit de menor peso e aparece por último.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é a primeira decomposição ao converter 21 para binário? A resposta é “21 = 2·10 + 1”. Qual justificativa usa os dados desse caso?
+
+a) O resto da divisão por dois deve ser 0 ou 1.
+
+b) O valor de 1101 é 8 + 4 + 1 = 13.
+
+c) O primeiro resto é o bit de menor peso e aparece por último.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O resto da divisão por dois deve ser 0 ou 1.**
+
+O resto da divisão por dois deve ser 0 ou 1.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Conversões binárias com divisões”?
+
+a) 2⁴ = 16
+
+b) a₂b² + a₁b + a₀
+
+c) n = 2q + r, r ∈ {0,1}
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) n = 2q + r, r ∈ {0,1}**
+
+Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
+
+Um caso para relembrar: O resto da divisão por dois deve ser 0 ou 1.
+
+Referência: Rosen, 6ª ed., §3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.
+
+c) Escrever os restos na ordem de produção.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes.**
+
+A condição da regra é o que decide. Evite este atalho: Escrever os restos na ordem de produção.
+
+</details>
+
+### Tela 17 · Pratique
+
+Na conversão por divisões sucessivas, como ler os restos?
+
+a) Do primeiro para o último.
+
+b) Somando todos.
+
+c) Do último para o primeiro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Do último para o primeiro.**
 
 O primeiro resto é o algarismo menos significativo, por isso a escrita é obtida na ordem inversa.
 
-8. Qual hexadecimal corresponde a 1111₂?
+</details>
 
-   a) F₁₆.
-   b) E₁₆.
-   c) 10₁₆.
+---
 
-Resposta: F₁₆.
+## Ponto 8 · Hexadecimal e grupos de quatro bits
 
-1111₂=15₁₀, valor representado por F.
+### Tela 1 · Hexadecimal e grupos de quatro bits
 
-9. Qual é o maior inteiro sem sinal representável com quatro bits?
+Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?
 
-   a) 16.
-   b) 8.
-   c) 15.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 15.
+### Tela 2 · Dar nome à ideia
 
-Os quatro bits 1 somam 8+4+2+1=15.
+Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
 
-10. Ao conferir 101101₂, qual soma é correta?
+**2⁴ = 16**
 
-   a) 32+8+2+1.
-   b) 32+8+4+1.
-   c) 32+16+4+1.
+### Tela 3 · Pratique
 
-Resposta: 32+8+4+1.
+Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?
 
-Os bits 1 estão nas posições 5,3,2 e 0; a soma é 45.
+a) 14
 
-Referência: Rosen, 6ª ed., §3.6
+b) 15
 
-## 3. Bits, sinais e aproximações
+c) 16
 
-Uma soma pode ser correta nos inteiros e não caber no registro disponível. O padrão 1111 pode significar quinze ou menos um, dependendo da interpretação combinada.
+<details>
+<summary>Resposta comentada</summary>
 
-Com n bits sem sinal, os inteiros vão de 0 a 2ⁿ−1. Em complemento de dois, vão de −2ⁿ⁻¹ a 2ⁿ⁻¹−1: o bit mais significativo tem peso negativo. Para obter o oposto, quando ele também cabe nessa faixa, inverta os bits e some 1, mantendo a largura. O menor valor negativo não possui oposto positivo representável com a mesma largura. Na parte fracionária binária, as posições pesam 1/2,1/4,1/8,…; uma fração reduzida tem expansão binária finita quando seu denominador é potência de dois. No formato binário32 normal, o valor é (−1)ˢ·(1+f)·2^(e−127), com 1 bit de sinal, 8 de expoente e 23 de fração. Expoentes extremos têm significados especiais e não usam essa fórmula normal.
+**b) 15**
 
-Os n bits oferecem 2ⁿ padrões. O complemento de dois atribui ao bit da esquerda o peso −2ⁿ⁻¹, distribuindo-os entre valores negativos e não negativos. Representar uma fração como inteiro dividido por 2ᵏ explica por que fatores diferentes de 2 no denominador impedem uma expansão binária finita.
+As letras A a F correspondem aos valores dez a quinze.
 
-### Exemplo guiado
+</details>
 
-Para representar −5 em complemento de dois com oito bits, comece por 5=00000101₂.
+### Tela 4 · A mesma ideia em dois cenários
 
-Inverta: 11111010. Some 1: 11111011. Mantenha exatamente oito bits.
+**No dia a dia.** Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? Recupere a condição usada neste caso.
 
-Confira pelos pesos: −128+64+32+16+8+2+1=−5. Já 0,101₂ é a fração 1/2+1/8=0,625₁₀; valor e padrão de bits são conceitos diferentes.
+**Em TI.** Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? Identifique onde a mesma condição aparece.
 
-### Atenção
+### Tela 5 · Pratique
 
-Em complemento de dois com oito bits, 127+1 não cabe como inteiro positivo: há overflow. A largura e a convenção de sinal precisam estar declaradas. Não confunda 23 bits de fração armazenados com os 24 bits de precisão dos números normais em binário32, que incluem o 1 implícito.
+Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão?
 
-### Aplicação
+a) 2D
 
-Antes de interpretar um arquivo, registre largura, sinal e formato. Em cálculos aproximados, diferencie o número real desejado do valor efetivamente armazenado; arredondamentos podem se acumular.
+b) D2
 
-### Exercícios comentados
+c) 2B
 
-1. Qual é a faixa sem sinal com oito bits?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) De 0 a 255.
-   b) De 0 a 256.
-   c) De −128 a 127.
+**a) 2D**
 
-Resposta: De 0 a 255.
+0010 é 2 e 1101 é 13, escrito D.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?
+
+**2. Escolha a ferramenta**
+
+Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
+
+**3. Conclua e confira**
+
+15 — As letras A a F correspondem aos valores dez a quinze.
+
+### Tela 7 · Pratique
+
+Escreva 10110₂ em grupos de quatro bits sem mudar o valor.
+
+a) 1011 0000
+
+b) 0101 1000
+
+c) 0001 0110
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 0001 0110**
+
+Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? A resposta é “15”. Qual justificativa usa os dados desse caso?
+
+a) Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+b) As letras A a F correspondem aos valores dez a quinze.
+
+c) 0010 é 2 e 1101 é 13, escrito D.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) As letras A a F correspondem aos valores dez a quinze.**
+
+As letras A a F correspondem aos valores dez a quinze.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Agrupar bits da esquerda e completar com zeros à direita.
+
+Condição para recomeçar: Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Agrupar bits da esquerda e completar com zeros à direita.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Agrupar bits da esquerda e completar com zeros à direita.**
+
+Compare o atalho com a regra: Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? A resposta é “2D”. Qual justificativa usa os dados desse caso?
+
+a) 0010 é 2 e 1101 é 13, escrito D.
+
+b) As letras A a F correspondem aos valores dez a quinze.
+
+c) Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 0010 é 2 e 1101 é 13, escrito D.**
+
+0010 é 2 e 1101 é 13, escrito D.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão?
+
+Conferência: 0010 é 2 e 1101 é 13, escrito D.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Escreva 10110₂ em grupos de quatro bits sem mudar o valor. A resposta é “0001 0110”. Qual justificativa usa os dados desse caso?
+
+a) As letras A a F correspondem aos valores dez a quinze.
+
+b) 0010 é 2 e 1101 é 13, escrito D.
+
+c) Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Acrescentar zeros à esquerda preserva os pesos ocupados.**
+
+Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Hexadecimal e grupos de quatro bits”?
+
+a) n = 2q + r, r ∈ {0,1}
+
+b) 2⁴ = 16
+
+c) a₂b² + a₁b + a₀
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 2⁴ = 16**
+
+Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
+
+Um caso para relembrar: Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+Referência: Rosen, 6ª ed., §3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.
+
+b) Agrupar bits da esquerda e completar com zeros à direita.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.**
+
+A condição da regra é o que decide. Evite este atalho: Agrupar bits da esquerda e completar com zeros à direita.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quanto vale 2A₁₆?
+
+a) 210₁₀.
+
+b) 42₁₀.
+
+c) 26₁₀.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 42₁₀.**
+
+2·16+10=42, pois A representa dez.
+
+</details>
+
+---
+
+## Ponto 9 · Bits, combinações e limites sem sinal
+
+### Tela 1 · Bits, combinações e limites sem sinal
+
+Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+**0 ≤ x ≤ 2ⁿ − 1**
+
+### Tela 3 · Pratique
+
+Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?
+
+a) 8
+
+b) 6
+
+c) 7
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 8**
+
+Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? Recupere a condição usada neste caso.
+
+**Em TI.** Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor?
+
+a) 16
+
+b) 14
+
+c) 15
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 15**
+
+Os dezesseis padrões começam em zero e terminam em quinze.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem?
+
+**2. Escolha a ferramenta**
+
+Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+**3. Conclua e confira**
+
+8 — Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+
+### Tela 7 · Pratique
+
+Qual é o menor número de bits que permite marcar dez estados diferentes?
+
+a) 10
+
+b) 4
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 4**
+
+Três bits dão oito estados; quatro dão dezesseis.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? A resposta é “8”. Qual justificativa usa os dados desse caso?
+
+a) Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+
+b) Os dezesseis padrões começam em zero e terminam em quinze.
+
+c) Três bits dão oito estados; quatro dão dezesseis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Cada alavanca dobra o total, de modo que 2·2·2 = 8.**
+
+Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Confundir a quantidade de padrões com o maior valor.
+
+Condição para recomeçar: Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Confundir a quantidade de padrões com o maior valor.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Confundir a quantidade de padrões com o maior valor.**
+
+Compare o atalho com a regra: Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? A resposta é “15”. Qual justificativa usa os dados desse caso?
+
+a) Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+
+b) Três bits dão oito estados; quatro dão dezesseis.
+
+c) Os dezesseis padrões começam em zero e terminam em quinze.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Os dezesseis padrões começam em zero e terminam em quinze.**
+
+Os dezesseis padrões começam em zero e terminam em quinze.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor?
+
+Conferência: Os dezesseis padrões começam em zero e terminam em quinze.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o menor número de bits que permite marcar dez estados diferentes? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) Os dezesseis padrões começam em zero e terminam em quinze.
+
+b) Três bits dão oito estados; quatro dão dezesseis.
+
+c) Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Três bits dão oito estados; quatro dão dezesseis.**
+
+Três bits dão oito estados; quatro dão dezesseis.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Bits, combinações e limites sem sinal”?
+
+a) 0 ≤ x ≤ 2ⁿ − 1
+
+b) 0,101₂ = 1/2 + 1/8
+
+c) −2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 0 ≤ x ≤ 2ⁿ − 1**
+
+Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+Um caso para relembrar: Três bits dão oito estados; quatro dão dezesseis.
+
+Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Confundir a quantidade de padrões com o maior valor.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1.**
+
+A condição da regra é o que decide. Evite este atalho: Confundir a quantidade de padrões com o maior valor.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é a faixa sem sinal com oito bits?
+
+a) De 0 a 255.
+
+b) De 0 a 256.
+
+c) De −128 a 127.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) De 0 a 255.**
 
 Há 256 padrões, numerados de 0 a 2⁸−1=255.
 
-2. Qual é a faixa em complemento de dois com oito bits?
+</details>
 
-   a) De −127 a 128.
-   b) De 0 a 255.
-   c) De −128 a 127.
+---
 
-Resposta: De −128 a 127.
+## Ponto 10 · Inteiros com sinal e complemento de dois
 
-A faixa é de −2⁷ até 2⁷−1.
+### Tela 1 · Inteiros com sinal e complemento de dois
 
-3. Quanto representa 1111 em complemento de dois com quatro bits?
+Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?
 
-   a) −7.
-   b) −1.
-   c) 15.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: −1.
+### Tela 2 · Dar nome à ideia
 
-Os pesos dão −8+4+2+1=−1.
+Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
 
-4. Qual padrão de oito bits representa −5 em complemento de dois?
+**−2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1**
 
-   a) 11111011.
-   b) 10000101.
-   c) 11111010.
+### Tela 3 · Pratique
 
-Resposta: 11111011.
+Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?
 
-Inverta 00000101 e some 1: 11111011.
+a) −7
 
-5. Quanto vale 0,101₂?
+b) 15
 
-   a) 0,101₁₀.
-   b) 0,75₁₀.
-   c) 0,625₁₀.
+c) −1
 
-Resposta: 0,625₁₀.
+<details>
+<summary>Resposta comentada</summary>
 
-As posições 1 e 3 após a vírgula contribuem 1/2+1/8=5/8.
+**c) −1**
 
-6. Qual fração tem expansão binária finita?
+Os pesos somam −8 + 4 + 2 + 1 = −1.
 
-   a) 1/3.
-   b) 3/8.
-   c) 1/10.
+</details>
 
-Resposta: 3/8.
+### Tela 4 · A mesma ideia em dois cenários
 
-Em forma reduzida, o denominador 8 é potência de dois. Os outros têm fatores 5 ou 3.
+**No dia a dia.** Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? Recupere a condição usada neste caso.
 
-7. O que acontece com a soma inteira 127+1 em complemento de dois de oito bits?
+**Em TI.** Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? Identifique onde a mesma condição aparece.
 
-   a) O resultado inteiro positivo não cabe: ocorre overflow.
-   b) O resultado 128 é representável nesse formato.
-   c) O resultado matemático é −128.
+### Tela 5 · Pratique
 
-Resposta: O resultado inteiro positivo não cabe: ocorre overflow.
+Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve?
+
+a) 00000101
+
+b) 11111011
+
+c) 10000101
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 11111011**
+
+256 − 5 = 251, cujo binário de oito bits é 11111011.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?
+
+**2. Escolha a ferramenta**
+
+Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
+
+**3. Conclua e confira**
+
+−1 — Os pesos somam −8 + 4 + 2 + 1 = −1.
+
+### Tela 7 · Pratique
+
+Qual é o menor valor em quatro bits com complemento de dois?
+
+a) −8
+
+b) −7
+
+c) −15
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) −8**
+
+O padrão 1000 tem apenas o peso negativo igual a −8.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? A resposta é “−1”. Qual justificativa usa os dados desse caso?
+
+a) 256 − 5 = 251, cujo binário de oito bits é 11111011.
+
+b) O padrão 1000 tem apenas o peso negativo igual a −8.
+
+c) Os pesos somam −8 + 4 + 2 + 1 = −1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Os pesos somam −8 + 4 + 2 + 1 = −1.**
+
+Os pesos somam −8 + 4 + 2 + 1 = −1.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Inverter só o primeiro bit para trocar o sinal.
+
+Condição para recomeçar: Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Inverter só o primeiro bit para trocar o sinal.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Inverter só o primeiro bit para trocar o sinal.**
+
+Compare o atalho com a regra: Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? A resposta é “11111011”. Qual justificativa usa os dados desse caso?
+
+a) O padrão 1000 tem apenas o peso negativo igual a −8.
+
+b) 256 − 5 = 251, cujo binário de oito bits é 11111011.
+
+c) Os pesos somam −8 + 4 + 2 + 1 = −1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 256 − 5 = 251, cujo binário de oito bits é 11111011.**
+
+256 − 5 = 251, cujo binário de oito bits é 11111011.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve?
+
+Conferência: 256 − 5 = 251, cujo binário de oito bits é 11111011.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o menor valor em quatro bits com complemento de dois? A resposta é “−8”. Qual justificativa usa os dados desse caso?
+
+a) O padrão 1000 tem apenas o peso negativo igual a −8.
+
+b) Os pesos somam −8 + 4 + 2 + 1 = −1.
+
+c) 256 − 5 = 251, cujo binário de oito bits é 11111011.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O padrão 1000 tem apenas o peso negativo igual a −8.**
+
+O padrão 1000 tem apenas o peso negativo igual a −8.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Inteiros com sinal e complemento de dois”?
+
+a) 0 ≤ x ≤ 2ⁿ − 1
+
+b) 0,101₂ = 1/2 + 1/8
+
+c) −2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) −2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1**
+
+Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
+
+Um caso para relembrar: O padrão 1000 tem apenas o peso negativo igual a −8.
+
+O resultado de uma adição pode ultrapassar a faixa representável. Em oito bits com complemento de dois, 127 + 1 ultrapassa o máximo 127. Se descartarmos o transporte excedente, o padrão 10000000 significa −128, que não é a soma matemática.
+
+Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.
+
+c) Inverter só o primeiro bit para trocar o sinal.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.**
+
+A condição da regra é o que decide. Evite este atalho: Inverter só o primeiro bit para trocar o sinal.
+
+</details>
+
+### Tela 17 · Pratique
+
+O que acontece com a soma inteira 127+1 em complemento de dois de oito bits?
+
+a) O resultado 128 é representável nesse formato.
+
+b) O resultado matemático é −128.
+
+c) O resultado inteiro positivo não cabe: ocorre overflow.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O resultado inteiro positivo não cabe: ocorre overflow.**
 
 Nos inteiros a soma é 128, mas esse valor está fora da faixa. O padrão truncado não altera a soma matemática.
 
-8. Quantos padrões existem com quatro bits?
+</details>
 
-   a) 15.
-   b) 4.
-   c) 16.
+---
 
-Resposta: 16.
+## Ponto 11 · Frações binárias e precisão de máquina
 
-Cada uma das quatro posições tem duas escolhas: 2⁴=16.
+### Tela 1 · Frações binárias e precisão de máquina
 
-9. Como se distribuem os bits de um binário32 IEEE 754?
+Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário?
 
-   a) 8 de sinal, 1 de expoente e 23 de fração.
-   b) 1 de sinal, 8 de expoente e 23 de fração.
-   c) 1 de sinal, 7 de expoente e 24 de fração.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 1 de sinal, 8 de expoente e 23 de fração.
+### Tela 2 · Dar nome à ideia
 
-O formato possui três campos; para números normais, há ainda um 1 inicial implícito na significanda.
+Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
 
-10. Em um número normal binário32, s=0, e=128 e f=0 representam qual valor?
+**0,101₂ = 1/2 + 1/8**
 
-   a) 2.
-   b) 128.
-   c) 1.
+### Tela 3 · Pratique
 
-Resposta: 2.
+Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário?
 
-A fórmula dá (+1)·1·2^(128−127)=2. Ela pressupõe expoente normal, diferente de 0 e 255.
+a) 0,110₂
 
-Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão
+b) 0,101₂
 
-## 4. Demonstrações: explicar por que sempre funciona
+c) 0,011₂
 
-Testar que 2², 4² e 6² são pares sugere uma regra. Para convencer alguém de que todo quadrado de par é par, precisamos usar o significado de “par”, não uma lista maior de testes.
+<details>
+<summary>Resposta comentada</summary>
 
-Uma prova direta parte da hipótese e chega à conclusão usando definições e fatos justificados. Na contraposição, provamos ¬q⇒¬p para estabelecer p⇒q. Na contradição, supomos a negação do que queremos provar e deduzimos uma impossibilidade. Um contraexemplo refuta uma universal; não demonstra uma universal verdadeira. Um inteiro é par se n=2k para algum k∈ℤ, e ímpar se n=2k+1.
+**b) 0,101₂**
 
-As técnicas preservam a lógica da afirmação. Definições transformam palavras em expressões que podem ser manipuladas. Separar hipótese e conclusão impede a circularidade de supor justamente o resultado que se queria demonstrar.
+Somar 1/2 e 1/8 dá exatamente 5/8.
 
-### Exemplo guiado
+</details>
 
-Para provar que n² ímpar implica n ímpar, considere a contrapositiva: se n é par, então n² é par.
+### Tela 4 · A mesma ideia em dois cenários
 
-Escreva n=2k. Então n²=4k²=2(2k²), que é par por definição.
+**No dia a dia.** Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário? Recupere a condição usada neste caso.
 
-A contrapositiva foi demonstrada para todo inteiro k. Logo a implicação original também é verdadeira. Nenhuma lista finita de exemplos foi usada como prova geral.
+**Em TI.** Qual valor decimal termina em binário e pode ser guardado exatamente com bits fracionários suficientes? Identifique onde a mesma condição aparece.
 
-### Atenção
+### Tela 5 · Pratique
 
-Provar a recíproca não prova a implicação original. Também não é válido começar uma prova de a=b afirmando a=b e apenas reorganizar a igualdade sem demonstrar a reversibilidade dos passos.
+Qual valor decimal termina em binário e pode ser guardado exatamente com bits fracionários suficientes?
 
-### Aplicação
+a) 0,25
 
-Ao justificar um algoritmo, declare as hipóteses sobre a entrada e o resultado esperado. Distinguir um argumento geral de testes experimentais será essencial para indução e recorrências.
+b) 0,10
 
-### Exercícios comentados
+c) 0,20
 
-1. Qual é a definição de inteiro par?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) n=2k+1 para algum k∈ℤ.
-   b) n>0.
-   c) n=2k para algum k∈ℤ.
+**a) 0,25**
 
-Resposta: n=2k para algum k∈ℤ.
+0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
 
-A definição usa um múltiplo inteiro de 2, incluindo 0 e os pares negativos.
+</details>
 
-2. Se n=2k+1, qual expressão mostra que n² é ímpar?
+### Tela 6 · Exemplo guiado
 
-   a) n²=4k²+1, sempre.
-   b) n²=2(2k²+2k)+1.
-   c) n²=2k²+1.
+**1. Leia a situação**
 
-Resposta: n²=2(2k²+2k)+1.
+Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário?
+
+**2. Escolha a ferramenta**
+
+Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
+
+**3. Conclua e confira**
+
+0,101₂ — Somar 1/2 e 1/8 dá exatamente 5/8.
+
+### Tela 7 · Pratique
+
+Qual é a função do expoente na notação binária de ponto flutuante?
+
+a) Guardar o sinal sozinho.
+
+b) Contar o número de dígitos decimais.
+
+c) Mudar a escala do valor.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Mudar a escala do valor.**
+
+Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário? A resposta é “0,101₂”. Qual justificativa usa os dados desse caso?
+
+a) Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+b) Somar 1/2 e 1/8 dá exatamente 5/8.
+
+c) 0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Somar 1/2 e 1/8 dá exatamente 5/8.**
+
+Somar 1/2 e 1/8 dá exatamente 5/8.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Supor que qualquer decimal finito também termina em base dois.
+
+Condição para recomeçar: Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Supor que qualquer decimal finito também termina em base dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Supor que qualquer decimal finito também termina em base dois.**
+
+Compare o atalho com a regra: Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Qual valor decimal termina em binário e pode ser guardado exatamente com bits fracionários suficientes? A resposta é “0,25”. Qual justificativa usa os dados desse caso?
+
+a) 0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
+
+b) Somar 1/2 e 1/8 dá exatamente 5/8.
+
+c) Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.**
+
+0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Qual valor decimal termina em binário e pode ser guardado exatamente com bits fracionários suficientes?
+
+Conferência: 0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é a função do expoente na notação binária de ponto flutuante? A resposta é “Mudar a escala do valor.”. Qual justificativa usa os dados desse caso?
+
+a) Somar 1/2 e 1/8 dá exatamente 5/8.
+
+b) 0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
+
+c) Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Multiplicar por uma potência de dois desloca a posição da vírgula binária.**
+
+Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Frações binárias e precisão de máquina”?
+
+a) 0 ≤ x ≤ 2ⁿ − 1
+
+b) 0,101₂ = 1/2 + 1/8
+
+c) −2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 0,101₂ = 1/2 + 1/8**
+
+Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
+
+Um caso para relembrar: Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+No binário32 (IEEE 754) há um bit de sinal, oito de expoente e 23 bits de fração. Num valor normal, o expoente real é o expoente guardado menos 127 e a parte significativa começa com 1. Sinal 0, expoente guardado 128 e fração 0 representam 1·2¹ = 2.
+
+Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.
+
+b) Supor que qualquer decimal finito também termina em base dois.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base.**
+
+A condição da regra é o que decide. Evite este atalho: Supor que qualquer decimal finito também termina em base dois.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual fração tem expansão binária finita?
+
+a) 1/3.
+
+b) 3/8.
+
+c) 1/10.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 3/8.**
+
+Em forma reduzida, o denominador 8 é potência de dois. Os outros têm fatores 5 ou 3.
+
+</details>
+
+---
+
+## Ponto 12 · Prova direta e paridade
+
+### Tela 1 · Prova direta e paridade
+
+Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+**n par ⇔ n = 2k, k ∈ ℤ**
+
+### Tela 3 · Pratique
+
+Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?
+
+a) 2a + 2b = 2(a + b).
+
+b) 2a + 2b = a + b.
+
+c) Basta testar 4 + 6.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 2a + 2b = 2(a + b).**
+
+A soma a + b é inteira, então o resultado é um múltiplo de dois.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? Recupere a condição usada neste caso.
+
+**Em TI.** Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta?
+
+a) A tela exibiu 4 e 6 em dois testes.
+
+b) O contador nunca vale zero.
+
+c) O dobro é 2n com n inteiro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O dobro é 2n com n inteiro.**
+
+A própria expressão coincide com a definição de número par.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par?
+
+**2. Escolha a ferramenta**
+
+A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+**3. Conclua e confira**
+
+2a + 2b = 2(a + b). — A soma a + b é inteira, então o resultado é um múltiplo de dois.
+
+### Tela 7 · Pratique
+
+Como representar um inteiro ímpar qualquer?
+
+a) Somente 3 e 5.
+
+b) 2k + 1, com k inteiro.
+
+c) 2k, com k inteiro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 2k + 1, com k inteiro.**
+
+Todo inteiro ímpar deixa resto um na divisão por dois.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? A resposta é “2a + 2b = 2(a + b).”. Qual justificativa usa os dados desse caso?
+
+a) A soma a + b é inteira, então o resultado é um múltiplo de dois.
+
+b) A própria expressão coincide com a definição de número par.
+
+c) Todo inteiro ímpar deixa resto um na divisão por dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A soma a + b é inteira, então o resultado é um múltiplo de dois.**
+
+A soma a + b é inteira, então o resultado é um múltiplo de dois.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Testar três exemplos e apresentar isso como prova universal.
+
+Condição para recomeçar: A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Testar três exemplos e apresentar isso como prova universal.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Testar três exemplos e apresentar isso como prova universal.**
+
+Compare o atalho com a regra: A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? A resposta é “O dobro é 2n com n inteiro.”. Qual justificativa usa os dados desse caso?
+
+a) A soma a + b é inteira, então o resultado é um múltiplo de dois.
+
+b) Todo inteiro ímpar deixa resto um na divisão por dois.
+
+c) A própria expressão coincide com a definição de número par.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A própria expressão coincide com a definição de número par.**
+
+A própria expressão coincide com a definição de número par.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta?
+
+Conferência: A própria expressão coincide com a definição de número par.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Como representar um inteiro ímpar qualquer? A resposta é “2k + 1, com k inteiro.”. Qual justificativa usa os dados desse caso?
+
+a) A própria expressão coincide com a definição de número par.
+
+b) Todo inteiro ímpar deixa resto um na divisão por dois.
+
+c) A soma a + b é inteira, então o resultado é um múltiplo de dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Todo inteiro ímpar deixa resto um na divisão por dois.**
+
+Todo inteiro ímpar deixa resto um na divisão por dois.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Prova direta e paridade”?
+
+a) n par ⇔ n = 2k, k ∈ ℤ
+
+b) p ⇒ q equivale a ¬q ⇒ ¬p
+
+c) p e ¬p não podem valer juntos
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) n par ⇔ n = 2k, k ∈ ℤ**
+
+A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+Um caso para relembrar: Todo inteiro ímpar deixa resto um na divisão por dois.
+
+Referência: Rosen, 6ª ed., §§1.6–1.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Testar três exemplos e apresentar isso como prova universal.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados.**
+
+A condição da regra é o que decide. Evite este atalho: Testar três exemplos e apresentar isso como prova universal.
+
+</details>
+
+### Tela 17 · Pratique
+
+Se n=2k+1, qual expressão mostra que n² é ímpar?
+
+a) n²=2(2k²+2k)+1.
+
+b) n²=2k²+1.
+
+c) n²=4k²+1, sempre.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) n²=2(2k²+2k)+1.**
 
 Expandir (2k+1)² dá 4k²+4k+1, que tem a forma 2m+1.
 
-3. Qual é a contrapositiva de “se n² é ímpar, então n é ímpar”?
+</details>
 
-   a) Se n é par, então n² é par.
-   b) Se n é ímpar, então n² é ímpar.
-   c) Se n² é par, então n é par.
+---
 
-Resposta: Se n é par, então n² é par.
+## Ponto 13 · Prova por contraposição
+
+### Tela 1 · Prova por contraposição
+
+Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+**p ⇒ q equivale a ¬q ⇒ ¬p**
+
+### Tela 3 · Pratique
+
+Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar?
+
+a) Se o total é par, o lote sempre já foi embalado.
+
+b) Se o lote não fecha em pares, o total é par.
+
+c) Se o total é ímpar, o lote não fecha em pares.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se o total é ímpar, o lote não fecha em pares.**
+
+Um total ímpar é a negação da conclusão, então nega a hipótese.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar? Recupere a condição usada neste caso.
+
+**Em TI.** Um sistema define: se concluiu a importação, há recibo. Qual frase é sua contrapositiva? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um sistema define: se concluiu a importação, há recibo. Qual frase é sua contrapositiva?
+
+a) Sem importação concluída, há recibo.
+
+b) Sem recibo, a importação não foi concluída.
+
+c) Com recibo, foi a única importação possível.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Sem recibo, a importação não foi concluída.**
+
+A equivalência troca conclusão e hipótese e nega ambas.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar?
+
+**2. Escolha a ferramenta**
+
+A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+**3. Conclua e confira**
+
+Se o total é ímpar, o lote não fecha em pares. — Um total ímpar é a negação da conclusão, então nega a hipótese.
+
+### Tela 7 · Pratique
+
+Para provar que n² par implica n par, qual ponto de partida convém?
+
+a) Suponha n ímpar e mostre que n² é ímpar.
+
+b) Suponha n par e mostre que n² é par.
+
+c) Teste apenas n = 2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Suponha n ímpar e mostre que n² é ímpar.**
+
+Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar? A resposta é “Se o total é ímpar, o lote não fecha em pares.”. Qual justificativa usa os dados desse caso?
+
+a) A equivalência troca conclusão e hipótese e nega ambas.
+
+b) Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+c) Um total ímpar é a negação da conclusão, então nega a hipótese.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Um total ímpar é a negação da conclusão, então nega a hipótese.**
+
+Um total ímpar é a negação da conclusão, então nega a hipótese.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Confundir contrapositiva com recíproca.
+
+Condição para recomeçar: A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Confundir contrapositiva com recíproca.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Confundir contrapositiva com recíproca.**
+
+Compare o atalho com a regra: A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um sistema define: se concluiu a importação, há recibo. Qual frase é sua contrapositiva? A resposta é “Sem recibo, a importação não foi concluída.”. Qual justificativa usa os dados desse caso?
+
+a) Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+b) A equivalência troca conclusão e hipótese e nega ambas.
+
+c) Um total ímpar é a negação da conclusão, então nega a hipótese.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A equivalência troca conclusão e hipótese e nega ambas.**
+
+A equivalência troca conclusão e hipótese e nega ambas.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um sistema define: se concluiu a importação, há recibo. Qual frase é sua contrapositiva?
+
+Conferência: A equivalência troca conclusão e hipótese e nega ambas.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Para provar que n² par implica n par, qual ponto de partida convém? A resposta é “Suponha n ímpar e mostre que n² é ímpar.”. Qual justificativa usa os dados desse caso?
+
+a) Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+b) Um total ímpar é a negação da conclusão, então nega a hipótese.
+
+c) A equivalência troca conclusão e hipótese e nega ambas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.**
+
+Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Prova por contraposição”?
+
+a) p e ¬p não podem valer juntos
+
+b) n par ⇔ n = 2k, k ∈ ℤ
+
+c) p ⇒ q equivale a ¬q ⇒ ¬p
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) p ⇒ q equivale a ¬q ⇒ ¬p**
+
+A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+Um caso para relembrar: Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+Referência: Rosen, 6ª ed., §§1.6–1.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.
+
+c) Confundir contrapositiva com recíproca.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil.**
+
+A condição da regra é o que decide. Evite este atalho: Confundir contrapositiva com recíproca.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é a contrapositiva de “se n² é ímpar, então n é ímpar”?
+
+a) Se n é ímpar, então n² é ímpar.
+
+b) Se n² é par, então n é par.
+
+c) Se n é par, então n² é par.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se n é par, então n² é par.**
 
 Negue e troque hipótese e conclusão, usando que um inteiro não ímpar é par.
 
-4. Qual número refuta “todo primo é ímpar”?
+</details>
 
-   a) 3.
-   b) 5.
-   c) 2.
+---
 
-Resposta: 2.
+## Ponto 14 · Contradição e prova de impossibilidade
 
-2 é primo e é par, por isso contradiz a afirmação universal.
+### Tela 1 · Contradição e prova de impossibilidade
 
-5. Por que testar mil casos não prova uma afirmação sobre todos os naturais?
+Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade?
 
-   a) Porque toda afirmação universal é falsa.
-   b) Ainda podem existir naturais não testados que a violem.
-   c) Porque exemplos nunca são úteis para investigar.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Ainda podem existir naturais não testados que a violem.
+### Tela 2 · Dar nome à ideia
 
-Testes ajudam a formular conjecturas, mas não substituem um argumento válido para todo o domínio.
+Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
 
-6. Em uma prova por contradição de P, o que assumimos inicialmente?
+**p e ¬p não podem valer juntos**
 
-   a) A negação de P.
-   b) Que P já está demonstrada.
-   c) Uma afirmação sem relação com P.
+### Tela 3 · Pratique
 
-Resposta: A negação de P.
+Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade?
+
+a) Basta tentar duas organizações diferentes.
+
+b) Se houvesse k duplas, 7 = 2k, o que é impossível para k inteiro.
+
+c) Basta dizer que sete é uma quantidade pequena.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Se houvesse k duplas, 7 = 2k, o que é impossível para k inteiro.**
+
+Toda coleção de duplas cobre um número par de pessoas.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade? Recupere a condição usada neste caso.
+
+**Em TI.** Dois registros distintos receberam o mesmo identificador em um sistema que exige unicidade. O que isso permite concluir? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Dois registros distintos receberam o mesmo identificador em um sistema que exige unicidade. O que isso permite concluir?
+
+a) O estado observado contradiz a regra de unicidade.
+
+b) Os identificadores precisam ser positivos.
+
+c) O estado confirma a unicidade.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O estado observado contradiz a regra de unicidade.**
+
+A regra proíbe exatamente a coincidência observada entre registros diferentes.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade?
+
+**2. Escolha a ferramenta**
+
+Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
+
+**3. Conclua e confira**
+
+Se houvesse k duplas, 7 = 2k, o que é impossível para k inteiro. — Toda coleção de duplas cobre um número par de pessoas.
+
+### Tela 7 · Pratique
+
+Qual é a suposição inicial ao provar por contradição que não existe solução inteira para 2x = 5?
+
+a) x = 5 é a única solução real.
+
+b) x é obrigatoriamente positivo.
+
+c) Existe um inteiro x que satisfaz 2x = 5.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Existe um inteiro x que satisfaz 2x = 5.**
+
+Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade? A resposta é “Se houvesse k duplas, 7 = 2k, o que é impossível para k inteiro.”. Qual justificativa usa os dados desse caso?
+
+a) Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+b) Toda coleção de duplas cobre um número par de pessoas.
+
+c) A regra proíbe exatamente a coincidência observada entre registros diferentes.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Toda coleção de duplas cobre um número par de pessoas.**
+
+Toda coleção de duplas cobre um número par de pessoas.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Declarar “é impossível” sem mostrar a incompatibilidade.
+
+Condição para recomeçar: Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Declarar “é impossível” sem mostrar a incompatibilidade.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Declarar “é impossível” sem mostrar a incompatibilidade.**
+
+Compare o atalho com a regra: Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Dois registros distintos receberam o mesmo identificador em um sistema que exige unicidade. O que isso permite concluir? A resposta é “O estado observado contradiz a regra de unicidade.”. Qual justificativa usa os dados desse caso?
+
+a) A regra proíbe exatamente a coincidência observada entre registros diferentes.
+
+b) Toda coleção de duplas cobre um número par de pessoas.
+
+c) Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A regra proíbe exatamente a coincidência observada entre registros diferentes.**
+
+A regra proíbe exatamente a coincidência observada entre registros diferentes.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Dois registros distintos receberam o mesmo identificador em um sistema que exige unicidade. O que isso permite concluir?
+
+Conferência: A regra proíbe exatamente a coincidência observada entre registros diferentes.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é a suposição inicial ao provar por contradição que não existe solução inteira para 2x = 5? A resposta é “Existe um inteiro x que satisfaz 2x = 5.”. Qual justificativa usa os dados desse caso?
+
+a) Toda coleção de duplas cobre um número par de pessoas.
+
+b) A regra proíbe exatamente a coincidência observada entre registros diferentes.
+
+c) Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Supor existência permite chegar à afirmação impossível de que cinco é par.**
+
+Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Contradição e prova de impossibilidade”?
+
+a) p ⇒ q equivale a ¬q ⇒ ¬p
+
+b) p e ¬p não podem valer juntos
+
+c) n par ⇔ n = 2k, k ∈ ℤ
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) p e ¬p não podem valer juntos**
+
+Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
+
+Um caso para relembrar: Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+Referência: Rosen, 6ª ed., §§1.6–1.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.
+
+b) Declarar “é impossível” sem mostrar a incompatibilidade.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição.**
+
+A condição da regra é o que decide. Evite este atalho: Declarar “é impossível” sem mostrar a incompatibilidade.
+
+</details>
+
+### Tela 17 · Pratique
+
+Em uma prova por contradição de P, o que assumimos inicialmente?
+
+a) Uma afirmação sem relação com P.
+
+b) A negação de P.
+
+c) Que P já está demonstrada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A negação de P.**
 
 A negação, junto às hipóteses, deve levar a uma impossibilidade lógica.
 
-7. De a=2r e b=2s, qual escrita prova que a+b é par?
+</details>
 
-   a) a+b=r+s.
-   b) a+b=2rs.
-   c) a+b=2(r+s).
+---
 
-Resposta: a+b=2(r+s).
+## Ponto 15 · Indução: a primeira peça do dominó
 
-Como r+s é inteiro, a soma tem a forma de um múltiplo inteiro de 2.
+### Tela 1 · Indução: a primeira peça do dominó
 
-8. Qual inferência é inválida?
+Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?
 
-   a) p⇒q e q falsa, portanto p falsa.
-   b) p⇒q e q verdadeira, portanto p verdadeira.
-   c) p⇒q e p verdadeira, portanto q verdadeira.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: p⇒q e q verdadeira, portanto p verdadeira.
+### Tela 2 · Dar nome à ideia
 
-Afirmar o consequente confunde a implicação com sua recíproca.
+A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
 
-9. Um único contraexemplo é suficiente para quê?
+**P(n₀), P(k) ⇒ P(k+1)**
 
-   a) Refutar uma afirmação universal.
-   b) Provar uma afirmação universal.
-   c) Demonstrar qualquer existência em outro domínio.
+### Tela 3 · Pratique
 
-Resposta: Refutar uma afirmação universal.
+Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?
 
-A universal exige todos os casos; um caso contrário basta para negá-la.
+a) Acender a primeira lâmpada.
 
-10. Qual atitude evita uma demonstração circular?
+b) Acender apenas a última.
 
-   a) Repetir a conclusão como primeiro argumento.
-   b) Confirmar só um exemplo favorável.
-   c) Usar as hipóteses e definições sem assumir a conclusão.
+c) Demonstrar só que uma lâmpada pode acender outra.
 
-Resposta: Usar as hipóteses e definições sem assumir a conclusão.
+<details>
+<summary>Resposta comentada</summary>
 
-Uma prova precisa fundamentar a conclusão a partir de premissas justificadas.
+**a) Acender a primeira lâmpada.**
 
-Referência: Rosen, 6ª ed., §§1.6–1.7
+Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
 
-## 5. Indução: construir a ponte entre os casos
+</details>
 
-Uma escada infinita não é percorrida só por saber passar de um degrau ao próximo. Também precisamos alcançar o primeiro degrau. A indução formaliza essas duas tarefas.
+### Tela 4 · A mesma ideia em dois cenários
 
-Para provar P(n) para todo n≥n₀, demonstramos P(n₀) e, para k arbitrário com k≥n₀, provamos P(k)⇒P(k+1). A hipótese indutiva é uma suposição local usada para construir essa implicação, não a conclusão de que todos os casos já valem. Na indução forte, podemos usar os casos de n₀ até k; precisamos estabelecer todas as bases exigidas pelo passo. O princípio da boa ordenação afirma que todo subconjunto não vazio de ℕ tem menor elemento.
+**No dia a dia.** Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? Recupere a condição usada neste caso.
 
-Se houvesse uma primeira falha após uma base válida, o caso anterior seria verdadeiro e o passo de indução impediria essa falha. Essa ideia do menor contraexemplo explica por que os dois componentes da prova são necessários.
+**Em TI.** Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? Identifique onde a mesma condição aparece.
 
-### Exemplo guiado
+### Tela 5 · Pratique
 
-Provar 1+2+⋯+n=n(n+1)/2 para n≥1. Base: em n=1, ambos os lados valem 1.
+Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento?
 
-Suponha 1+⋯+k=k(k+1)/2. Ao somar k+1, obtemos k(k+1)/2+(k+1)=(k+1)(k+2)/2.
+a) Uma lista de tamanho arbitrariamente grande.
 
-A expressão final é exatamente a fórmula para k+1. A base e a passagem foram justificadas; a igualdade vale para todo n≥1.
+b) Somente uma lista vazia, fora do domínio informado.
 
-### Atenção
+c) Uma lista com um elemento.
 
-Substituir k+1 nos dois lados da igualdade que se deseja provar não é uma demonstração. É preciso partir da hipótese P(k) e construir P(k+1). Também verifique onde o passo realmente funciona: uma passagem válida só para k≥2 não conecta, sozinha, a base n=1 ao caso n=2.
+<details>
+<summary>Resposta comentada</summary>
 
-### Aplicação
+**c) Uma lista com um elemento.**
 
-Ao provar propriedades de laços ou de estruturas recursivas, procure o caso mínimo e a regra que leva de casos já resolvidos ao seguinte. Condições iniciais não são um detalhe dispensável.
+O menor comprimento coberto pela afirmação é um.
 
-### Exercícios comentados
+</details>
 
-1. Para provar P(n) para n≥1 por indução, qual é uma base adequada?
+### Tela 6 · Exemplo guiado
 
-   a) Supor que P(n) vale para todo n.
-   b) Demonstrar P(1).
-   c) Demonstrar apenas P(100).
+**1. Leia a situação**
 
-Resposta: Demonstrar P(1).
+Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia?
+
+**2. Escolha a ferramenta**
+
+A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
+
+**3. Conclua e confira**
+
+Acender a primeira lâmpada. — Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
+
+### Tela 7 · Pratique
+
+Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente?
+
+a) Que toda a prova já terminou.
+
+b) P(k).
+
+c) P(k+1).
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) P(k).**
+
+A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? A resposta é “Acender a primeira lâmpada.”. Qual justificativa usa os dados desse caso?
+
+a) Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
+
+b) O menor comprimento coberto pela afirmação é um.
+
+c) A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.**
+
+Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Provar a transição sem verificar se a partida já funciona.
+
+Condição para recomeçar: A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Provar a transição sem verificar se a partida já funciona.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Provar a transição sem verificar se a partida já funciona.**
+
+Compare o atalho com a regra: A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? A resposta é “Uma lista com um elemento.”. Qual justificativa usa os dados desse caso?
+
+a) Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
+
+b) A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+c) O menor comprimento coberto pela afirmação é um.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O menor comprimento coberto pela afirmação é um.**
+
+O menor comprimento coberto pela afirmação é um.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento?
+
+Conferência: O menor comprimento coberto pela afirmação é um.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente? A resposta é “P(k).”. Qual justificativa usa os dados desse caso?
+
+a) O menor comprimento coberto pela afirmação é um.
+
+b) A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+c) Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.**
+
+A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Indução: a primeira peça do dominó”?
+
+a) P(n₀), P(k) ⇒ P(k+1)
+
+b) P(n₀), …, P(k) ⇒ P(k+1)
+
+c) 1 + ⋯ + n = n(n+1)/2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) P(n₀), P(k) ⇒ P(k+1)**
+
+A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
+
+Um caso para relembrar: A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Provar a transição sem verificar se a partida já funciona.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição.**
+
+A condição da regra é o que decide. Evite este atalho: Provar a transição sem verificar se a partida já funciona.
+
+</details>
+
+### Tela 17 · Pratique
+
+Para provar P(n) para n≥1 por indução, qual é uma base adequada?
+
+a) Demonstrar P(1).
+
+b) Demonstrar apenas P(100).
+
+c) Supor que P(n) vale para todo n.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Demonstrar P(1).**
 
 A base precisa iniciar a cadeia no primeiro valor do domínio considerado.
 
-2. Qual é a hipótese no passo usual de indução?
+</details>
 
-   a) P(k), para um k arbitrário no domínio.
-   b) P(k+1), que já é o objetivo.
-   c) P(1) para qualquer k.
+---
 
-Resposta: P(k), para um k arbitrário no domínio.
+## Ponto 16 · Indução aplicada a somas
 
-A hipótese local permite demonstrar a implicação P(k)⇒P(k+1).
+### Tela 1 · Indução aplicada a somas
 
-3. Se Sₖ=k(k+1)/2, quanto vale Sₖ+(k+1)?
+Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?
 
-   a) k(k+2)/2.
-   b) (k+1)²/2.
-   c) (k+1)(k+2)/2.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: (k+1)(k+2)/2.
+### Tela 2 · Dar nome à ideia
 
-Coloque k+1 em evidência: (k+1)(k/2+1).
+Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
 
-4. Qual é a soma dos primeiros cinco inteiros positivos?
+**1 + ⋯ + n = n(n+1)/2**
 
-   a) 25.
-   b) 15.
-   c) 10.
+### Tela 3 · Pratique
 
-Resposta: 15.
+Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?
 
-A fórmula n(n+1)/2 dá 5·6/2=15.
+a) 10
 
-5. Qual é a soma dos primeiros quatro números ímpares positivos?
+b) 25
 
-   a) 16.
-   b) 15.
-   c) 8.
+c) 15
 
-Resposta: 16.
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 15**
+
+Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? Recupere a condição usada neste caso.
+
+**Em TI.** Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor?
+
+a) 2k + 1
+
+b) k + 1
+
+c) k
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) k + 1**
+
+O limite superior aumenta exatamente em uma unidade.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há?
+
+**2. Escolha a ferramenta**
+
+Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
+
+**3. Conclua e confira**
+
+15 — Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+
+### Tela 7 · Pratique
+
+Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1?
+
+a) (k+1)(k+2)/2
+
+b) k(k+2)/2
+
+c) (k+1)²/2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) (k+1)(k+2)/2**
+
+Colocando k + 1 em evidência, resta k/2 + 1.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? A resposta é “15”. Qual justificativa usa os dados desse caso?
+
+a) O limite superior aumenta exatamente em uma unidade.
+
+b) Colocando k + 1 em evidência, resta k/2 + 1.
+
+c) Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.**
+
+Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Acrescentar o termo errado na passagem de k para k+1.
+
+Condição para recomeçar: Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Acrescentar o termo errado na passagem de k para k+1.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Acrescentar o termo errado na passagem de k para k+1.**
+
+Compare o atalho com a regra: Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? A resposta é “k + 1”. Qual justificativa usa os dados desse caso?
+
+a) Colocando k + 1 em evidência, resta k/2 + 1.
+
+b) O limite superior aumenta exatamente em uma unidade.
+
+c) Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O limite superior aumenta exatamente em uma unidade.**
+
+O limite superior aumenta exatamente em uma unidade.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor?
+
+Conferência: O limite superior aumenta exatamente em uma unidade.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1? A resposta é “(k+1)(k+2)/2”. Qual justificativa usa os dados desse caso?
+
+a) Colocando k + 1 em evidência, resta k/2 + 1.
+
+b) Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+
+c) O limite superior aumenta exatamente em uma unidade.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Colocando k + 1 em evidência, resta k/2 + 1.**
+
+Colocando k + 1 em evidência, resta k/2 + 1.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Indução aplicada a somas”?
+
+a) P(n₀), P(k) ⇒ P(k+1)
+
+b) P(n₀), …, P(k) ⇒ P(k+1)
+
+c) 1 + ⋯ + n = n(n+1)/2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 1 + ⋯ + n = n(n+1)/2**
+
+Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
+
+Um caso para relembrar: Colocando k + 1 em evidência, resta k/2 + 1.
+
+Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.
+
+c) Acrescentar o termo errado na passagem de k para k+1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese.**
+
+A condição da regra é o que decide. Evite este atalho: Acrescentar o termo errado na passagem de k para k+1.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é a soma dos primeiros quatro números ímpares positivos?
+
+a) 15.
+
+b) 8.
+
+c) 16.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 16.**
 
 1+3+5+7=16, exemplo da identidade cuja soma é n².
 
-6. Se a passagem é válida somente para k≥2, uma base P(1) basta automaticamente?
+</details>
 
-   a) Sim; qualquer base serve.
-   b) Sim; não é necessário verificar P(2).
-   c) Não; falta justificar a ligação até os casos cobertos pelo passo.
+---
 
-Resposta: Não; falta justificar a ligação até os casos cobertos pelo passo.
+## Ponto 17 · Indução forte e casos que saltam
 
-O passo não cobre k=1; é preciso demonstrar os casos iniciais necessários.
+### Tela 1 · Indução forte e casos que saltam
 
-7. O que permite a hipótese da indução forte?
+Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?
 
-   a) Ignorar as bases.
-   b) Usar todos os casos anteriores desde a base até k.
-   c) Usar a conclusão para k+1 sem prova.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Usar todos os casos anteriores desde a base até k.
+### Tela 2 · Dar nome à ideia
+
+Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+**P(n₀), …, P(k) ⇒ P(k+1)**
+
+### Tela 3 · Pratique
+
+Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?
+
+a) Apenas a última faixa.
+
+b) Uma faixa par e uma faixa ímpar.
+
+c) Duas faixas pares consecutivas na cadeia par.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Uma faixa par e uma faixa ímpar.**
+
+Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? Recupere a condição usada neste caso.
+
+**Em TI.** Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer?
+
+a) Dois.
+
+b) Um, sem condição adicional.
+
+c) Nenhum, porque o computador evita casos pequenos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Dois.**
+
+A primeira aplicação da regra precisa consultar dois valores já definidos.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares?
+
+**2. Escolha a ferramenta**
+
+Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+**3. Conclua e confira**
+
+Uma faixa par e uma faixa ímpar. — Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+
+### Tela 7 · Pratique
+
+Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9?
+
+a) Ela exige que se use somente o caso 17.
+
+b) Ela dispensa todos os casos anteriores.
+
+c) Ela permite usar a fatoração de 9, que é um caso menor.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Ela permite usar a fatoração de 9, que é um caso menor.**
+
+A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? A resposta é “Uma faixa par e uma faixa ímpar.”. Qual justificativa usa os dados desse caso?
+
+a) A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+b) Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+
+c) A primeira aplicação da regra precisa consultar dois valores já definidos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.**
+
+Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar dois à etapa e testar apenas uma paridade como base.
+
+Condição para recomeçar: Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Somar dois à etapa e testar apenas uma paridade como base.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Somar dois à etapa e testar apenas uma paridade como base.**
+
+Compare o atalho com a regra: Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? A resposta é “Dois.”. Qual justificativa usa os dados desse caso?
+
+a) A primeira aplicação da regra precisa consultar dois valores já definidos.
+
+b) Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+
+c) A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A primeira aplicação da regra precisa consultar dois valores já definidos.**
+
+A primeira aplicação da regra precisa consultar dois valores já definidos.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer?
+
+Conferência: A primeira aplicação da regra precisa consultar dois valores já definidos.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9? A resposta é “Ela permite usar a fatoração de 9, que é um caso menor.”. Qual justificativa usa os dados desse caso?
+
+a) Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+
+b) A primeira aplicação da regra precisa consultar dois valores já definidos.
+
+c) A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A hipótese forte cobre quaisquer tamanhos anteriores no domínio.**
+
+A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Indução forte e casos que saltam”?
+
+a) P(n₀), P(k) ⇒ P(k+1)
+
+b) P(n₀), …, P(k) ⇒ P(k+1)
+
+c) 1 + ⋯ + n = n(n+1)/2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) P(n₀), …, P(k) ⇒ P(k+1)**
+
+Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+Um caso para relembrar: A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+Referência: Rosen, 6ª ed., §§4.1–4.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.
+
+b) Somar dois à etapa e testar apenas uma paridade como base.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir.**
+
+A condição da regra é o que decide. Evite este atalho: Somar dois à etapa e testar apenas uma paridade como base.
+
+</details>
+
+### Tela 17 · Pratique
+
+O que permite a hipótese da indução forte?
+
+a) Ignorar as bases.
+
+b) Usar todos os casos anteriores desde a base até k.
+
+c) Usar a conclusão para k+1 sem prova.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Usar todos os casos anteriores desde a base até k.**
 
 A força está na hipótese mais ampla, não em dispensar o início da cadeia.
 
-8. Qual afirmação corresponde à boa ordenação de ℕ?
+</details>
 
-   a) Todo subconjunto não vazio de ℕ tem menor elemento.
-   b) Todo subconjunto de ℤ tem menor elemento.
-   c) Todo subconjunto de ℕ tem maior elemento.
+---
 
-Resposta: Todo subconjunto não vazio de ℕ tem menor elemento.
+## Ponto 18 · Recursão, caso-base e medida que diminui
 
-O conjunto precisa ser não vazio e estar contido nos naturais.
+### Tela 1 · Recursão, caso-base e medida que diminui
 
-9. Na prova de 2ⁿ≥n+1 para n≥0, a base n=0 é verdadeira?
+Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?
 
-   a) Não: 0≥1.
-   b) Não existe 2⁰.
-   c) Sim: 1≥1.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Sim: 1≥1.
+### Tela 2 · Dar nome à ideia
 
-A potência 2⁰ vale 1 e o lado direito também vale 1.
+Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
 
-10. O que caracteriza uma prova completa por indução?
+**f(n) chama f(n−1), com n ≥ 1**
 
-   a) Apenas escrever a fórmula para k+1.
-   b) Base válida e passo válido para todo k exigido.
-   c) Muitos exemplos sem passo geral.
+### Tela 3 · Pratique
 
-Resposta: Base válida e passo válido para todo k exigido.
+Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?
 
-Os dois componentes conectam o primeiro caso a toda a cadeia de naturais.
+a) A pilha vazia tem zero fichas.
 
-Referência: Rosen, 6ª ed., §§4.1–4.2
+b) A pilha sempre começa com uma ficha.
 
-## 6. Recursão e missão da primeira unidade
+c) Retirar todas as fichas sem registrar o total.
 
-Um programa que calcula o fatorial chama uma versão menor do mesmo problema. Sem uma condição de parada, a regra “multiplique e chame de novo” nunca produz uma resposta.
+<details>
+<summary>Resposta comentada</summary>
 
-Uma definição recursiva fornece casos iniciais e uma regra para reduzir novos casos a anteriores. Para n≥0, 0!=1 e (n+1)!=(n+1)n!. Em Fibonacci, F₀=0, F₁=1 e Fₙ=Fₙ₋₁+Fₙ₋₂ para n≥2: são necessários dois valores iniciais. Uma medida natural que diminui até a base pode justificar o término de um algoritmo recursivo. A correção costuma ser provada por indução. O valor de uma expressão não deve ser confundido com o número de chamadas usadas para calculá-la.
+**a) A pilha vazia tem zero fichas.**
 
-Cada redução precisa aproximar o problema de uma base conhecida. A indução acompanha a mesma estrutura: verificamos a base e demonstramos que a regra preserva a propriedade desejada. Especificar um domínio impede chamadas indefinidas, como um fatorial recursivo que deveria aceitar somente naturais mas recebe −1.
+Nenhuma nova contagem é necessária quando a pilha está vazia.
 
-### Exemplo guiado
+</details>
 
-Defina a₀=2 e aₙ₊₁=3aₙ para n≥0. Os primeiros termos são 2,6,18,54.
+### Tela 4 · A mesma ideia em dois cenários
 
-A conjectura aₙ=2·3ⁿ vale em n=0. Se aₖ=2·3ᵏ, então aₖ₊₁=3aₖ=2·3ᵏ⁺¹.
+**No dia a dia.** Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? Recupere a condição usada neste caso.
 
-A indução confirma a fórmula. Pela mesma regra a₄=162; escrito em base dois, esse inteiro é 10100010₂. A missão combina recorrência, demonstração e representação.
+**Em TI.** Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? Identifique onde a mesma condição aparece.
 
-### Atenção
+### Tela 5 · Pratique
 
-Uma recorrência de ordem dois geralmente exige dois termos iniciais. E diminuir um número não garante término se o domínio e a base não forem compatíveis: decrementar um inteiro negativo para tentar chegar a zero o afasta da base.
+Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema?
 
-### Aplicação
+a) A função sempre chega a zero em duas chamadas.
 
-Ao ler uma rotina recursiva, escreva domínio, base, redução e resultado pretendido. Depois simule uma entrada pequena e justifique por que as chamadas chegam à base.
+b) O problema é usar números pares.
 
-### Exercícios comentados
+c) Os argumentos se afastam do caso-base.
 
-1. Quanto vale 0! na definição usual?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 1.
-   b) 0.
-   c) Não é definido.
+**c) Os argumentos se afastam do caso-base.**
 
-Resposta: 1.
+Cada chamada aumenta n, de modo que zero nunca é atingido.
 
-A base 0!=1 permite a regra (n+1)!=(n+1)n! e é compatível com as identidades de contagem.
+</details>
 
-2. Quanto vale 4!?
+### Tela 6 · Exemplo guiado
 
-   a) 16.
-   b) 10.
-   c) 24.
+**1. Leia a situação**
 
-Resposta: 24.
+Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?
 
-4·3·2·1=24.
+**2. Escolha a ferramenta**
 
-3. Com F₀=0, F₁=1 e Fₙ=Fₙ₋₁+Fₙ₋₂, quanto vale F₅?
+Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
 
-   a) 3.
-   b) 5.
-   c) 8.
+**3. Conclua e confira**
 
-Resposta: 5.
+A pilha vazia tem zero fichas. — Nenhuma nova contagem é necessária quando a pilha está vazia.
 
-Os termos de F₀ a F₅ são 0,1,1,2,3,5.
+### Tela 7 · Pratique
 
-4. Se a₀=2 e aₙ₊₁=3aₙ, quanto vale a₃?
+Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)?
 
-   a) 54.
-   b) 18.
-   c) 81.
+a) 8
 
-Resposta: 54.
+b) 6
 
-A partir de 2, multiplicamos por 3 três vezes: 2,6,18,54.
+c) 4
 
-5. Qual fórmula corresponde a a₀=2 e aₙ₊₁=3aₙ?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) aₙ=3·2ⁿ.
-   b) aₙ=2+3n.
-   c) aₙ=2·3ⁿ.
+**b) 6**
 
-Resposta: aₙ=2·3ⁿ.
+As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
 
-A fórmula tem a base correta e cada termo é três vezes o anterior.
+</details>
 
-6. Por que n−1 aproxima a recursão do fatorial da base, para n>0?
+### Tela 8 · Pratique
 
-   a) Porque já é o resultado de n!.
-   b) Porque é um natural menor, até atingir 0.
-   c) Porque sempre é negativo.
+O caso dizia: Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? A resposta é “A pilha vazia tem zero fichas.”. Qual justificativa usa os dados desse caso?
 
-Resposta: Porque é um natural menor, até atingir 0.
+a) Nenhuma nova contagem é necessária quando a pilha está vazia.
+
+b) Cada chamada aumenta n, de modo que zero nunca é atingido.
+
+c) As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Nenhuma nova contagem é necessária quando a pilha está vazia.**
+
+Nenhuma nova contagem é necessária quando a pilha está vazia.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Definir uma chamada recursiva que nunca chega à base.
+
+Condição para recomeçar: Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Definir uma chamada recursiva que nunca chega à base.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Definir uma chamada recursiva que nunca chega à base.**
+
+Compare o atalho com a regra: Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? A resposta é “Os argumentos se afastam do caso-base.”. Qual justificativa usa os dados desse caso?
+
+a) Nenhuma nova contagem é necessária quando a pilha está vazia.
+
+b) As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
+
+c) Cada chamada aumenta n, de modo que zero nunca é atingido.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Cada chamada aumenta n, de modo que zero nunca é atingido.**
+
+Cada chamada aumenta n, de modo que zero nunca é atingido.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema?
+
+Conferência: Cada chamada aumenta n, de modo que zero nunca é atingido.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Cada chamada aumenta n, de modo que zero nunca é atingido.
+
+b) As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
+
+c) Nenhuma nova contagem é necessária quando a pilha está vazia.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) As três reduções acumulam 2 + 2 + 2 antes de usar f(0).**
+
+As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Recursão, caso-base e medida que diminui”?
+
+a) f(n) chama f(n−1), com n ≥ 1
+
+b) 0! = 1; n! = n·(n−1)!
+
+c) especificar → reduzir → conferir
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) f(n) chama f(n−1), com n ≥ 1**
+
+Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
+
+Um caso para relembrar: As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
+
+Referência: Rosen, 6ª ed., §§4.3–4.4. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Definir uma chamada recursiva que nunca chega à base.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.**
+
+A condição da regra é o que decide. Evite este atalho: Definir uma chamada recursiva que nunca chega à base.
+
+</details>
+
+### Tela 17 · Pratique
+
+Por que n−1 aproxima a recursão do fatorial da base, para n>0?
+
+a) Porque é um natural menor, até atingir 0.
+
+b) Porque sempre é negativo.
+
+c) Porque já é o resultado de n!.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Porque é um natural menor, até atingir 0.**
 
 No domínio natural, diminuir uma unidade conduz à base após finitíssimos passos.
 
-7. Uma regra usa aₙ₋₁ e aₙ₋₂ para n≥2. Que informação inicial costuma ser necessária?
+</details>
 
-   a) a₀ e a₁.
-   b) Apenas a₀, em qualquer caso.
-   c) Nenhum termo inicial.
+---
 
-Resposta: a₀ e a₁.
+## Ponto 19 · Fatorial, rastreamento e chamadas repetidas
 
-O cálculo de a₂ depende dos dois termos anteriores.
+### Tela 1 · Fatorial, rastreamento e chamadas repetidas
 
-8. Qual técnica combina naturalmente com a prova de correção de uma definição recursiva sobre ℕ?
+Quatro cartões diferentes serão enfileirados. Qual é 4!?
 
-   a) Testar um único caso.
-   b) Supor a conclusão.
-   c) Indução matemática.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Indução matemática.
+### Tela 2 · Dar nome à ideia
+
+O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+**0! = 1; n! = n·(n−1)!**
+
+### Tela 3 · Pratique
+
+Quatro cartões diferentes serão enfileirados. Qual é 4!?
+
+a) 16
+
+b) 10
+
+c) 24
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 24**
+
+O produto 4·3·2·1 é 24.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Quatro cartões diferentes serão enfileirados. Qual é 4!? Recupere a condição usada neste caso.
+
+**Em TI.** Na execução de fatorial(3), qual valor volta da base fatorial(0)? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Na execução de fatorial(3), qual valor volta da base fatorial(0)?
+
+a) 3
+
+b) 1
+
+c) 0
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 1**
+
+O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Quatro cartões diferentes serão enfileirados. Qual é 4!?
+
+**2. Escolha a ferramenta**
+
+O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+**3. Conclua e confira**
+
+24 — O produto 4·3·2·1 é 24.
+
+### Tela 7 · Pratique
+
+Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados?
+
+a) Guardar o resultado já calculado para cada argumento.
+
+b) Eliminar os casos-base.
+
+c) Retornar o último valor para qualquer argumento.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Guardar o resultado já calculado para cada argumento.**
+
+Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Quatro cartões diferentes serão enfileirados. Qual é 4!? A resposta é “24”. Qual justificativa usa os dados desse caso?
+
+a) O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+
+b) Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+c) O produto 4·3·2·1 é 24.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O produto 4·3·2·1 é 24.**
+
+O produto 4·3·2·1 é 24.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar 0! = 0 e tornar todos os fatoriais iguais a zero.
+
+Condição para recomeçar: O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Usar 0! = 0 e tornar todos os fatoriais iguais a zero.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Usar 0! = 0 e tornar todos os fatoriais iguais a zero.**
+
+Compare o atalho com a regra: O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Na execução de fatorial(3), qual valor volta da base fatorial(0)? A resposta é “1”. Qual justificativa usa os dados desse caso?
+
+a) Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+b) O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+
+c) O produto 4·3·2·1 é 24.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.**
+
+O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Na execução de fatorial(3), qual valor volta da base fatorial(0)?
+
+Conferência: O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados? A resposta é “Guardar o resultado já calculado para cada argumento.”. Qual justificativa usa os dados desse caso?
+
+a) Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+b) O produto 4·3·2·1 é 24.
+
+c) O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.**
+
+Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Fatorial, rastreamento e chamadas repetidas”?
+
+a) especificar → reduzir → conferir
+
+b) f(n) chama f(n−1), com n ≥ 1
+
+c) 0! = 1; n! = n·(n−1)!
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 0! = 1; n! = n·(n−1)!**
+
+O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+Um caso para relembrar: Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+Referência: Rosen, 6ª ed., §§4.3–4.4. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.
+
+c) Usar 0! = 0 e tornar todos os fatoriais iguais a zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.**
+
+A condição da regra é o que decide. Evite este atalho: Usar 0! = 0 e tornar todos os fatoriais iguais a zero.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quanto vale 0! na definição usual?
+
+a) 0.
+
+b) Não é definido.
+
+c) 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 1.**
+
+A base 0!=1 permite a regra (n+1)!=(n+1)n! e é compatível com as identidades de contagem.
+
+</details>
+
+---
+
+## Ponto 20 · Missão: da regra escrita ao algoritmo
+
+### Tela 1 · Missão: da regra escrita ao algoritmo
+
+Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+**especificar → reduzir → conferir**
+
+### Tela 3 · Pratique
+
+Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3?
+
+a) 16
+
+b) 8
+
+c) 6
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 8**
+
+A cadeia é 1, 2, 4, 8; o índice zero é a base.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3? Recupere a condição usada neste caso.
+
+**Em TI.** Um filtro promete aceitar todos os arquivos pequenos. Qual teste refuta a promessa? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um filtro promete aceitar todos os arquivos pequenos. Qual teste refuta a promessa?
+
+a) Um arquivo pequeno que o filtro rejeita.
+
+b) Um arquivo grande que o filtro rejeita.
+
+c) Um arquivo pequeno que o filtro aceita.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Um arquivo pequeno que o filtro rejeita.**
+
+Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3?
+
+**2. Escolha a ferramenta**
+
+Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+**3. Conclua e confira**
+
+8 — A cadeia é 1, 2, 4, 8; o índice zero é a base.
+
+### Tela 7 · Pratique
+
+Uma rotina recursiva de contagem de bytes aceita n ≥ 0. O que um argumento de correção precisa cobrir?
+
+a) Apenas a aparência do resultado no maior teste.
+
+b) Somente que o programa compila.
+
+c) O valor para n = 0 e como cada redução preserva a soma.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O valor para n = 0 e como cada redução preserva a soma.**
+
+A prova combina a base e o passo que leva a uma instância menor do mesmo problema.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3? A resposta é “8”. Qual justificativa usa os dados desse caso?
+
+a) A prova combina a base e o passo que leva a uma instância menor do mesmo problema.
+
+b) A cadeia é 1, 2, 4, 8; o índice zero é a base.
+
+c) Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A cadeia é 1, 2, 4, 8; o índice zero é a base.**
+
+A cadeia é 1, 2, 4, 8; o índice zero é a base.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tratar alguns testes que passaram como garantia para todas as entradas.
+
+Condição para recomeçar: Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Tratar alguns testes que passaram como garantia para todas as entradas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Tratar alguns testes que passaram como garantia para todas as entradas.**
+
+Compare o atalho com a regra: Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um filtro promete aceitar todos os arquivos pequenos. Qual teste refuta a promessa? A resposta é “Um arquivo pequeno que o filtro rejeita.”. Qual justificativa usa os dados desse caso?
+
+a) Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+
+b) A cadeia é 1, 2, 4, 8; o índice zero é a base.
+
+c) A prova combina a base e o passo que leva a uma instância menor do mesmo problema.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.**
+
+Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um filtro promete aceitar todos os arquivos pequenos. Qual teste refuta a promessa?
+
+Conferência: Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Uma rotina recursiva de contagem de bytes aceita n ≥ 0. O que um argumento de correção precisa cobrir? A resposta é “O valor para n = 0 e como cada redução preserva a soma.”. Qual justificativa usa os dados desse caso?
+
+a) A cadeia é 1, 2, 4, 8; o índice zero é a base.
+
+b) Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+
+c) A prova combina a base e o passo que leva a uma instância menor do mesmo problema.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A prova combina a base e o passo que leva a uma instância menor do mesmo problema.**
+
+A prova combina a base e o passo que leva a uma instância menor do mesmo problema.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Missão: da regra escrita ao algoritmo”?
+
+a) 0! = 1; n! = n·(n−1)!
+
+b) especificar → reduzir → conferir
+
+c) f(n) chama f(n−1), com n ≥ 1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) especificar → reduzir → conferir**
+
+Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+Um caso para relembrar: A prova combina a base e o passo que leva a uma instância menor do mesmo problema.
+
+Referência: Rosen, 6ª ed., §§4.3–4.4. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.
+
+b) Tratar alguns testes que passaram como garantia para todas as entradas.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra.**
+
+A condição da regra é o que decide. Evite este atalho: Tratar alguns testes que passaram como garantia para todas as entradas.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual técnica combina naturalmente com a prova de correção de uma definição recursiva sobre ℕ?
+
+a) Supor a conclusão.
+
+b) Indução matemática.
+
+c) Testar um único caso.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Indução matemática.**
 
 A prova segue as bases e as mesmas reduções usadas na definição.
 
-9. Quanto vale 10100010₂?
+</details>
 
-   a) 164.
-   b) 162.
-   c) 160.
+---
 
-Resposta: 162.
+## Ponto 21 · Divisores e agrupamentos exatos
 
-As posições ativas somam 128+32+2=162.
+### Tela 1 · Divisores e agrupamentos exatos
 
-10. O que falta à regra “fat(n)=n·fat(n−1)” para definir o fatorial sobre ℕ?
+Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra?
 
-   a) Uma base, como fat(0)=1.
-   b) Uma divisão por zero.
-   c) A afirmação de que n é sempre negativo.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Uma base, como fat(0)=1.
+### Tela 2 · Dar nome à ideia
 
-Sem um caso inicial, a regra não determina onde o cálculo termina nem o valor a partir do qual se constrói o resultado.
+Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
 
-Referência: Rosen, 6ª ed., §§4.3–4.4
+**d ∣ n ⇔ n = dq**
 
-## 7. Divisibilidade e divisão euclidiana
+### Tela 3 · Pratique
 
-Distribuir 29 peças em caixas de cinco deixa quatro peças fora. Essa sobra tem uma regra: precisa ser não negativa e menor que a capacidade da caixa.
+Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra?
 
-Para inteiros a≠0 e b, a divide b, escrito a∣b, se b=ak para algum k∈ℤ. Isso é uma afirmação, não a fração a/b. Para todo inteiro n e divisor positivo d, há únicos q,r∈ℤ tais que n=dq+r e 0≤r<d. Uma divisão exata tem resto zero. Se a divide b e c, divide também toda combinação inteira ub+vc.
+a) 4
 
-Os múltiplos consecutivos de d separam os inteiros em blocos. Há um único bloco que contém n; sua posição determina q, e a distância até seu início determina r. Para combinações lineares, b=ak e c=aℓ implicam ub+vc=a(uk+vℓ), um múltiplo de a.
+b) 3
 
-### Exemplo guiado
+c) 6
 
-Para dividir −17 por 5 na convenção euclidiana, procure −17=5q+r com 0≤r<5.
+<details>
+<summary>Resposta comentada</summary>
 
-Com q=−4, temos 5q=−20 e r=3. A alternativa q=−3 daria r=−2 e viola a condição do resto.
+**a) 4**
 
-Confira: 5·(−4)+3=−17 e 0≤3<5. Logo o par correto é (−4,3); a convenção precisa ser explícita ao comparar com operadores de linguagens de programação.
+Quatro bandejas de seis usam exatamente as 24 latas.
 
-### Atenção
+</details>
 
-Não confunda quociente truncado em direção a zero com quociente euclidiano para dividendo negativo. E a∣b não significa b∣a: 3 divide 12, mas 12 não divide 3.
+### Tela 4 · A mesma ideia em dois cenários
 
-### Aplicação
+**No dia a dia.** Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra? Recupere a condição usada neste caso.
 
-Use quociente e resto para endereçar posições em blocos, repartir dados e interpretar operações de módulo. Declare sempre o divisor positivo e a faixa escolhida para o resto.
+**Em TI.** Um buffer contém 30 bytes e cada bloco usa oito. O tamanho é múltiplo de oito? Identifique onde a mesma condição aparece.
 
-### Exercícios comentados
+### Tela 5 · Pratique
 
-1. A afirmação 4∣28 é verdadeira?
+Um buffer contém 30 bytes e cada bloco usa oito. O tamanho é múltiplo de oito?
 
-   a) Não, pois 4<28.
-   b) Sim, pois 4=28·7.
-   c) Sim, pois 28=4·7.
+a) Sim, porque 30 é maior que oito.
 
-Resposta: Sim, pois 28=4·7.
+b) Sim, porque o quociente arredondado é quatro.
 
-Divisibilidade exige que o segundo número seja múltiplo inteiro do primeiro.
+c) Não, porque sobram seis bytes após três blocos.
 
-2. Qual par (q,r) satisfaz 29=5q+r, com 0≤r<5?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) (4,9).
-   b) (5,4).
-   c) (6,−1).
+**c) Não, porque sobram seis bytes após três blocos.**
 
-Resposta: (5,4).
+O resto seis impede a divisão exata em blocos de oito.
 
-5·5+4=29 e o resto 4 está na faixa exigida.
+</details>
 
-3. Qual é o resto euclidiano de −17 por 5?
+### Tela 6 · Exemplo guiado
 
-   a) 3.
-   b) −2.
-   c) 2.
+**1. Leia a situação**
 
-Resposta: 3.
+Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra?
 
-−17=5·(−4)+3; a convenção exige resto não negativo.
+**2. Escolha a ferramenta**
 
-4. Se a∣b e a∣c, o que sempre vale?
+Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
 
-   a) b∣a.
-   b) a=b=c.
-   c) a∣(b+c).
+**3. Conclua e confira**
 
-Resposta: a∣(b+c).
+4 — Quatro bandejas de seis usam exatamente as 24 latas.
 
-Escrever b=ak e c=aℓ dá b+c=a(k+ℓ).
+### Tela 7 · Pratique
 
-5. Qual número é divisível por 7?
+Qual expressão certifica que 7 divide 63?
 
-   a) 95.
-   b) 91.
-   c) 93.
+a) 63 = 7·8 + 7
 
-Resposta: 91.
+b) 63 = 7·9
+
+c) 63 = 7 + 56
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 63 = 7·9**
+
+Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) Quatro bandejas de seis usam exatamente as 24 latas.
+
+b) O resto seis impede a divisão exata em blocos de oito.
+
+c) Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Quatro bandejas de seis usam exatamente as 24 latas.**
+
+Quatro bandejas de seis usam exatamente as 24 latas.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Confundir “divide” com “é maior que”.
+
+Condição para recomeçar: Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Confundir “divide” com “é maior que”.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Confundir “divide” com “é maior que”.**
+
+Compare o atalho com a regra: Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um buffer contém 30 bytes e cada bloco usa oito. O tamanho é múltiplo de oito? A resposta é “Não, porque sobram seis bytes após três blocos.”. Qual justificativa usa os dados desse caso?
+
+a) Quatro bandejas de seis usam exatamente as 24 latas.
+
+b) Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+c) O resto seis impede a divisão exata em blocos de oito.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O resto seis impede a divisão exata em blocos de oito.**
+
+O resto seis impede a divisão exata em blocos de oito.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um buffer contém 30 bytes e cada bloco usa oito. O tamanho é múltiplo de oito?
+
+Conferência: O resto seis impede a divisão exata em blocos de oito.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual expressão certifica que 7 divide 63? A resposta é “63 = 7·9”. Qual justificativa usa os dados desse caso?
+
+a) O resto seis impede a divisão exata em blocos de oito.
+
+b) Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+c) Quatro bandejas de seis usam exatamente as 24 latas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.**
+
+Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Divisores e agrupamentos exatos”?
+
+a) d ∣ n ⇔ n = dq
+
+b) −17 = 5·(−4) + 3
+
+c) n = dq + r, 0 ≤ r < d
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) d ∣ n ⇔ n = dq**
+
+Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
+
+Um caso para relembrar: Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+Referência: Rosen, 6ª ed., §3.4. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Confundir “divide” com “é maior que”.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra.**
+
+A condição da regra é o que decide. Evite este atalho: Confundir “divide” com “é maior que”.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual número é divisível por 7?
+
+a) 91.
+
+b) 93.
+
+c) 95.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 91.**
 
 91=7·13.
 
-6. Qual é o quociente euclidiano de −1 por 4?
+</details>
 
-   a) −1.
-   b) 0.
-   c) 1.
+---
 
-Resposta: −1.
+## Ponto 22 · Divisão euclidiana com resto positivo ou zero
 
-−1=4·(−1)+3. O quociente 0 deixaria um resto negativo.
+### Tela 1 · Divisão euclidiana com resto positivo ou zero
 
-7. Na divisão por um divisor positivo d, qual condição o resto deve satisfazer?
+Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?
 
-   a) 0<r≤d.
-   b) −d<r≤0.
-   c) 0≤r<d.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 0≤r<d.
+### Tela 2 · Dar nome à ideia
+
+Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+**n = dq + r, 0 ≤ r < d**
+
+### Tela 3 · Pratique
+
+Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?
+
+a) 5 completos e 13 avulsas.
+
+b) 7 completos e 3 avulsas.
+
+c) 6 completos e 5 avulsas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 6 completos e 5 avulsas.**
+
+53 = 8·6 + 5 e cinco é menor que oito.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? Recupere a condição usada neste caso.
+
+**Em TI.** Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17?
+
+a) Página 1.
+
+b) Página 4.
+
+c) Página 5.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Página 4.**
+
+17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?
+
+**2. Escolha a ferramenta**
+
+Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+**3. Conclua e confira**
+
+6 completos e 5 avulsas. — 53 = 8·6 + 5 e cinco é menor que oito.
+
+### Tela 7 · Pratique
+
+Qual par satisfaz a divisão de 31 por 7?
+
+a) q = 4 e r = 3
+
+b) q = 3 e r = 10
+
+c) q = 5 e r = −4
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) q = 4 e r = 3**
+
+O único resto admissível listado está entre zero e seis.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? A resposta é “6 completos e 5 avulsas.”. Qual justificativa usa os dados desse caso?
+
+a) 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+
+b) O único resto admissível listado está entre zero e seis.
+
+c) 53 = 8·6 + 5 e cinco é menor que oito.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 53 = 8·6 + 5 e cinco é menor que oito.**
+
+53 = 8·6 + 5 e cinco é menor que oito.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Aceitar um resto igual ao divisor.
+
+Condição para recomeçar: Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Aceitar um resto igual ao divisor.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Aceitar um resto igual ao divisor.**
+
+Compare o atalho com a regra: Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? A resposta é “Página 4.”. Qual justificativa usa os dados desse caso?
+
+a) O único resto admissível listado está entre zero e seis.
+
+b) 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+
+c) 53 = 8·6 + 5 e cinco é menor que oito.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.**
+
+17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17?
+
+Conferência: 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual par satisfaz a divisão de 31 por 7? A resposta é “q = 4 e r = 3”. Qual justificativa usa os dados desse caso?
+
+a) O único resto admissível listado está entre zero e seis.
+
+b) 53 = 8·6 + 5 e cinco é menor que oito.
+
+c) 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O único resto admissível listado está entre zero e seis.**
+
+O único resto admissível listado está entre zero e seis.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Divisão euclidiana com resto positivo ou zero”?
+
+a) d ∣ n ⇔ n = dq
+
+b) −17 = 5·(−4) + 3
+
+c) n = dq + r, 0 ≤ r < d
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) n = dq + r, 0 ≤ r < d**
+
+Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+Um caso para relembrar: O único resto admissível listado está entre zero e seis.
+
+Referência: Rosen, 6ª ed., §3.4. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.
+
+c) Aceitar um resto igual ao divisor.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.**
+
+A condição da regra é o que decide. Evite este atalho: Aceitar um resto igual ao divisor.
+
+</details>
+
+### Tela 17 · Pratique
+
+Na divisão por um divisor positivo d, qual condição o resto deve satisfazer?
+
+a) 0<r≤d.
+
+b) −d<r≤0.
+
+c) 0≤r<d.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 0≤r<d.**
 
 Essa faixa padroniza o resto e garante a unicidade da divisão.
 
-8. Para a≠0, qual afirmação sempre vale?
+</details>
 
-   a) a∣1.
-   b) a∣0.
-   c) 0∣a.
+---
 
-Resposta: a∣0.
+## Ponto 23 · Dividir números negativos sem perder o intervalo
 
-O inteiro 0 é a·0; a divisibilidade de 1 só vale para a=1 ou a=−1.
+### Tela 1 · Dividir números negativos sem perder o intervalo
 
-9. Se 6∣a e 6∣b, qual expressão é certamente divisível por 6?
+Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?
 
-   a) 2a−3b.
-   b) a+1.
-   c) b−1.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 2a−3b.
+### Tela 2 · Dar nome à ideia
 
-Combinações com coeficientes inteiros preservam a divisibilidade por 6.
+Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
 
-10. Qual é o par euclidiano de 42 por 7?
+**−17 = 5·(−4) + 3**
 
-   a) (5,7).
-   b) (7,−7).
-   c) (6,0).
+### Tela 3 · Pratique
 
-Resposta: (6,0).
+Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?
 
-A divisão é exata: 42=7·6+0; um resto igual ao divisor não é permitido.
+a) 3
 
-Referência: Rosen, 6ª ed., §3.4
+b) 9
 
-## 8. MDC, MMC e o algoritmo de Euclides
+c) −3
 
-Duas rotinas se repetem a cada 12 e 18 minutos. Descobrir quando coincidem novamente é diferente de descobrir o maior bloco que reparte ambos os intervalos sem sobra.
+<details>
+<summary>Resposta comentada</summary>
 
-Para inteiros positivos a,b, mdc(a,b) é seu maior divisor comum positivo; mmc(a,b), o menor múltiplo comum positivo. Eles satisfazem mdc(a,b)·mmc(a,b)=ab. No algoritmo de Euclides, se a=bq+r, então mdc(a,b)=mdc(b,r); o último resto não nulo é o MDC. Existem inteiros u,v com mdc(a,b)=ua+vb, identidade de Bézout. Se o MDC é 1, os números são coprimos.
+**b) 9**
 
-Um divisor comum de a e b divide r=a−bq. Um divisor comum de b e r divide a=bq+r. Portanto os conjuntos de divisores comuns coincidem, justificando cada etapa de Euclides. Reverter as substituições expressa o último resto como combinação dos números iniciais.
+Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
 
-### Exemplo guiado
+</details>
 
-Calcule mdc(252,105): 252=2·105+42; 105=2·42+21; 42=2·21+0.
+### Tela 4 · A mesma ideia em dois cenários
 
-O último resto não nulo é 21. Recuando: 21=105−2·42=105−2(252−2·105)=5·105−2·252.
+**No dia a dia.** Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? Recupere a condição usada neste caso.
 
-Confira: 525−504=21. Além disso, mmc(252,105)=252·105/21=1260. MDC e MMC respondem perguntas diferentes.
+**Em TI.** Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? Identifique onde a mesma condição aparece.
 
-### Atenção
+### Tela 5 · Pratique
 
-O último resto do algoritmo é zero; o MDC é o último resto não nulo. Para o MMC, dividir o produto pelo MDC evita contar fatores comuns duas vezes. Para casos envolvendo zero, declare a convenção: mdc(a,0)=a quando a>0.
+Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar?
 
-### Aplicação
+a) 4
 
-Use o MMC para sincronizar ciclos e o MDC para simplificar razões. A identidade de Bézout será usada para decidir quando existe um inverso modular.
+b) −1
 
-### Exercícios comentados
+c) 1
 
-1. Quanto vale mdc(48,18)?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 3.
-   b) 6.
-   c) 12.
+**a) 4**
 
-Resposta: 6.
+−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
 
-48=2·18+12; 18=12+6; 12=2·6. O último resto não nulo é 6.
+</details>
 
-2. Quanto vale mmc(12,18)?
+### Tela 6 · Exemplo guiado
 
-   a) 36.
-   b) 216.
-   c) 6.
+**1. Leia a situação**
 
-Resposta: 36.
+Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?
 
-O MDC é 6, então o MMC é 12·18/6=36.
+**2. Escolha a ferramenta**
 
-3. No algoritmo de Euclides, qual resto fornece o MDC?
+Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
 
-   a) O último resto, que é zero.
-   b) O primeiro resto, sempre.
-   c) O último resto não nulo.
+**3. Conclua e confira**
 
-Resposta: O último resto não nulo.
+9 — Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
 
-As divisões preservam os divisores comuns até a divisão exata final.
+### Tela 7 · Pratique
 
-4. Qual par é coprimo?
+Qual é o quociente euclidiano de −1 por 4?
 
-   a) 25 e 35.
-   b) 14 e 25.
-   c) 14 e 21.
+a) 0
 
-Resposta: 14 e 25.
+b) 1
+
+c) −1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) −1**
+
+Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? A resposta é “9”. Qual justificativa usa os dados desse caso?
+
+a) Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+b) Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
+
+c) −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.**
+
+Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tomar um resto negativo de linguagem de programação como resto euclidiano.
+
+Condição para recomeçar: Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Tomar um resto negativo de linguagem de programação como resto euclidiano.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Tomar um resto negativo de linguagem de programação como resto euclidiano.**
+
+Compare o atalho com a regra: Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
+
+b) Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
+
+c) Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.**
+
+−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar?
+
+Conferência: −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o quociente euclidiano de −1 por 4? A resposta é “−1”. Qual justificativa usa os dados desse caso?
+
+a) Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
+
+b) −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
+
+c) Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Com q = −1, o resto é três; com q = 0, o resto seria inválido.**
+
+Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Dividir números negativos sem perder o intervalo”?
+
+a) d ∣ n ⇔ n = dq
+
+b) −17 = 5·(−4) + 3
+
+c) n = dq + r, 0 ≤ r < d
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) −17 = 5·(−4) + 3**
+
+Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
+
+Um caso para relembrar: Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+Referência: Rosen, 6ª ed., §3.4. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.
+
+b) Tomar um resto negativo de linguagem de programação como resto euclidiano.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.**
+
+A condição da regra é o que decide. Evite este atalho: Tomar um resto negativo de linguagem de programação como resto euclidiano.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é o resto euclidiano de −17 por 5?
+
+a) 2.
+
+b) 3.
+
+c) −2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 3.**
+
+−17=5·(−4)+3; a convenção exige resto não negativo.
+
+</details>
+
+---
+
+## Ponto 24 · MDC: a maior medida que cabe nos dois
+
+### Tela 1 · MDC: a maior medida que cabe nos dois
+
+Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+**d ∣ a e d ∣ b, com d máximo**
+
+### Tela 3 · Pratique
+
+Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?
+
+a) 6 cm
+
+b) 9 cm
+
+c) 12 cm
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 6 cm**
+
+Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? Recupere a condição usada neste caso.
+
+**Em TI.** Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos?
+
+a) 7
+
+b) 21
+
+c) 14
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 14**
+
+Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra?
+
+**2. Escolha a ferramenta**
+
+O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+**3. Conclua e confira**
+
+6 cm — Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+
+### Tela 7 · Pratique
+
+Qual é o MDC de 15 e 25?
+
+a) 75
+
+b) 5
+
+c) 10
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 5**
+
+Os divisores comuns são um e cinco.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? A resposta é “6 cm”. Qual justificativa usa os dados desse caso?
+
+a) Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+
+b) Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+
+c) Os divisores comuns são um e cinco.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.**
+
+Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar os números e escolher o maior divisor da soma.
+
+Condição para recomeçar: O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Somar os números e escolher o maior divisor da soma.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Somar os números e escolher o maior divisor da soma.**
+
+Compare o atalho com a regra: O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? A resposta é “14”. Qual justificativa usa os dados desse caso?
+
+a) Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+
+b) Os divisores comuns são um e cinco.
+
+c) Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.**
+
+Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos?
+
+Conferência: Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o MDC de 15 e 25? A resposta é “5”. Qual justificativa usa os dados desse caso?
+
+a) Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+
+b) Os divisores comuns são um e cinco.
+
+c) Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Os divisores comuns são um e cinco.**
+
+Os divisores comuns são um e cinco.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “MDC: a maior medida que cabe nos dois”?
+
+a) d ∣ a e d ∣ b, com d máximo
+
+b) mmc(a,b) = ab/mdc(a,b), para a,b positivos
+
+c) mdc(a,b) = mdc(b,a mod b)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) d ∣ a e d ∣ b, com d máximo**
+
+O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+Um caso para relembrar: Os divisores comuns são um e cinco.
+
+Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Somar os números e escolher o maior divisor da soma.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades.**
+
+A condição da regra é o que decide. Evite este atalho: Somar os números e escolher o maior divisor da soma.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual par é coprimo?
+
+a) 14 e 25.
+
+b) 14 e 21.
+
+c) 25 e 35.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 14 e 25.**
 
 14=2·7 e 25=5² não têm fator primo comum.
 
-5. Se a=bq+r, qual igualdade é válida?
+</details>
 
-   a) mdc(a,b)=mdc(b,r).
-   b) mdc(a,b)=q.
-   c) mdc(a,b)=a+b.
+---
 
-Resposta: mdc(a,b)=mdc(b,r).
+## Ponto 25 · MMC: quando dois ritmos coincidem
 
-Um divisor de a e b divide r, e um divisor de b e r divide a.
+### Tela 1 · MMC: quando dois ritmos coincidem
 
-6. Qual identidade de Bézout para 35 e 12 produz o MDC 1?
+Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?
 
-   a) 35−2·12=1.
-   b) 35+12=1.
-   c) 3·12−35=1.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 3·12−35=1.
+### Tela 2 · Dar nome à ideia
 
-36−35=1, logo 35 e 12 são coprimos.
+O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
 
-7. Quanto vale mdc(21,0), na convenção para primeiro argumento positivo?
+**mmc(a,b) = ab/mdc(a,b), para a,b positivos**
 
-   a) 1.
-   b) 21.
-   c) 0.
+### Tela 3 · Pratique
 
-Resposta: 21.
+Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?
 
-Os divisores comuns positivos são os divisores de 21, cujo maior é 21.
+a) 30 minutos.
 
-8. Se mdc(a,b)=4 e ab=240, quanto vale mmc(a,b), para a,b positivos?
+b) 216 minutos.
 
-   a) 60.
-   b) 960.
-   c) 244.
+c) 36 minutos.
 
-Resposta: 60.
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 36 minutos.**
+
+Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? Recupere a condição usada neste caso.
+
+**Em TI.** Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos?
+
+a) 96 horas.
+
+b) 24 horas.
+
+c) 20 horas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 24 horas.**
+
+Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?
+
+**2. Escolha a ferramenta**
+
+O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
+
+**3. Conclua e confira**
+
+36 minutos. — Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+
+### Tela 7 · Pratique
+
+Qual é o MMC de 7 e 9?
+
+a) 63
+
+b) 16
+
+c) 9
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 63**
+
+Os dois números são coprimos; seu MMC é o produto.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? A resposta é “36 minutos.”. Qual justificativa usa os dados desse caso?
+
+a) Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+
+b) Os dois números são coprimos; seu MMC é o produto.
+
+c) Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.**
+
+Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar o produto como mínimo mesmo quando há um fator comum.
+
+Condição para recomeçar: O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Usar o produto como mínimo mesmo quando há um fator comum.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Usar o produto como mínimo mesmo quando há um fator comum.**
+
+Compare o atalho com a regra: O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? A resposta é “24 horas.”. Qual justificativa usa os dados desse caso?
+
+a) Os dois números são coprimos; seu MMC é o produto.
+
+b) Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+
+c) Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.**
+
+Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos?
+
+Conferência: Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o MMC de 7 e 9? A resposta é “63”. Qual justificativa usa os dados desse caso?
+
+a) Os dois números são coprimos; seu MMC é o produto.
+
+b) Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+
+c) Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os dois números são coprimos; seu MMC é o produto.**
+
+Os dois números são coprimos; seu MMC é o produto.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “MMC: quando dois ritmos coincidem”?
+
+a) mdc(a,b) = mdc(b,a mod b)
+
+b) mdc(a,b) = ax + by
+
+c) mmc(a,b) = ab/mdc(a,b), para a,b positivos
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) mmc(a,b) = ab/mdc(a,b), para a,b positivos**
+
+O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
+
+Um caso para relembrar: Os dois números são coprimos; seu MMC é o produto.
+
+Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.
+
+c) Usar o produto como mínimo mesmo quando há um fator comum.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.**
+
+A condição da regra é o que decide. Evite este atalho: Usar o produto como mínimo mesmo quando há um fator comum.
+
+</details>
+
+### Tela 17 · Pratique
+
+Se mdc(a,b)=4 e ab=240, quanto vale mmc(a,b), para a,b positivos?
+
+a) 960.
+
+b) 244.
+
+c) 60.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 60.**
 
 Pela identidade, o MMC é 240/4=60.
 
-9. Dois eventos se repetem a cada 8 e 12 minutos e coincidem agora. Em quanto tempo coincidem novamente?
+</details>
 
-   a) 4 minutos.
-   b) 96 minutos.
-   c) 24 minutos.
+---
 
-Resposta: 24 minutos.
+## Ponto 26 · Euclides: trocar números por restos
 
-Procuramos o menor múltiplo comum positivo, que é 24.
+### Tela 1 · Euclides: trocar números por restos
 
-10. Qual escrita confere mdc(252,105)=21 por Bézout?
+Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?
 
-   a) 252−105=21.
-   b) 5·105−2·252=21.
-   c) 2·105−5·252=21.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 5·105−2·252=21.
+### Tela 2 · Dar nome à ideia
 
-A combinação resulta em 525−504=21 e vem da substituição reversa de Euclides.
+Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
 
-Referência: Rosen, 6ª ed., §§3.5–3.6
+**mdc(a,b) = mdc(b,a mod b)**
 
-## 9. Primos e fatoração: as peças dos inteiros
+### Tela 3 · Pratique
 
-Para verificar se 97 é primo, é preciso tentar dividi-lo por todos os inteiros menores? Um argumento sobre pares de fatores reduz muito essa investigação.
+Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?
 
-Um inteiro p>1 é primo quando seus únicos divisores positivos são 1 e p. Um inteiro maior que 1 que não é primo é composto; 1 não pertence a nenhuma dessas duas classes. Pelo teorema fundamental da aritmética, todo inteiro maior que 1 tem fatoração em primos única, a menos da ordem dos fatores. Se n é composto, tem um divisor primo não maior que √n. Se p é primo e p∣ab, então p divide a ou b.
+a) 30 e 1.
 
-Se n=ab, com a,b>1, não podem ambos ser maiores que √n, pois o produto excederia n. Um fator não maior que √n possui um divisor primo também nessa faixa. A primalidade é crucial no lema sobre produtos: um fator composto pode dividir um produto sem dividir nenhum fator individualmente.
+b) 30 e 12.
 
-### Exemplo guiado
+c) 42 e 12.
 
-Para testar 97, basta examinar os primos até √97<10: 2,3,5 e 7.
+<details>
+<summary>Resposta comentada</summary>
 
-97 é ímpar, sua soma de algarismos é 16, não termina em 0 ou 5, e 7·13=91 deixa resto 6. Nenhum desses primos o divide.
+**b) 30 e 12.**
 
-Portanto 97 é primo. Em contraste, 84=2²·3·7 é composto, e os expoentes dessa fatoração descrevem seus divisores.
+42 = 30·1 + 12, então o novo par é divisor e resto.
 
-### Atenção
+</details>
 
-Ser ímpar não garante ser primo: 9 e 15 são compostos. O número 1 não é primo; incluí-lo como primo destruiria a unicidade da fatoração ao permitir acrescentar fatores 1 arbitrariamente.
+### Tela 4 · A mesma ideia em dois cenários
 
-### Aplicação
+**No dia a dia.** Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? Recupere a condição usada neste caso.
 
-Fatorações ajudam a calcular MDC, MMC e a compreender denominadores e resíduos. Distinguir “parece primo” de “foi testado até um limite justificado” é parte do raciocínio matemático.
+**Em TI.** Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? Identifique onde a mesma condição aparece.
 
-### Exercícios comentados
+### Tela 5 · Pratique
 
-1. Qual número é primo?
+Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero?
 
-   a) 29.
-   b) 1.
-   c) 27.
+a) 6
 
-Resposta: 29.
+b) 12
 
-29 não é divisível por 2,3 ou 5, os primos até sua raiz quadrada.
+c) 0
 
-2. Como se classifica o número 1?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) Primo.
-   b) Composto.
-   c) Nem primo nem composto.
+**a) 6**
 
-Resposta: Nem primo nem composto.
+Os restos positivos são 12 e 6. O último divisor não nulo é 6.
 
-As duas definições exigem inteiro maior que 1.
+</details>
 
-3. Qual é a fatoração prima de 84?
+### Tela 6 · Exemplo guiado
 
-   a) 2²·3·5.
-   b) 2²·3·7.
-   c) 2·3²·7.
+**1. Leia a situação**
 
-Resposta: 2²·3·7.
+Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?
 
-4·3·7=84.
+**2. Escolha a ferramenta**
 
-4. Para testar se 97 é primo por divisões, quais primos bastam?
+Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
 
-   a) 2,3,5 e 7.
-   b) Somente 2.
-   c) Todos os primos até 97.
+**3. Conclua e confira**
 
-Resposta: 2,3,5 e 7.
+30 e 12. — 42 = 30·1 + 12, então o novo par é divisor e resto.
+
+### Tela 7 · Pratique
+
+Por que um divisor de b e de r divide a quando a = bq + r?
+
+a) Todo divisor de r divide qualquer inteiro.
+
+b) O quociente q sempre é igual a um.
+
+c) Ele divide a soma de dois de seus múltiplos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Ele divide a soma de dois de seus múltiplos.**
+
+Se o divisor divide b e r, divide bq e a soma bq + r.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? A resposta é “30 e 12.”. Qual justificativa usa os dados desse caso?
+
+a) Se o divisor divide b e r, divide bq e a soma bq + r.
+
+b) 42 = 30·1 + 12, então o novo par é divisor e resto.
+
+c) Os restos positivos são 12 e 6. O último divisor não nulo é 6.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 42 = 30·1 + 12, então o novo par é divisor e resto.**
+
+42 = 30·1 + 12, então o novo par é divisor e resto.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Encerrar no primeiro resto sem continuar até o zero.
+
+Condição para recomeçar: Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Encerrar no primeiro resto sem continuar até o zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Encerrar no primeiro resto sem continuar até o zero.**
+
+Compare o atalho com a regra: Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Os restos positivos são 12 e 6. O último divisor não nulo é 6.
+
+b) 42 = 30·1 + 12, então o novo par é divisor e resto.
+
+c) Se o divisor divide b e r, divide bq e a soma bq + r.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os restos positivos são 12 e 6. O último divisor não nulo é 6.**
+
+Os restos positivos são 12 e 6. O último divisor não nulo é 6.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero?
+
+Conferência: Os restos positivos são 12 e 6. O último divisor não nulo é 6.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Por que um divisor de b e de r divide a quando a = bq + r? A resposta é “Ele divide a soma de dois de seus múltiplos.”. Qual justificativa usa os dados desse caso?
+
+a) 42 = 30·1 + 12, então o novo par é divisor e resto.
+
+b) Os restos positivos são 12 e 6. O último divisor não nulo é 6.
+
+c) Se o divisor divide b e r, divide bq e a soma bq + r.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se o divisor divide b e r, divide bq e a soma bq + r.**
+
+Se o divisor divide b e r, divide bq e a soma bq + r.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Euclides: trocar números por restos”?
+
+a) d ∣ a e d ∣ b, com d máximo
+
+b) mdc(a,b) = mdc(b,a mod b)
+
+c) mdc(a,b) = ax + by
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) mdc(a,b) = mdc(b,a mod b)**
+
+Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
+
+Um caso para relembrar: Se o divisor divide b e r, divide bq e a soma bq + r.
+
+Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.
+
+b) Encerrar no primeiro resto sem continuar até o zero.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.**
+
+A condição da regra é o que decide. Evite este atalho: Encerrar no primeiro resto sem continuar até o zero.
+
+</details>
+
+### Tela 17 · Pratique
+
+Se a=bq+r, qual igualdade é válida?
+
+a) mdc(a,b)=a+b.
+
+b) mdc(a,b)=mdc(b,r).
+
+c) mdc(a,b)=q.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) mdc(a,b)=mdc(b,r).**
+
+Um divisor de a e b divide r, e um divisor de b e r divide a.
+
+</details>
+
+---
+
+## Ponto 27 · Euclides estendido: remontando o MDC
+
+### Tela 1 · Euclides estendido: remontando o MDC
+
+Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+**mdc(a,b) = ax + by**
+
+### Tela 3 · Pratique
+
+Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?
+
+a) 2·18 − 30
+
+b) 18 − 30
+
+c) 30 − 18
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 2·18 − 30**
+
+Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? Recupere a condição usada neste caso.
+
+**Em TI.** Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma função retorna 5·105 − 2·252. Qual valor ela encontrou?
+
+a) 63
+
+b) 31
+
+c) 21
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 21**
+
+A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?
+
+**2. Escolha a ferramenta**
+
+Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+**3. Conclua e confira**
+
+2·18 − 30 — Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+
+### Tela 7 · Pratique
+
+Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30.
+
+a) 2 = 16 − 30
+
+b) 2 = 2·16 − 30
+
+c) 2 = 30 − 2·16
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 2 = 2·16 − 30**
+
+Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? A resposta é “2·18 − 30”. Qual justificativa usa os dados desse caso?
+
+a) Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+
+b) A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+
+c) Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Duas medidas de 18 somam 36; subtrair 30 deixa seis.**
+
+Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Exigir que os coeficientes sejam sempre positivos.
+
+Condição para recomeçar: Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Exigir que os coeficientes sejam sempre positivos.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Exigir que os coeficientes sejam sempre positivos.**
+
+Compare o atalho com a regra: Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? A resposta é “21”. Qual justificativa usa os dados desse caso?
+
+a) Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+
+b) Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+c) A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A conta 525 − 504 dá 21, que é o MDC de 105 e 252.**
+
+A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma função retorna 5·105 − 2·252. Qual valor ela encontrou?
+
+Conferência: A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30. A resposta é “2 = 2·16 − 30”. Qual justificativa usa os dados desse caso?
+
+a) A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+
+b) Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+c) Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.**
+
+Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Euclides estendido: remontando o MDC”?
+
+a) mdc(a,b) = ax + by
+
+b) d ∣ a e d ∣ b, com d máximo
+
+c) mmc(a,b) = ab/mdc(a,b), para a,b positivos
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) mdc(a,b) = ax + by**
+
+Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+Um caso para relembrar: Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Exigir que os coeficientes sejam sempre positivos.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.**
+
+A condição da regra é o que decide. Evite este atalho: Exigir que os coeficientes sejam sempre positivos.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual identidade de Bézout para 35 e 12 produz o MDC 1?
+
+a) 3·12−35=1.
+
+b) 35−2·12=1.
+
+c) 35+12=1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 3·12−35=1.**
+
+36−35=1, logo 35 e 12 são coprimos.
+
+</details>
+
+---
+
+## Ponto 28 · Primos, compostos e o caso do um
+
+### Tela 1 · Primos, compostos e o caso do um
+
+Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+**p primo ⇒ divisores positivos {1,p}**
+
+### Tela 3 · Pratique
+
+Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?
+
+a) Sim, em 3 grupos iguais.
+
+b) Sim, em 7 grupos iguais.
+
+c) Não, 29 é primo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Não, 29 é primo.**
+
+Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? Recupere a condição usada neste caso.
+
+**Em TI.** Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste?
+
+a) 2
+
+b) 7
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 7**
+
+Como 49 = 7·7, há um divisor além de um e do próprio número.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha?
+
+**2. Escolha a ferramenta**
+
+Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+**3. Conclua e confira**
+
+Não, 29 é primo. — Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+
+### Tela 7 · Pratique
+
+Qual número é primo?
+
+a) 2
+
+b) 1
+
+c) 21
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 2**
+
+Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? A resposta é “Não, 29 é primo.”. Qual justificativa usa os dados desse caso?
+
+a) Como 49 = 7·7, há um divisor além de um e do próprio número.
+
+b) Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+c) Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.**
+
+Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Chamar 1 de primo ou dizer que todo ímpar é primo.
+
+Condição para recomeçar: Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Chamar 1 de primo ou dizer que todo ímpar é primo.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Chamar 1 de primo ou dizer que todo ímpar é primo.**
+
+Compare o atalho com a regra: Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+b) Como 49 = 7·7, há um divisor além de um e do próprio número.
+
+c) Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Como 49 = 7·7, há um divisor além de um e do próprio número.**
+
+Como 49 = 7·7, há um divisor além de um e do próprio número.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste?
+
+Conferência: Como 49 = 7·7, há um divisor além de um e do próprio número.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual número é primo? A resposta é “2”. Qual justificativa usa os dados desse caso?
+
+a) Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+b) Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+
+c) Como 49 = 7·7, há um divisor além de um e do próprio número.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.**
+
+Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Primos, compostos e o caso do um”?
+
+a) τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)
+
+b) mdc: mínimo; mmc: máximo
+
+c) p primo ⇒ divisores positivos {1,p}
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) p primo ⇒ divisores positivos {1,p}**
+
+Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+Um caso para relembrar: Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+Referência: Rosen, 6ª ed., §3.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.
+
+c) Chamar 1 de primo ou dizer que todo ímpar é primo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário.**
+
+A condição da regra é o que decide. Evite este atalho: Chamar 1 de primo ou dizer que todo ímpar é primo.
+
+</details>
+
+### Tela 17 · Pratique
+
+Para testar se 97 é primo por divisões, quais primos bastam?
+
+a) Somente 2.
+
+b) Todos os primos até 97.
+
+c) 2,3,5 e 7.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 2,3,5 e 7.**
 
 Um composto possui divisor primo até sua raiz; √97 é menor que 10.
 
-5. Se p é primo e divide ab, o que se conclui?
+</details>
 
-   a) p divide necessariamente a e b.
-   b) a=b.
-   c) p divide a ou p divide b.
+---
 
-Resposta: p divide a ou p divide b.
+## Ponto 29 · Fatoração e quantos divisores existem
 
-O lema exige primalidade e usa “ou” inclusivo.
+### Tela 1 · Fatoração e quantos divisores existem
 
-6. Qual exemplo mostra que a conclusão anterior falha para divisor composto?
+Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?
 
-   a) 3∣9.
-   b) 6∣(2·3), mas 6 não divide 2 nem 3.
-   c) 2∣(2·3).
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 6∣(2·3), mas 6 não divide 2 nem 3.
+### Tela 2 · Dar nome à ideia
 
-O divisor composto 6 pode distribuir seus fatores primos entre os dois fatores do produto.
+Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
 
-7. Quantos divisores positivos possui 12=2²·3?
+**τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)**
 
-   a) 6.
-   b) 5.
-   c) 12.
+### Tela 3 · Pratique
 
-Resposta: 6.
+Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?
+
+a) 8
+
+b) 9
+
+c) 6
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 9**
+
+Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? Recupere a condição usada neste caso.
+
+**Em TI.** Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta?
+
+a) 2²·3·7
+
+b) 2·3²·7
+
+c) 2·3·7
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 2²·3·7**
+
+Quatro vezes três vezes sete é 84.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?
+
+**2. Escolha a ferramenta**
+
+Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
+
+**3. Conclua e confira**
+
+9 — Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+
+### Tela 7 · Pratique
+
+Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem?
+
+a) 6
+
+b) 18
+
+c) 12
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 12**
+
+A escolha produz 2²·3¹ = 4·3 = 12.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? A resposta é “9”. Qual justificativa usa os dados desse caso?
+
+a) A escolha produz 2²·3¹ = 4·3 = 12.
+
+b) Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+
+c) Quatro vezes três vezes sete é 84.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.**
+
+Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar os expoentes para contar os divisores.
+
+Condição para recomeçar: Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Somar os expoentes para contar os divisores.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Somar os expoentes para contar os divisores.**
+
+Compare o atalho com a regra: Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? A resposta é “2²·3·7”. Qual justificativa usa os dados desse caso?
+
+a) Quatro vezes três vezes sete é 84.
+
+b) Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+
+c) A escolha produz 2²·3¹ = 4·3 = 12.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Quatro vezes três vezes sete é 84.**
+
+Quatro vezes três vezes sete é 84.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta?
+
+Conferência: Quatro vezes três vezes sete é 84.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem? A resposta é “12”. Qual justificativa usa os dados desse caso?
+
+a) Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+
+b) Quatro vezes três vezes sete é 84.
+
+c) A escolha produz 2²·3¹ = 4·3 = 12.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A escolha produz 2²·3¹ = 4·3 = 12.**
+
+A escolha produz 2²·3¹ = 4·3 = 12.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Fatoração e quantos divisores existem”?
+
+a) p primo ⇒ divisores positivos {1,p}
+
+b) τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)
+
+c) mdc: mínimo; mmc: máximo
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)**
+
+Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
+
+Um caso para relembrar: A escolha produz 2²·3¹ = 4·3 = 12.
+
+Referência: Rosen, 6ª ed., §3.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.
+
+b) Somar os expoentes para contar os divisores.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.**
+
+A condição da regra é o que decide. Evite este atalho: Somar os expoentes para contar os divisores.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quantos divisores positivos possui 12=2²·3?
+
+a) 12.
+
+b) 6.
+
+c) 5.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 6.**
 
 Escolhemos expoente 0,1 ou 2 para 2 e 0 ou 1 para 3: 3·2=6.
 
-8. Qual número é composto e ímpar?
+</details>
 
-   a) 13.
-   b) 2.
-   c) 15.
+---
 
-Resposta: 15.
+## Ponto 30 · MDC e MMC pelos expoentes
 
-15=3·5, mostrando que ser ímpar não basta para primalidade.
+### Tela 1 · MDC e MMC pelos expoentes
 
-9. O que significa a unicidade da fatoração prima?
+Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?
 
-   a) Todo número tem exatamente dois fatores primos distintos.
-   b) Os fatores primos e seus expoentes são determinados, ignorando a ordem.
-   c) Só existe uma ordem possível para multiplicá-los.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Os fatores primos e seus expoentes são determinados, ignorando a ordem.
+### Tela 2 · Dar nome à ideia
+
+Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+**mdc: mínimo; mmc: máximo**
+
+### Tela 3 · Pratique
+
+Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?
+
+a) 18
+
+b) 36
+
+c) 180
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 18**
+
+Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? Recupere a condição usada neste caso.
+
+**Em TI.** Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo?
+
+a) 6
+
+b) 360
+
+c) 60
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 60**
+
+Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?
+
+**2. Escolha a ferramenta**
+
+Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+**3. Conclua e confira**
+
+18 — Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+
+### Tela 7 · Pratique
+
+Qual expoente de 5 entra no MDC de 9 e 15?
+
+a) 2
+
+b) 0
+
+c) 1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 0**
+
+O fator cinco está ausente de 9, e o menor expoente é zero.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? A resposta é “18”. Qual justificativa usa os dados desse caso?
+
+a) Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+
+b) Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+
+c) O fator cinco está ausente de 9, e o menor expoente é zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.**
+
+Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Inverter o papel do mínimo e do máximo.
+
+Condição para recomeçar: Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Inverter o papel do mínimo e do máximo.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Inverter o papel do mínimo e do máximo.**
+
+Compare o atalho com a regra: Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? A resposta é “60”. Qual justificativa usa os dados desse caso?
+
+a) Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+
+b) O fator cinco está ausente de 9, e o menor expoente é zero.
+
+c) Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.**
+
+Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo?
+
+Conferência: Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual expoente de 5 entra no MDC de 9 e 15? A resposta é “0”. Qual justificativa usa os dados desse caso?
+
+a) Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+
+b) O fator cinco está ausente de 9, e o menor expoente é zero.
+
+c) Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O fator cinco está ausente de 9, e o menor expoente é zero.**
+
+O fator cinco está ausente de 9, e o menor expoente é zero.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “MDC e MMC pelos expoentes”?
+
+a) mdc: mínimo; mmc: máximo
+
+b) p primo ⇒ divisores positivos {1,p}
+
+c) τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) mdc: mínimo; mmc: máximo**
+
+Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+Um caso para relembrar: O fator cinco está ausente de 9, e o menor expoente é zero.
+
+Referência: Rosen, 6ª ed., §3.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Inverter o papel do mínimo e do máximo.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.**
+
+A condição da regra é o que decide. Evite este atalho: Inverter o papel do mínimo e do máximo.
+
+</details>
+
+### Tela 17 · Pratique
+
+O que significa a unicidade da fatoração prima?
+
+a) Os fatores primos e seus expoentes são determinados, ignorando a ordem.
+
+b) Só existe uma ordem possível para multiplicá-los.
+
+c) Todo número tem exatamente dois fatores primos distintos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os fatores primos e seus expoentes são determinados, ignorando a ordem.**
 
 Trocar a ordem dos fatores não gera uma fatoração essencialmente diferente.
 
-10. Há um maior número primo?
+</details>
 
-   a) Não; o argumento do produto de uma lista de primos mais 1 refuta qualquer lista completa finita.
-   b) Sim, mas ele é desconhecido.
-   c) Sim, o maior é 97.
+---
 
-Resposta: Não; o argumento do produto de uma lista de primos mais 1 refuta qualquer lista completa finita.
+## Ponto 31 · Congruências: compare posições de um ciclo
 
-Um divisor primo do produto mais 1 não pertence à lista, pois deixaria resto 1 em cada primo listado.
+### Tela 1 · Congruências: compare posições de um ciclo
 
-Referência: Rosen, 6ª ed., §3.5
+Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?
 
-## 10. Congruências: números com o mesmo resto
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Num relógio de doze horas, avançar quinze horas tem o mesmo efeito que avançar três. Os inteiros não se tornam iguais: ficam equivalentes para uma pergunta específica sobre restos.
+### Tela 2 · Dar nome à ideia
 
-Para m≥2, a≡b (mod m) significa m∣(a−b), equivalentemente, a e b têm o mesmo resto euclidiano módulo m. Podemos somar, subtrair e multiplicar congruências com o mesmo módulo. Potências inteiras positivas também preservam a congruência. Para cancelar um fator c sem mudar o módulo, precisamos de mdc(c,m)=1. Um sistema completo de resíduos é {0,1,…,m−1}.
+Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
 
-Se a−b=mk e c−d=mℓ, então (a+c)−(b+d)=m(k+ℓ). Para produtos, ac−bd=c(a−b)+b(c−d), também múltiplo de m. Cancelar é diferente: só podemos desfazer uma multiplicação quando o fator tem inverso modular.
+**a ≡ b (mod m) ⇔ m ∣ (a−b)**
 
-### Exemplo guiado
+### Tela 3 · Pratique
 
-Calcule 7²⁰ módulo 5. Primeiro reduza 7≡2 (mod 5).
+Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?
 
-Como 2⁴=16≡1 (mod 5), temos 2²⁰=(2⁴)⁵≡1⁵≡1 (mod 5).
+a) Não, porque são números diferentes.
 
-O resto procurado é 1. Confira o padrão das potências de 2: 2,4,3,1, que se repete. A redução evita construir um inteiro enorme.
+b) Sim, porque 17 é múltiplo de sete.
 
-### Atenção
+c) Sim, a diferença é 14.
 
-Em módulo 6, 2·1≡2·4, mas 1 não é congruente a 4. Não é permitido cancelar 2 nesse módulo, pois mdc(2,6)=2. A congruência original só implica uma relação com módulo reduzido.
+<details>
+<summary>Resposta comentada</summary>
 
-### Aplicação
+**c) Sim, a diferença é 14.**
 
-Use classes de restos para ciclos, calendários, posições circulares e verificações aritméticas. O módulo faz parte da afirmação: equivalência em módulo 5 não implica equivalência em módulo 7.
+Duas semanas inteiras separam os dias, preservando a posição no ciclo.
 
-### Exercícios comentados
+</details>
 
-1. O que significa a≡b (mod m)?
+### Tela 4 · A mesma ideia em dois cenários
 
-   a) a=b nos inteiros.
-   b) a divide m.
-   c) m divide a−b.
+**No dia a dia.** Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? Recupere a condição usada neste caso.
 
-Resposta: m divide a−b.
+**Em TI.** Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? Identifique onde a mesma condição aparece.
 
-A diferença ser múltiplo de m equivale a ter o mesmo resto euclidiano.
+### Tela 5 · Pratique
 
-2. Qual representante está em {0,1,…,6} e é congruente a −8 módulo 7?
+Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila?
 
-   a) 1.
-   b) 6.
-   c) −1.
+a) 2 e 18
 
-Resposta: 6.
+b) 2 e 17
 
-−8=7·(−2)+6.
+c) 2 e 15
 
-3. Quanto vale o resto de 38+27 por 5?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 0.
-   b) 3.
-   c) 2.
+**b) 2 e 17**
 
-Resposta: 0.
+A diferença entre 17 e 2 é 15, múltipla de cinco.
 
-38≡3 e 27≡2; a soma é congruente a 5, ou 0.
+</details>
 
-4. Quanto vale o resto de 9·8 por 7?
+### Tela 6 · Exemplo guiado
 
-   a) 1.
-   b) 4.
-   c) 2.
+**1. Leia a situação**
 
-Resposta: 2.
+Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo?
 
-9≡2 e 8≡1, portanto o produto é congruente a 2.
+**2. Escolha a ferramenta**
 
-5. Qual é o resto de 2¹⁰ por 7?
+Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
 
-   a) 1.
-   b) 2.
-   c) 4.
+**3. Conclua e confira**
 
-Resposta: 2.
+Sim, a diferença é 14. — Duas semanas inteiras separam os dias, preservando a posição no ciclo.
 
-2³≡1, então 2¹⁰=(2³)³·2≡2.
+### Tela 7 · Pratique
 
-6. Qual condição permite cancelar c numa congruência módulo m sem alterar o módulo?
+Qual número é congruente a −8 módulo 7?
 
-   a) mdc(c,m)=1.
-   b) c ser positivo, apenas.
-   c) c<m, apenas.
+a) 6
 
-Resposta: mdc(c,m)=1.
+b) 1
 
-A coprimalidade garante a existência do inverso de c no módulo.
+c) 5
 
-7. É válido deduzir 1≡4 (mod 6) de 2·1≡2·4 (mod 6)?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) Sim; pode-se sempre dividir uma congruência por 2.
-   b) Sim; 1 e 4 têm o mesmo resto por 6.
-   c) Não; 2 não é invertível módulo 6.
+**a) 6**
 
-Resposta: Não; 2 não é invertível módulo 6.
+A diferença entre −8 e 6 é −14, múltipla de sete.
 
-Os produtos diferem por 6, mas 1 e 4 diferem por 3, que não é múltiplo de 6.
+</details>
 
-8. Quais inteiros são congruentes a 3 módulo 5?
+### Tela 8 · Pratique
 
-   a) Os da forma 5+3k, sempre.
-   b) Os da forma 3+5k, k∈ℤ.
-   c) Somente o inteiro 3.
+O caso dizia: Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? A resposta é “Sim, a diferença é 14.”. Qual justificativa usa os dados desse caso?
 
-Resposta: Os da forma 3+5k, k∈ℤ.
+a) A diferença entre 17 e 2 é 15, múltipla de cinco.
+
+b) A diferença entre −8 e 6 é −14, múltipla de sete.
+
+c) Duas semanas inteiras separam os dias, preservando a posição no ciclo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Duas semanas inteiras separam os dias, preservando a posição no ciclo.**
+
+Duas semanas inteiras separam os dias, preservando a posição no ciclo.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Confundir congruência com igualdade ordinária.
+
+Condição para recomeçar: Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Confundir congruência com igualdade ordinária.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Confundir congruência com igualdade ordinária.**
+
+Compare o atalho com a regra: Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? A resposta é “2 e 17”. Qual justificativa usa os dados desse caso?
+
+a) A diferença entre −8 e 6 é −14, múltipla de sete.
+
+b) A diferença entre 17 e 2 é 15, múltipla de cinco.
+
+c) Duas semanas inteiras separam os dias, preservando a posição no ciclo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A diferença entre 17 e 2 é 15, múltipla de cinco.**
+
+A diferença entre 17 e 2 é 15, múltipla de cinco.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila?
+
+Conferência: A diferença entre 17 e 2 é 15, múltipla de cinco.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual número é congruente a −8 módulo 7? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) A diferença entre −8 e 6 é −14, múltipla de sete.
+
+b) Duas semanas inteiras separam os dias, preservando a posição no ciclo.
+
+c) A diferença entre 17 e 2 é 15, múltipla de cinco.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A diferença entre −8 e 6 é −14, múltipla de sete.**
+
+A diferença entre −8 e 6 é −14, múltipla de sete.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Congruências: compare posições de um ciclo”?
+
+a) ab mod m = ((a mod m)(b mod m)) mod m
+
+b) a^(u+v) = a^u·a^v
+
+c) a ≡ b (mod m) ⇔ m ∣ (a−b)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) a ≡ b (mod m) ⇔ m ∣ (a−b)**
+
+Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
+
+Um caso para relembrar: A diferença entre −8 e 6 é −14, múltipla de sete.
+
+Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.
+
+c) Confundir congruência com igualdade ordinária.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m.**
+
+A condição da regra é o que decide. Evite este atalho: Confundir congruência com igualdade ordinária.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quais inteiros são congruentes a 3 módulo 5?
+
+a) Somente o inteiro 3.
+
+b) Os da forma 5+3k, sempre.
+
+c) Os da forma 3+5k, k∈ℤ.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Os da forma 3+5k, k∈ℤ.**
 
 A diferença para 3 deve ser um múltiplo inteiro de 5.
 
-9. Qual é o resto de 7²⁰ por 5?
+</details>
 
-   a) 1.
-   b) 2.
-   c) 4.
+---
 
-Resposta: 1.
+## Ponto 32 · Somar deslocamentos no mesmo ciclo
 
-7≡2 e 2⁴≡1; como 20 é múltiplo de 4, o resultado é 1.
+### Tela 1 · Somar deslocamentos no mesmo ciclo
 
-10. De a≡b (mod m), para inteiro n≥1, o que sempre vale?
+No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?
 
-   a) a/n≡b/n em qualquer caso.
-   b) a=b.
-   c) aⁿ≡bⁿ (mod m).
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: aⁿ≡bⁿ (mod m).
+### Tela 2 · Dar nome à ideia
+
+Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+**(a + b) mod m = ((a mod m) + (b mod m)) mod m**
+
+### Tela 3 · Pratique
+
+No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?
+
+a) 2
+
+b) 4
+
+c) 16
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 4**
+
+Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? Recupere a condição usada neste caso.
+
+**Em TI.** Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina?
+
+a) 2
+
+b) 7
+
+c) 8
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 2**
+
+O deslocamento total é 65 = 9·7 + 2.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega?
+
+**2. Escolha a ferramenta**
+
+Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+**3. Conclua e confira**
+
+4 — Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+
+### Tela 7 · Pratique
+
+Qual é o resto de 8 + 9 módulo 5?
+
+a) 7
+
+b) 3
+
+c) 2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 2**
+
+O total 17 tem três ciclos completos de cinco e sobra dois.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) O total 17 tem três ciclos completos de cinco e sobra dois.
+
+b) Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+
+c) O deslocamento total é 65 = 9·7 + 2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Somar dá 16. Retirar um ciclo de 12 deixa quatro.**
+
+Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar restos e esquecer de reduzir o resultado.
+
+Condição para recomeçar: Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Somar restos e esquecer de reduzir o resultado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Somar restos e esquecer de reduzir o resultado.**
+
+Compare o atalho com a regra: Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? A resposta é “2”. Qual justificativa usa os dados desse caso?
+
+a) O deslocamento total é 65 = 9·7 + 2.
+
+b) Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+
+c) O total 17 tem três ciclos completos de cinco e sobra dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O deslocamento total é 65 = 9·7 + 2.**
+
+O deslocamento total é 65 = 9·7 + 2.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina?
+
+Conferência: O deslocamento total é 65 = 9·7 + 2.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o resto de 8 + 9 módulo 5? A resposta é “2”. Qual justificativa usa os dados desse caso?
+
+a) Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+
+b) O deslocamento total é 65 = 9·7 + 2.
+
+c) O total 17 tem três ciclos completos de cinco e sobra dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O total 17 tem três ciclos completos de cinco e sobra dois.**
+
+O total 17 tem três ciclos completos de cinco e sobra dois.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Somar deslocamentos no mesmo ciclo”?
+
+a) a ≡ b (mod m) ⇔ m ∣ (a−b)
+
+b) (a + b) mod m = ((a mod m) + (b mod m)) mod m
+
+c) a^(u+v) = a^u·a^v
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) (a + b) mod m = ((a mod m) + (b mod m)) mod m**
+
+Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+Um caso para relembrar: O total 17 tem três ciclos completos de cinco e sobra dois.
+
+Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.
+
+b) Somar restos e esquecer de reduzir o resultado.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta.**
+
+A condição da regra é o que decide. Evite este atalho: Somar restos e esquecer de reduzir o resultado.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quanto vale o resto de 38+27 por 5?
+
+a) 2.
+
+b) 0.
+
+c) 3.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 0.**
+
+38≡3 e 27≡2; a soma é congruente a 5, ou 0.
+
+</details>
+
+---
+
+## Ponto 33 · Multiplicar em ciclos sem números gigantes
+
+### Tela 1 · Multiplicar em ciclos sem números gigantes
+
+Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+**ab mod m = ((a mod m)(b mod m)) mod m**
+
+### Tela 3 · Pratique
+
+Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?
+
+a) 2
+
+b) 1
+
+c) 6
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 2**
+
+9·8 = 72 e 72 = 7·10 + 2.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? Recupere a condição usada neste caso.
+
+**Em TI.** Um verificador calcula 23·17 módulo 5. Qual é o valor? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um verificador calcula 23·17 módulo 5. Qual é o valor?
+
+a) 0
+
+b) 4
+
+c) 1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 1**
+
+Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido?
+
+**2. Escolha a ferramenta**
+
+Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+**3. Conclua e confira**
+
+2 — 9·8 = 72 e 72 = 7·10 + 2.
+
+### Tela 7 · Pratique
+
+Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado?
+
+a) 2·1
+
+b) 4·1
+
+c) 4·2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 4·1**
+
+18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? A resposta é “2”. Qual justificativa usa os dados desse caso?
+
+a) 9·8 = 72 e 72 = 7·10 + 2.
+
+b) Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+
+c) 18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 9·8 = 72 e 72 = 7·10 + 2.**
+
+9·8 = 72 e 72 = 7·10 + 2.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Misturar restos de módulos diferentes no mesmo produto.
+
+Condição para recomeçar: Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Misturar restos de módulos diferentes no mesmo produto.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Misturar restos de módulos diferentes no mesmo produto.**
+
+Compare o atalho com a regra: Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um verificador calcula 23·17 módulo 5. Qual é o valor? A resposta é “1”. Qual justificativa usa os dados desse caso?
+
+a) 9·8 = 72 e 72 = 7·10 + 2.
+
+b) 18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+c) Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.**
+
+Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um verificador calcula 23·17 módulo 5. Qual é o valor?
+
+Conferência: Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado? A resposta é “4·1”. Qual justificativa usa os dados desse caso?
+
+a) Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+
+b) 18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+c) 9·8 = 72 e 72 = 7·10 + 2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 18 deixa resto quatro e 29 deixa resto um módulo sete.**
+
+18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Multiplicar em ciclos sem números gigantes”?
+
+a) ab mod m = ((a mod m)(b mod m)) mod m
+
+b) a ≡ b (mod m) ⇔ m ∣ (a−b)
+
+c) (a + b) mod m = ((a mod m) + (b mod m)) mod m
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) ab mod m = ((a mod m)(b mod m)) mod m**
+
+Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+Um caso para relembrar: 18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Misturar restos de módulos diferentes no mesmo produto.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m.**
+
+A condição da regra é o que decide. Evite este atalho: Misturar restos de módulos diferentes no mesmo produto.
+
+</details>
+
+### Tela 17 · Pratique
+
+De a≡b (mod m), para inteiro n≥1, o que sempre vale?
+
+a) aⁿ≡bⁿ (mod m).
+
+b) a/n≡b/n em qualquer caso.
+
+c) a=b.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) aⁿ≡bⁿ (mod m).**
 
 Multiplicar congruências repetidamente preserva o módulo; divisão exige condições adicionais.
 
-Referência: Rosen, 6ª ed., §§3.4 e 3.7
+</details>
 
-## 11. Inversos e equações modulares
+---
 
-Na aritmética usual, dividir por 3 resolve 3x=1 nos racionais. Em módulo 7, a tarefa é outra: encontrar um inteiro cujo produto por 3 deixe resto 1.
+## Ponto 34 · Potências modulares com quadraturas
 
-Um inverso de a módulo m é um inteiro u com au≡1 (mod m). Ele existe exatamente quando mdc(a,m)=1. Bézout fornece u ao escrever 1=ua+vm. A congruência ax≡b (mod m) tem solução se e somente se d=mdc(a,m) divide b; quando tem, possui d classes de soluções módulo m. Se a é invertível, multiplicar por seu inverso produz a única classe de solução.
+### Tela 1 · Potências modulares com quadraturas
 
-Se ax−my=b, todo divisor comum de a e m precisa dividir b, mostrando a condição necessária. Quando d divide b, uma identidade de Bézout para d pode ser multiplicada por b/d para produzir uma solução. As demais aparecem em intervalos de m/d dentro de um sistema de resíduos módulo m.
+Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?
 
-### Exemplo guiado
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resolva 6x≡8 (mod 14). Temos mdc(6,14)=2, que divide 8; há duas classes módulo 14.
+### Tela 2 · Dar nome à ideia
 
-Divida coeficientes e módulo por 2: 3x≡4 (mod 7). Como o inverso de 3 módulo 7 é 5, x≡20≡6 (mod 7).
+Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
 
-Em {0,…,13}, as soluções são 6 e 13. Confira: 6·6−8=28 e 6·13−8=70, ambos múltiplos de 14.
+**a^(u+v) = a^u·a^v**
 
-### Atenção
+### Tela 3 · Pratique
 
-Não declare uma solução única módulo 14 apenas porque a congruência reduzida tem uma classe módulo 7. Também não tente obter inverso de 2 módulo 6: nenhum produto 2u pode ter resto ímpar 1.
+Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?
 
-### Aplicação
+a) 4
 
-Use inversos para desfazer multiplicações em códigos e congruências. Sempre confira o MDC antes de dividir e substitua cada solução no problema original.
+b) 6
 
-### Exercícios comentados
+c) 2
 
-1. Qual é um inverso de 3 módulo 7?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 2.
-   b) 5.
-   c) 3.
+**c) 2**
 
-Resposta: 5.
+Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
 
-3·5=15≡1 (mod 7).
+</details>
 
-2. O número 2 possui inverso módulo 6?
+### Tela 4 · A mesma ideia em dois cenários
 
-   a) Não, pois mdc(2,6)=2.
-   b) Sim, o inverso é 3.
-   c) Sim, todo número diferente de zero tem inverso.
+**No dia a dia.** Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? Recupere a condição usada neste caso.
 
-Resposta: Não, pois mdc(2,6)=2.
+**Em TI.** Para achar 7²⁰ módulo 5, qual resultado serve? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Para achar 7²⁰ módulo 5, qual resultado serve?
+
+a) 4
+
+b) 1
+
+c) 2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 1**
+
+7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?
+
+**2. Escolha a ferramenta**
+
+Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
+
+**3. Conclua e confira**
+
+2 — Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
+
+### Tela 7 · Pratique
+
+Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴?
+
+a) a⁴ e a
+
+b) a⁴ e a²
+
+c) a⁴ e a⁴
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) a⁴ e a**
+
+Os expoentes quatro e um somam cinco.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? A resposta é “2”. Qual justificativa usa os dados desse caso?
+
+a) 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+
+b) Os expoentes quatro e um somam cinco.
+
+c) Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.**
+
+Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Dividir o expoente pelo módulo sem justificar o período.
+
+Condição para recomeçar: Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Dividir o expoente pelo módulo sem justificar o período.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Dividir o expoente pelo módulo sem justificar o período.**
+
+Compare o atalho com a regra: Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Para achar 7²⁰ módulo 5, qual resultado serve? A resposta é “1”. Qual justificativa usa os dados desse caso?
+
+a) Os expoentes quatro e um somam cinco.
+
+b) 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+
+c) Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.**
+
+7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Para achar 7²⁰ módulo 5, qual resultado serve?
+
+Conferência: 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴? A resposta é “a⁴ e a”. Qual justificativa usa os dados desse caso?
+
+a) Os expoentes quatro e um somam cinco.
+
+b) Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
+
+c) 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os expoentes quatro e um somam cinco.**
+
+Os expoentes quatro e um somam cinco.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Potências modulares com quadraturas”?
+
+a) (a + b) mod m = ((a mod m) + (b mod m)) mod m
+
+b) ab mod m = ((a mod m)(b mod m)) mod m
+
+c) a^(u+v) = a^u·a^v
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) a^(u+v) = a^u·a^v**
+
+Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
+
+Um caso para relembrar: Os expoentes quatro e um somam cinco.
+
+Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.
+
+c) Dividir o expoente pelo módulo sem justificar o período.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.**
+
+A condição da regra é o que decide. Evite este atalho: Dividir o expoente pelo módulo sem justificar o período.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é o resto de 2¹⁰ por 7?
+
+a) 4.
+
+b) 1.
+
+c) 2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 2.**
+
+2³≡1, então 2¹⁰=(2³)³·2≡2.
+
+</details>
+
+---
+
+## Ponto 35 · Inverso modular: o passo que desfaz outro
+
+### Tela 1 · Inverso modular: o passo que desfaz outro
+
+Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+**ax ≡ 1 (mod m) ⇔ x é inverso de a**
+
+### Tela 3 · Pratique
+
+Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?
+
+a) 2
+
+b) 5
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 5**
+
+3·5 = 15, que deixa resto um ao dividir por sete.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? Recupere a condição usada neste caso.
+
+**Em TI.** Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível?
+
+a) MDC de 4 e 8 é 4.
+
+b) Quatro é menor que oito.
+
+c) O módulo tem mais de cinco valores.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) MDC de 4 e 8 é 4.**
+
+Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?
+
+**2. Escolha a ferramenta**
+
+O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+**3. Conclua e confira**
+
+5 — 3·5 = 15, que deixa resto um ao dividir por sete.
+
+### Tela 7 · Pratique
+
+Qual é o inverso de 7 módulo 26?
+
+a) 13
+
+b) 19
+
+c) 15
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 15**
+
+7·15 = 105 = 26·4 + 1.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? A resposta é “5”. Qual justificativa usa os dados desse caso?
+
+a) 7·15 = 105 = 26·4 + 1.
+
+b) 3·5 = 15, que deixa resto um ao dividir por sete.
+
+c) Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 3·5 = 15, que deixa resto um ao dividir por sete.**
+
+3·5 = 15, que deixa resto um ao dividir por sete.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Esperar que todo valor não nulo tenha inverso.
+
+Condição para recomeçar: O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Esperar que todo valor não nulo tenha inverso.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Esperar que todo valor não nulo tenha inverso.**
+
+Compare o atalho com a regra: O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? A resposta é “MDC de 4 e 8 é 4.”. Qual justificativa usa os dados desse caso?
+
+a) Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+
+b) 3·5 = 15, que deixa resto um ao dividir por sete.
+
+c) 7·15 = 105 = 26·4 + 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.**
+
+Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível?
+
+Conferência: Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o inverso de 7 módulo 26? A resposta é “15”. Qual justificativa usa os dados desse caso?
+
+a) 3·5 = 15, que deixa resto um ao dividir por sete.
+
+b) Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+
+c) 7·15 = 105 = 26·4 + 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 7·15 = 105 = 26·4 + 1.**
+
+7·15 = 105 = 26·4 + 1.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Inverso modular: o passo que desfaz outro”?
+
+a) d ∣ b é a condição de existência
+
+b) ax ≡ 1 (mod m) ⇔ x é inverso de a
+
+c) ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) ax ≡ 1 (mod m) ⇔ x é inverso de a**
+
+O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+Um caso para relembrar: 7·15 = 105 = 26·4 + 1.
+
+Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.
+
+b) Esperar que todo valor não nulo tenha inverso.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.**
+
+A condição da regra é o que decide. Evite este atalho: Esperar que todo valor não nulo tenha inverso.
+
+</details>
+
+### Tela 17 · Pratique
+
+O número 2 possui inverso módulo 6?
+
+a) Sim, todo número diferente de zero tem inverso.
+
+b) Não, pois mdc(2,6)=2.
+
+c) Sim, o inverso é 3.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Não, pois mdc(2,6)=2.**
 
 Só as classes coprimas ao módulo possuem inverso.
 
-3. Qual classe resolve 3x≡4 (mod 7)?
+</details>
 
-   a) x≡4 (mod 7).
-   b) x≡3 (mod 7).
-   c) x≡6 (mod 7).
+---
 
-Resposta: x≡6 (mod 7).
+## Ponto 36 · Equações modulares com solução única
 
-Multiplique por 5: x≡20≡6.
+### Tela 1 · Equações modulares com solução única
 
-4. Quantas classes módulo 14 resolvem 6x≡8?
+Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?
 
-   a) Nenhuma.
-   b) Duas.
-   c) Uma.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Duas.
+### Tela 2 · Dar nome à ideia
 
-O MDC é 2 e divide 8; portanto há duas classes de solução.
+Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
 
-5. Quais representantes em {0,…,13} resolvem 6x≡8 (mod 14)?
+**ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1**
 
-   a) 6 e 13.
-   b) 4 e 11.
-   c) 6 e 8.
+### Tela 3 · Pratique
 
-Resposta: 6 e 13.
+Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?
 
-A redução dá x≡6 (mod 7); somar 7 fornece os dois representantes.
+a) 6
 
-6. A congruência 4x≡3 (mod 6) possui solução?
+b) 3
 
-   a) Sim, x≡1.
-   b) Sim, x≡3.
-   c) Não.
+c) 5
 
-Resposta: Não.
+<details>
+<summary>Resposta comentada</summary>
 
-O MDC de 4 e 6 é 2, que não divide 3.
+**a) 6**
 
-7. Qual é um inverso de 7 módulo 26?
+Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
 
-   a) 13.
-   b) 15.
-   c) 7.
+</details>
 
-Resposta: 15.
+### Tela 4 · A mesma ideia em dois cenários
 
-7·15=105=4·26+1.
+**No dia a dia.** Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? Recupere a condição usada neste caso.
 
-8. Se 1=3a−2m, qual número é inverso de a módulo m?
+**Em TI.** Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? Identifique onde a mesma condição aparece.
 
-   a) 3.
-   b) −2.
-   c) m.
+### Tela 5 · Pratique
 
-Resposta: 3.
+Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona?
+
+a) 2
+
+b) 7
+
+c) 4
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 4**
+
+5·4 = 20, que deixa resto dois módulo nove.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial?
+
+**2. Escolha a ferramenta**
+
+Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
+
+**3. Conclua e confira**
+
+6 — Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
+
+### Tela 7 · Pratique
+
+Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição?
+
+a) x = 3
+
+b) x = 5
+
+c) x = 2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) x = 5**
+
+O produto com x = 5 é 15, deixando resto 1.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
+
+b) 5·4 = 20, que deixa resto dois módulo nove.
+
+c) O produto com x = 5 é 15, deixando resto 1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.**
+
+Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar a divisão decimal comum no lugar de um inverso modular.
+
+Condição para recomeçar: Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Usar a divisão decimal comum no lugar de um inverso modular.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Usar a divisão decimal comum no lugar de um inverso modular.**
+
+Compare o atalho com a regra: Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
+
+b) O produto com x = 5 é 15, deixando resto 1.
+
+c) 5·4 = 20, que deixa resto dois módulo nove.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 5·4 = 20, que deixa resto dois módulo nove.**
+
+5·4 = 20, que deixa resto dois módulo nove.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona?
+
+Conferência: 5·4 = 20, que deixa resto dois módulo nove.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição? A resposta é “x = 5”. Qual justificativa usa os dados desse caso?
+
+a) 5·4 = 20, que deixa resto dois módulo nove.
+
+b) O produto com x = 5 é 15, deixando resto 1.
+
+c) Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O produto com x = 5 é 15, deixando resto 1.**
+
+O produto com x = 5 é 15, deixando resto 1.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Equações modulares com solução única”?
+
+a) ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1
+
+b) d ∣ b é a condição de existência
+
+c) a^(p−1) ≡ 1 (mod p)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1**
+
+Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
+
+Um caso para relembrar: O produto com x = 5 é 15, deixando resto 1.
+
+Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Usar a divisão decimal comum no lugar de um inverso modular.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m.**
+
+A condição da regra é o que decide. Evite este atalho: Usar a divisão decimal comum no lugar de um inverso modular.
+
+</details>
+
+### Tela 17 · Pratique
+
+Se 1=3a−2m, qual número é inverso de a módulo m?
+
+a) 3.
+
+b) −2.
+
+c) m.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 3.**
 
 Reduzindo a identidade módulo m, fica 3a≡1.
 
-9. Qual é a condição de existência de solução de ax≡b (mod m)?
+</details>
 
-   a) a é sempre primo.
-   b) b é sempre menor que a.
-   c) mdc(a,m) divide b.
+---
 
-Resposta: mdc(a,m) divide b.
+## Ponto 37 · Equações com várias soluções ou nenhuma
 
-A condição permite ou impede que a diferença ax−b seja múltiplo de m.
+### Tela 1 · Equações com várias soluções ou nenhuma
 
-10. Quantas classes módulo 9 resolvem 3x≡0?
+Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?
 
-   a) Nove.
-   b) Três: 0,3 e 6.
-   c) Uma: apenas 0.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Três: 0,3 e 6.
+### Tela 2 · Dar nome à ideia
+
+A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+**d ∣ b é a condição de existência**
+
+### Tela 3 · Pratique
+
+Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?
+
+a) apenas 6
+
+b) 3 e 10
+
+c) 6 e 13
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 6 e 13**
+
+Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? Recupere a condição usada neste caso.
+
+**Em TI.** Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem?
+
+a) Duas.
+
+b) Nenhuma.
+
+c) Uma.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Nenhuma.**
+
+O MDC de quatro e dez é dois, que não divide três.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8?
+
+**2. Escolha a ferramenta**
+
+A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+**3. Conclua e confira**
+
+6 e 13 — Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+
+### Tela 7 · Pratique
+
+Quantas classes módulo 12 resolvem 8x ≡ 4?
+
+a) 4
+
+b) 2
+
+c) 0
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 4**
+
+O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? A resposta é “6 e 13”. Qual justificativa usa os dados desse caso?
+
+a) O MDC de quatro e dez é dois, que não divide três.
+
+b) O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+c) Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.**
+
+Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Cancelar um fator sem ajustar o módulo e perder soluções.
+
+Condição para recomeçar: A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Cancelar um fator sem ajustar o módulo e perder soluções.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Cancelar um fator sem ajustar o módulo e perder soluções.**
+
+Compare o atalho com a regra: A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? A resposta é “Nenhuma.”. Qual justificativa usa os dados desse caso?
+
+a) O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+b) O MDC de quatro e dez é dois, que não divide três.
+
+c) Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O MDC de quatro e dez é dois, que não divide três.**
+
+O MDC de quatro e dez é dois, que não divide três.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem?
+
+Conferência: O MDC de quatro e dez é dois, que não divide três.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Quantas classes módulo 12 resolvem 8x ≡ 4? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+b) Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+
+c) O MDC de quatro e dez é dois, que não divide três.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O MDC é quatro e divide o lado direito, então há quatro classes distintas.**
+
+O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Equações com várias soluções ou nenhuma”?
+
+a) a^(p−1) ≡ 1 (mod p)
+
+b) soma ponderada mod m
+
+c) d ∣ b é a condição de existência
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) d ∣ b é a condição de existência**
+
+A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+Um caso para relembrar: O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.
+
+c) Cancelar um fator sem ajustar o módulo e perder soluções.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m.**
+
+A condição da regra é o que decide. Evite este atalho: Cancelar um fator sem ajustar o módulo e perder soluções.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quantas classes módulo 9 resolvem 3x≡0?
+
+a) Uma: apenas 0.
+
+b) Nove.
+
+c) Três: 0,3 e 6.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Três: 0,3 e 6.**
 
 3x múltiplo de 9 equivale a x múltiplo de 3; há três representantes no sistema de resíduos.
 
-Referência: Rosen, 6ª ed., §3.7
+</details>
 
-## 12. Ciclos, códigos e missão dos inteiros
+---
 
-Um calendário, um dígito verificador e uma cifra podem compartilhar a mesma ideia: descartar parte da informação e trabalhar com restos. É preciso saber o que cada modelo realmente garante.
+## Ponto 38 · Períodos e repetições de potências
 
-Uma posição circular é calculada reduzindo deslocamentos módulo o tamanho do ciclo. Um dígito verificador simples pode ser escolhido para que uma soma ponderada seja congruente a zero; essa regra detecta certos erros, mas não todos. Para primo p e a não múltiplo de p, o pequeno teorema de Fermat dá a^(p−1)≡1 (mod p). Em um exemplo didático RSA, dois primos distintos p,q dão n=pq e φ(n)=(p−1)(q−1); escolhemos e coprimo a φ(n) e d inverso de e nesse módulo. Mensagens são resíduos módulo n e a operação envolve exponenciação modular. Os números pequenos usados aqui servem apenas para estudo.
+### Tela 1 · Períodos e repetições de potências
 
-Ciclos descartam voltas completas, que são múltiplos do tamanho do ciclo. A condição de coprimalidade permite desfazer uma multiplicação no anel de resíduos. No exemplo RSA, a relação ed≡1 (mod φ(n)) é o vínculo entre os expoentes; a justificativa completa também considera separadamente os fatores primos do módulo.
+Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?
 
-### Exemplo guiado
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Use p=5 e q=11: n=55 e φ(n)=4·10=40. Escolha e=3.
+### Tela 2 · Dar nome à ideia
 
-O inverso é d=27, pois 3·27=81≡1 (mod 40). Para a mensagem 7, calcule c=7³ mod 55=13.
+Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
 
-A decodificação calcula 13²⁷ mod 55=7. Faça as potências por quadrados sucessivos e reduza a cada multiplicação; não confunda φ(n)=40 com o módulo das mensagens, n=55.
+**a^(p−1) ≡ 1 (mod p)**
 
-### Atenção
+### Tela 3 · Pratique
 
-Uma soma verificadora igual não prova que dois arquivos são iguais. E as hipóteses de Fermat importam: a^(p−1)≡1 requer p primo e a não divisível por p. O exemplo de criptografia com números pequenos não é uma receita de segurança para sistemas reais.
+Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?
 
-### Aplicação
+a) 0
 
-Modele ciclos de horários e checagens aritméticas declarando exatamente o módulo. Ao explicar um algoritmo, separe a propriedade matemática demonstrada das garantias adicionais exigidas por uma aplicação real.
+b) 1
 
-### Exercícios comentados
+c) 3
 
-1. No ciclo das horas 0,…,23, que hora vem 17 horas após as 19?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 12.
-   b) 36.
-   c) 2.
+**b) 1**
 
-Resposta: 12.
+Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
 
-19+17=36 e 36≡12 (mod 24).
+</details>
 
-2. Qual d∈{0,…,9} torna 7+8+d congruente a 0 módulo 10?
+### Tela 4 · A mesma ideia em dois cenários
 
-   a) 3.
-   b) 0.
-   c) 5.
+**No dia a dia.** Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? Recupere a condição usada neste caso.
 
-Resposta: 5.
+**Em TI.** Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? Identifique onde a mesma condição aparece.
 
-A soma inicial é 15; somar 5 leva a 20, múltiplo de 10.
+### Tela 5 · Pratique
 
-3. Duas mensagens têm a mesma soma módulo 10. O que podemos concluir?
+Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna?
 
-   a) A checagem detecta todo erro possível.
-   b) A checagem sozinha não garante que as mensagens sejam iguais.
-   c) As mensagens são necessariamente iguais.
+a) 1
 
-Resposta: A checagem sozinha não garante que as mensagens sejam iguais.
+b) 2
 
-Mensagens diferentes podem produzir o mesmo resto; isso é uma colisão da checagem.
+c) 10
 
-4. Quais hipóteses permitem usar a^(p−1)≡1 (mod p)?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) p primo e p não divide a.
-   b) p positivo, sem outras condições.
-   c) a=p.
+**a) 1**
 
-Resposta: p primo e p não divide a.
+Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶?
+
+**2. Escolha a ferramenta**
+
+Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
+
+**3. Conclua e confira**
+
+1 — Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
+
+### Tela 7 · Pratique
+
+Por que a regra não garante que 7⁶ deixe resto um módulo 7?
+
+a) O expoente é par.
+
+b) Sete não é primo.
+
+c) A base 7 é divisível pelo módulo.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A base 7 é divisível pelo módulo.**
+
+Nesse caso todas as potências positivas da base deixam resto zero.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? A resposta é “1”. Qual justificativa usa os dados desse caso?
+
+a) Nesse caso todas as potências positivas da base deixam resto zero.
+
+b) Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
+
+c) Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.**
+
+Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Aplicar a regra quando o módulo é composto ou quando o primo divide a base.
+
+Condição para recomeçar: Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Aplicar a regra quando o módulo é composto ou quando o primo divide a base.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Aplicar a regra quando o módulo é composto ou quando o primo divide a base.**
+
+Compare o atalho com a regra: Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? A resposta é “1”. Qual justificativa usa os dados desse caso?
+
+a) Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+
+b) Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
+
+c) Nesse caso todas as potências positivas da base deixam resto zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Onze é primo e não divide dois; a potência de expoente dez deixa resto um.**
+
+Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna?
+
+Conferência: Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Por que a regra não garante que 7⁶ deixe resto um módulo 7? A resposta é “A base 7 é divisível pelo módulo.”. Qual justificativa usa os dados desse caso?
+
+a) Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
+
+b) Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+
+c) Nesse caso todas as potências positivas da base deixam resto zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Nesse caso todas as potências positivas da base deixam resto zero.**
+
+Nesse caso todas as potências positivas da base deixam resto zero.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Períodos e repetições de potências”?
+
+a) decompor → reduzir → verificar
+
+b) a^(p−1) ≡ 1 (mod p)
+
+c) soma ponderada mod m
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) a^(p−1) ≡ 1 (mod p)**
+
+Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
+
+Um caso para relembrar: Nesse caso todas as potências positivas da base deixam resto zero.
+
+Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.
+
+b) Aplicar a regra quando o módulo é composto ou quando o primo divide a base.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p.**
+
+A condição da regra é o que decide. Evite este atalho: Aplicar a regra quando o módulo é composto ou quando o primo divide a base.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quais hipóteses permitem usar a^(p−1)≡1 (mod p)?
+
+a) a=p.
+
+b) p primo e p não divide a.
+
+c) p positivo, sem outras condições.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) p primo e p não divide a.**
 
 A primalidade do módulo e a não divisibilidade são as condições do pequeno teorema de Fermat.
 
-5. Qual é o resto de 3¹⁰⁰ por 7?
+</details>
 
-   a) 1.
-   b) 3.
-   c) 4.
+---
 
-Resposta: 4.
+## Ponto 39 · Códigos de verificação e seus limites
 
-3⁶≡1 e 100 deixa resto 4 na divisão por 6. Assim 3¹⁰⁰≡3⁴=81≡4.
+### Tela 1 · Códigos de verificação e seus limites
 
-6. No exemplo p=5 e q=11, quanto valem n e φ(n)?
+Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?
 
-   a) n=16 e φ(n)=10.
-   b) n=55 e φ(n)=40.
-   c) n=40 e φ(n)=55.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: n=55 e φ(n)=40.
+### Tela 2 · Dar nome à ideia
 
-n é o produto dos primos; φ(n) é (5−1)(11−1)=40.
+Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
 
-7. Por que e=3 admite inverso módulo 40?
+**soma ponderada mod m**
 
-   a) Porque mdc(3,40)=1.
-   b) Porque 3 divide 40.
-   c) Porque 40 é primo.
+### Tela 3 · Pratique
 
-Resposta: Porque mdc(3,40)=1.
+Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?
 
-A coprimalidade é exatamente a condição de existência do inverso.
+a) 4
 
-8. Qual d resolve 3d≡1 (mod 40)?
+b) 6
 
-   a) 13.
-   b) 3.
-   c) 27.
+c) 14
 
-Resposta: 27.
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 4**
+
+Os dígitos somam 14 e a redução por dez dá quatro.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? Recupere a condição usada neste caso.
+
+**Em TI.** Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida?
+
+a) Uma que aumente a soma em apenas um.
+
+b) Toda alteração de exatamente um bit.
+
+c) Uma que aumente a soma total em 256.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Uma que aumente a soma total em 256.**
+
+Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência?
+
+**2. Escolha a ferramenta**
+
+Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
+
+**3. Conclua e confira**
+
+4 — Os dígitos somam 14 e a redução por dez dá quatro.
+
+### Tela 7 · Pratique
+
+Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado?
+
+a) Só se o resto original for zero.
+
+b) Não.
+
+c) Sim, sempre.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Não.**
+
+A soma simples não conserva a informação da ordem dos dígitos.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? A resposta é “4”. Qual justificativa usa os dados desse caso?
+
+a) Os dígitos somam 14 e a redução por dez dá quatro.
+
+b) Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+
+c) A soma simples não conserva a informação da ordem dos dígitos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os dígitos somam 14 e a redução por dez dá quatro.**
+
+Os dígitos somam 14 e a redução por dez dá quatro.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tratar o código de verificação como garantia absoluta de integridade.
+
+Condição para recomeçar: Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Tratar o código de verificação como garantia absoluta de integridade.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Tratar o código de verificação como garantia absoluta de integridade.**
+
+Compare o atalho com a regra: Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? A resposta é “Uma que aumente a soma total em 256.”. Qual justificativa usa os dados desse caso?
+
+a) Os dígitos somam 14 e a redução por dez dá quatro.
+
+b) A soma simples não conserva a informação da ordem dos dígitos.
+
+c) Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Adicionar um múltiplo do módulo deixa a classe de resto inalterada.**
+
+Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida?
+
+Conferência: Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado? A resposta é “Não.”. Qual justificativa usa os dados desse caso?
+
+a) Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+
+b) A soma simples não conserva a informação da ordem dos dígitos.
+
+c) Os dígitos somam 14 e a redução por dez dá quatro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A soma simples não conserva a informação da ordem dos dígitos.**
+
+A soma simples não conserva a informação da ordem dos dígitos.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Códigos de verificação e seus limites”?
+
+a) soma ponderada mod m
+
+b) decompor → reduzir → verificar
+
+c) ax ≡ 1 (mod m) ⇔ x é inverso de a
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) soma ponderada mod m**
+
+Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
+
+Um caso para relembrar: A soma simples não conserva a informação da ordem dos dígitos.
+
+Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Tratar o código de verificação como garantia absoluta de integridade.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar.**
+
+A condição da regra é o que decide. Evite este atalho: Tratar o código de verificação como garantia absoluta de integridade.
+
+</details>
+
+### Tela 17 · Pratique
+
+Duas mensagens têm a mesma soma módulo 10. O que podemos concluir?
+
+a) A checagem sozinha não garante que as mensagens sejam iguais.
+
+b) As mensagens são necessariamente iguais.
+
+c) A checagem detecta todo erro possível.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A checagem sozinha não garante que as mensagens sejam iguais.**
+
+Mensagens diferentes podem produzir o mesmo resto; isso é uma colisão da checagem.
+
+</details>
+
+---
+
+## Ponto 40 · Missão: decifrar uma regra de ciclo
+
+### Tela 1 · Missão: decifrar uma regra de ciclo
+
+Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+**decompor → reduzir → verificar**
+
+### Tela 3 · Pratique
+
+Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?
+
+a) 60
+
+b) 16
+
+c) 30
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 30**
+
+O MMC de seis e dez é 30, a menor coincidência posterior.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? Recupere a condição usada neste caso.
+
+**Em TI.** Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar?
+
+a) 2
+
+b) 7
+
+c) −2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 7**
+
+−20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?
+
+**2. Escolha a ferramenta**
+
+Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+**3. Conclua e confira**
+
+30 — O MMC de seis e dez é 30, a menor coincidência posterior.
+
+### Tela 7 · Pratique
+
+Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui?
+
+a) Não há solução.
+
+b) Há uma única solução.
+
+c) Há cinco soluções.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Não há solução.**
+
+O MDC de seis e quinze é três e não divide cinco.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? A resposta é “30”. Qual justificativa usa os dados desse caso?
+
+a) −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+
+b) O MDC de seis e quinze é três e não divide cinco.
+
+c) O MMC de seis e dez é 30, a menor coincidência posterior.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O MMC de seis e dez é 30, a menor coincidência posterior.**
+
+O MMC de seis e dez é 30, a menor coincidência posterior.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar uma regra de inversão sem conferir se o MDC vale um.
+
+Condição para recomeçar: Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Usar uma regra de inversão sem conferir se o MDC vale um.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Usar uma regra de inversão sem conferir se o MDC vale um.**
+
+Compare o atalho com a regra: Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) O MDC de seis e quinze é três e não divide cinco.
+
+b) −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+
+c) O MMC de seis e dez é 30, a menor coincidência posterior.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.**
+
+−20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar?
+
+Conferência: −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui? A resposta é “Não há solução.”. Qual justificativa usa os dados desse caso?
+
+a) O MDC de seis e quinze é três e não divide cinco.
+
+b) O MMC de seis e dez é 30, a menor coincidência posterior.
+
+c) −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O MDC de seis e quinze é três e não divide cinco.**
+
+O MDC de seis e quinze é três e não divide cinco.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Missão: decifrar uma regra de ciclo”?
+
+a) ax ≡ 1 (mod m) ⇔ x é inverso de a
+
+b) ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1
+
+c) decompor → reduzir → verificar
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) decompor → reduzir → verificar**
+
+Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+Um caso para relembrar: O MDC de seis e quinze é três e não divide cinco.
+
+Experimento de RSA didático com números pequenos: p = 5 e q = 11 dão n = 55 e φ(n) = 40. Escolha e = 3, coprimo com 40, e d = 27, pois 3·27 ≡ 1 módulo 40. A transformação da mensagem 7 dá 7³ mod 55 = 13. Reaplicar a potência com o expoente 27 devolve 7. É um modelo matemático de sala de aula, sem aplicação como proteção real.
+
+Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.
+
+c) Usar uma regra de inversão sem conferir se o MDC vale um.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.**
+
+A condição da regra é o que decide. Evite este atalho: Usar uma regra de inversão sem conferir se o MDC vale um.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual d resolve 3d≡1 (mod 40)?
+
+a) 13.
+
+b) 3.
+
+c) 27.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 27.**
 
 3·27=81=2·40+1.
 
-9. Quanto vale 7³ mod 55?
+</details>
 
-   a) 18.
-   b) 13.
-   c) 7.
+---
 
-Resposta: 13.
+## Ponto 41 · Contar alternativas sem repetir
 
-7³=343=6·55+13.
+### Tela 1 · Contar alternativas sem repetir
 
-10. Na missão RSA didática, quais módulos têm papéis diferentes?
+Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?
 
-   a) 55 para as mensagens e 40 para relacionar os expoentes.
-   b) 40 para as mensagens e 55 para os expoentes.
-   c) Apenas o módulo 3 é utilizado.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 55 para as mensagens e 40 para relacionar os expoentes.
+### Tela 2 · Dar nome à ideia
 
-O produto n=pq é o módulo da exponenciação; φ(n) orienta a escolha dos expoentes inversos.
+Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
 
-Referência: Rosen, 6ª ed., §3.7
+**opções disjuntas: total = a + b**
 
-## 13. Contar sem listar: soma e produto
+### Tela 3 · Pratique
 
-Um sistema oferece três perfis e quatro temas de tela. É diferente escolher um perfil e um tema de escolher apenas um item de duas listas alternativas.
+Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?
 
-Se uma tarefa possui etapas sucessivas com n₁,n₂,… possibilidades em cada ramo, o princípio multiplicativo conta o produto dessas quantidades quando a quantidade de opções de cada etapa é a mesma em todos os ramos anteriores. Para alternativas disjuntas, o princípio aditivo soma as quantidades. Se as alternativas se sobrepõem, a soma simples conta repetições. Uma sequência de n bits tem 2ⁿ possibilidades; uma posição fixa reduz o número de escolhas livres.
+a) 3
 
-Organizar resultados como pares ou caminhos de uma árvore faz cada resultado corresponder a uma escolha em cada etapa. Para alternativas disjuntas, cada resultado pertence a exatamente uma categoria, por isso somar não cria duplicatas. A correspondência entre o modelo e o que se deseja contar deve ser justificada.
+b) 7
 
-### Exemplo guiado
+c) 12
 
-Uma identificação possui duas letras de um alfabeto de 4 letras, seguidas por um dígito decimal. Repetições são permitidas.
+<details>
+<summary>Resposta comentada</summary>
 
-Há 4 escolhas na primeira posição, 4 na segunda e 10 na terceira: 4·4·10=160 identificações.
+**b) 7**
 
-Se as letras precisassem ser distintas, a segunda posição teria 3 escolhas, dando 4·3·10=120. A regra mudou porque a restrição mudou.
+Cada filme está em uma única categoria, então somamos três e quatro.
 
-### Atenção
+</details>
 
-Multiplicar não exige probabilidades independentes; exige uma contagem correta de opções por ramo. Se o número varia entre ramos, separe casos e some os produtos correspondentes.
+### Tela 4 · A mesma ideia em dois cenários
 
-### Aplicação
+**No dia a dia.** Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? Recupere a condição usada neste caso.
 
-Modele senhas, rotas e configurações descrevendo primeiro posições, opções e restrições. Não faça uma conta antes de decidir se a ordem ou a repetição gera resultados diferentes.
+**Em TI.** Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? Identifique onde a mesma condição aparece.
 
-### Exercícios comentados
+### Tela 5 · Pratique
 
-1. Há 3 perfis e 4 temas. Quantos pares perfil-tema existem?
+Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem?
 
-   a) 7.
-   b) 16.
-   c) 12.
+a) 7
 
-Resposta: 12.
+b) 10
 
-Para cada perfil há quatro temas: 3·4=12.
+c) 5
 
-2. Escolhe-se um único item entre 5 livros e 3 revistas, todos distintos. Quantas opções há?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 2.
-   b) 8.
-   c) 15.
+**a) 7**
 
-Resposta: 8.
+A pessoa só abre um arquivo. As duas listas não se sobrepõem.
 
-As categorias são disjuntas e a escolha é de um único item, então somamos 5+3.
+</details>
 
-3. Quantas sequências de quatro bits existem?
+### Tela 6 · Exemplo guiado
 
-   a) 16.
-   b) 8.
-   c) 4.
+**1. Leia a situação**
 
-Resposta: 16.
+Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?
 
-Cada posição tem duas opções: 2⁴=16.
+**2. Escolha a ferramenta**
 
-4. Quantas sequências de quatro bits começam por 1?
+Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
 
-   a) 16.
-   b) 4.
-   c) 8.
+**3. Conclua e confira**
 
-Resposta: 8.
+7 — Cada filme está em uma única categoria, então somamos três e quatro.
 
-A primeira posição está fixa e três ficam livres: 2³=8.
+### Tela 7 · Pratique
 
-5. Um código de duas letras usa um alfabeto de 5 letras, com repetição. Quantos códigos existem?
+Qual condição deve valer para somar dois grupos sem nenhum ajuste?
 
-   a) 10.
-   b) 25.
-   c) 20.
+a) Os grupos têm o mesmo tamanho.
 
-Resposta: 25.
+b) Uma opção deve acontecer depois da outra.
 
-São 5 opções em cada posição: 5²=25.
+c) Nenhum resultado pertence aos dois.
 
-6. E se as duas letras do código anterior precisarem ser distintas?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 20.
-   b) 25.
-   c) 10.
+**c) Nenhum resultado pertence aos dois.**
 
-Resposta: 20.
+Se houver interseção, a soma conta os itens repetidos mais de uma vez.
 
-Depois da primeira escolha, restam quatro letras: 5·4=20.
+</details>
 
-7. Por que somar tamanhos de categorias que se sobrepõem pode dar errado?
+### Tela 8 · Pratique
 
-   a) Porque o princípio aditivo nunca funciona.
-   b) Porque toda sobreposição é vazia.
-   c) Um resultado pode ser contado mais de uma vez.
+O caso dizia: Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? A resposta é “7”. Qual justificativa usa os dados desse caso?
 
-Resposta: Um resultado pode ser contado mais de uma vez.
+a) Se houver interseção, a soma conta os itens repetidos mais de uma vez.
+
+b) Cada filme está em uma única categoria, então somamos três e quatro.
+
+c) A pessoa só abre um arquivo. As duas listas não se sobrepõem.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Cada filme está em uma única categoria, então somamos três e quatro.**
+
+Cada filme está em uma única categoria, então somamos três e quatro.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar grupos com membros em comum sem descontar duplicatas.
+
+Condição para recomeçar: Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Somar grupos com membros em comum sem descontar duplicatas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Somar grupos com membros em comum sem descontar duplicatas.**
+
+Compare o atalho com a regra: Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) A pessoa só abre um arquivo. As duas listas não se sobrepõem.
+
+b) Cada filme está em uma única categoria, então somamos três e quatro.
+
+c) Se houver interseção, a soma conta os itens repetidos mais de uma vez.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A pessoa só abre um arquivo. As duas listas não se sobrepõem.**
+
+A pessoa só abre um arquivo. As duas listas não se sobrepõem.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem?
+
+Conferência: A pessoa só abre um arquivo. As duas listas não se sobrepõem.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual condição deve valer para somar dois grupos sem nenhum ajuste? A resposta é “Nenhum resultado pertence aos dois.”. Qual justificativa usa os dados desse caso?
+
+a) Cada filme está em uma única categoria, então somamos três e quatro.
+
+b) A pessoa só abre um arquivo. As duas listas não se sobrepõem.
+
+c) Se houver interseção, a soma conta os itens repetidos mais de uma vez.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se houver interseção, a soma conta os itens repetidos mais de uma vez.**
+
+Se houver interseção, a soma conta os itens repetidos mais de uma vez.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Contar alternativas sem repetir”?
+
+a) total = a·b
+
+b) opções disjuntas: total = a + b
+
+c) com repetição: a^n para n posições de a símbolos
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) opções disjuntas: total = a + b**
+
+Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
+
+Um caso para relembrar: Se houver interseção, a soma conta os itens repetidos mais de uma vez.
+
+Referência: Rosen, 6ª ed., §5.1. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.
+
+b) Somar grupos com membros em comum sem descontar duplicatas.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.**
+
+A condição da regra é o que decide. Evite este atalho: Somar grupos com membros em comum sem descontar duplicatas.
+
+</details>
+
+### Tela 17 · Pratique
+
+Por que somar tamanhos de categorias que se sobrepõem pode dar errado?
+
+a) Porque toda sobreposição é vazia.
+
+b) Um resultado pode ser contado mais de uma vez.
+
+c) Porque o princípio aditivo nunca funciona.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Um resultado pode ser contado mais de uma vez.**
 
 A soma simples pressupõe categorias disjuntas; a interseção exige correção.
 
-8. Quantos códigos têm duas letras de um alfabeto de 4 letras e um dígito, com repetições?
+</details>
 
-   a) 18.
-   b) 160.
-   c) 120.
+---
 
-Resposta: 160.
+## Ponto 42 · Princípio do produto e árvores de escolhas
 
-O produto é 4·4·10.
+### Tela 1 · Princípio do produto e árvores de escolhas
 
-9. Se as duas letras desse código forem distintas, quantos códigos restam?
+Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?
 
-   a) 120.
-   b) 160.
-   c) 80.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 120.
+### Tela 2 · Dar nome à ideia
 
-A segunda letra tem três opções, portanto 4·3·10=120.
+Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
 
-10. Quando as quantidades de opções variam entre ramos, qual estratégia é segura?
+**total = a·b**
 
-   a) Multiplicar sempre os maiores números encontrados.
-   b) Ignorar as restrições.
-   c) Separar casos disjuntos e somar os produtos corretos de cada caso.
+### Tela 3 · Pratique
 
-Resposta: Separar casos disjuntos e somar os produtos corretos de cada caso.
+Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?
+
+a) 6
+
+b) 5
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 6**
+
+Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? Recupere a condição usada neste caso.
+
+**Em TI.** Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita?
+
+a) 7
+
+b) 4
+
+c) 12
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 12**
+
+Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?
+
+**2. Escolha a ferramenta**
+
+Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
+
+**3. Conclua e confira**
+
+6 — Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+
+### Tela 7 · Pratique
+
+Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas?
+
+a) Dobrar a maior quantidade, 2·5.
+
+b) Somar 3 + 5.
+
+c) Multiplicar 3·5.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Somar 3 + 5.**
+
+A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+
+b) Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+
+c) A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.**
+
+Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar as escolhas de cada etapa quando o resultado precisa de todas.
+
+Condição para recomeçar: Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Somar as escolhas de cada etapa quando o resultado precisa de todas.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Somar as escolhas de cada etapa quando o resultado precisa de todas.**
+
+Compare o atalho com a regra: Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? A resposta é “12”. Qual justificativa usa os dados desse caso?
+
+a) Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+
+b) A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+c) Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.**
+
+Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita?
+
+Conferência: Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas? A resposta é “Somar 3 + 5.”. Qual justificativa usa os dados desse caso?
+
+a) Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+
+b) A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+c) Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.**
+
+A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Princípio do produto e árvores de escolhas”?
+
+a) total = a·b
+
+b) opções disjuntas: total = a + b
+
+c) com repetição: a^n para n posições de a símbolos
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) total = a·b**
+
+Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
+
+Um caso para relembrar: A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+Referência: Rosen, 6ª ed., §5.1. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Somar as escolhas de cada etapa quando o resultado precisa de todas.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.**
+
+A condição da regra é o que decide. Evite este atalho: Somar as escolhas de cada etapa quando o resultado precisa de todas.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quando as quantidades de opções variam entre ramos, qual estratégia é segura?
+
+a) Separar casos disjuntos e somar os produtos corretos de cada caso.
+
+b) Multiplicar sempre os maiores números encontrados.
+
+c) Ignorar as restrições.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Separar casos disjuntos e somar os produtos corretos de cada caso.**
 
 Uma árvore de escolhas ou uma separação de casos evita contar caminhos inexistentes.
 
-Referência: Rosen, 6ª ed., §5.1
+</details>
 
-## 14. Permutações e arranjos: quando a ordem importa
+---
 
-Escolher três pessoas para uma equipe não é a mesma tarefa que escolher presidente, secretário e tesoureiro. Na segunda, trocar pessoas de cargo altera o resultado.
+## Ponto 43 · Senhas didáticas, repetição e espaços de escolha
 
-Para n objetos distintos, uma permutação dos n objetos tem n! possibilidades. Uma escolha ordenada de r objetos distintos, sem reposição, tem P(n,r)=n!/(n−r)!, para 0≤r≤n. Se há grupos de objetos indistinguíveis com tamanhos n₁,…,nₖ e soma n, as ordenações distintas são n!/(n₁!⋯nₖ!). Já uma sequência de r posições com n opções em cada uma, permitindo repetição, possui nʳ possibilidades. A fórmula depende do modelo, não do nome usado pelo enunciado.
+### Tela 1 · Senhas didáticas, repetição e espaços de escolha
 
-Sem reposição, as opções diminuem: n na primeira posição, n−1 na segunda e assim por diante. Para objetos repetidos, marcar artificialmente objetos iguais conta cada arranjo várias vezes; dividir pelas permutações internas de cada grupo remove essa multiplicidade.
+Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?
 
-### Exemplo guiado
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Quantas palavras distintas podem ser feitas com todas as letras de ARARA? São cinco letras, com A repetido três vezes e R duas.
+### Tela 2 · Dar nome à ideia
 
-Se cada cópia fosse rotulada, teríamos 5! ordenações. Cada palavra sem rótulos aparece 3!·2! vezes nessa contagem.
+Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
 
-O total é 5!/(3!·2!)=10. Não exigimos que a palavra exista no dicionário; contamos sequências de letras.
+**com repetição: a^n para n posições de a símbolos**
 
-### Atenção
+### Tela 3 · Pratique
 
-Não use n! para uma escolha ordenada que ocupa apenas r posições. E dividir por r! só faz sentido quando as r! ordens contadas representam o mesmo resultado não ordenado.
+Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?
 
-### Aplicação
+a) 6
 
-Distinga cargos, pódios, posições em fila e conjuntos de pessoas. Declare se objetos repetidos são realmente indistinguíveis ou apenas têm características iguais.
+b) 3
 
-### Exercícios comentados
+c) 8
 
-1. Quantas filas existem com quatro pessoas distintas?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 4.
-   b) 24.
-   c) 16.
+**c) 8**
 
-Resposta: 24.
+Cada posição oferece duas escolhas, então 2·2·2 = 8.
 
-São 4!=4·3·2·1=24 ordenações.
+</details>
 
-2. Quantos pódios de três posições podem ser formados com seis pessoas distintas, sem empates?
+### Tela 4 · A mesma ideia em dois cenários
 
-   a) 120.
-   b) 20.
-   c) 216.
+**No dia a dia.** Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? Recupere a condição usada neste caso.
 
-Resposta: 120.
+**Em TI.** Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? Identifique onde a mesma condição aparece.
 
-As posições têm 6,5 e 4 opções: 6·5·4=120.
+### Tela 5 · Pratique
 
-3. Quanto vale P(5,2)?
+Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há?
 
-   a) 10.
-   b) 25.
-   c) 20.
+a) 3
 
-Resposta: 20.
+b) 6
 
-Escolhemos dois objetos em ordem, sem reposição: 5·4=20.
+c) 9
 
-4. Quantas sequências de três posições usam quatro símbolos com repetição permitida?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 12.
-   b) 64.
-   c) 24.
+**b) 6**
 
-Resposta: 64.
+Há três opções para a primeira posição e duas para a segunda.
 
-Cada posição tem quatro opções: 4³=64.
+</details>
 
-5. Quantas ordenações distintas possuem as letras de ARARA?
+### Tela 6 · Exemplo guiado
 
-   a) 10.
-   b) 120.
-   c) 20.
+**1. Leia a situação**
 
-Resposta: 10.
+Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há?
 
-Divida 5! por 3! para os A e 2! para os R.
+**2. Escolha a ferramenta**
 
-6. Quantas ordenações distintas possuem as letras de CASA?
+Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
 
-   a) 24.
-   b) 6.
-   c) 12.
+**3. Conclua e confira**
 
-Resposta: 12.
+8 — Cada posição oferece duas escolhas, então 2·2·2 = 8.
 
-Há quatro letras com A repetido duas vezes: 4!/2!=12.
+### Tela 7 · Pratique
 
-7. Quanto vale 0!?
+Os números 012 e 120 contam como o mesmo código de três dígitos?
 
-   a) Não existe.
-   b) 1.
-   c) 0.
+a) Não, os símbolos aparecem em posições diferentes.
 
-Resposta: 1.
+b) Sim, porque contêm os mesmos dígitos.
 
-Há uma única ordenação vazia, compatível com a definição recursiva do fatorial.
+c) Sim, porque ambos têm comprimento três.
 
-8. Escolher presidente e secretário entre cinco pessoas exige qual contagem?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 5·4.
-   b) 5+4.
-   c) 5·5, sem restrição.
+**a) Não, os símbolos aparecem em posições diferentes.**
 
-Resposta: 5·4.
+O código registra uma sequência, e a ordem faz parte do resultado.
 
-Os cargos distinguem as posições e a mesma pessoa não ocupa ambos nessa escolha.
+</details>
 
-9. Por que dividimos por 3!·2! em ARARA?
+### Tela 8 · Pratique
 
-   a) Porque a ordem nunca importa em palavras.
-   b) Porque há somente duas letras.
-   c) Porque trocar cópias dos A e dos R não altera a palavra sem rótulos.
+O caso dizia: Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? A resposta é “8”. Qual justificativa usa os dados desse caso?
 
-Resposta: Porque trocar cópias dos A e dos R não altera a palavra sem rótulos.
+a) Há três opções para a primeira posição e duas para a segunda.
 
-A divisão corrige as múltiplas rotulações artificiais de um mesmo resultado.
+b) O código registra uma sequência, e a ordem faz parte do resultado.
 
-10. Quantas ordenações de ABCDE começam por A?
+c) Cada posição oferece duas escolhas, então 2·2·2 = 8.
 
-   a) 5.
-   b) 24.
-   c) 120.
+<details>
+<summary>Resposta comentada</summary>
 
-Resposta: 24.
+**c) Cada posição oferece duas escolhas, então 2·2·2 = 8.**
+
+Cada posição oferece duas escolhas, então 2·2·2 = 8.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar o mesmo número de opções em todas as posições quando a repetição está proibida.
+
+Condição para recomeçar: Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Usar o mesmo número de opções em todas as posições quando a repetição está proibida.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Usar o mesmo número de opções em todas as posições quando a repetição está proibida.**
+
+Compare o atalho com a regra: Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) O código registra uma sequência, e a ordem faz parte do resultado.
+
+b) Há três opções para a primeira posição e duas para a segunda.
+
+c) Cada posição oferece duas escolhas, então 2·2·2 = 8.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Há três opções para a primeira posição e duas para a segunda.**
+
+Há três opções para a primeira posição e duas para a segunda.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há?
+
+Conferência: Há três opções para a primeira posição e duas para a segunda.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Os números 012 e 120 contam como o mesmo código de três dígitos? A resposta é “Não, os símbolos aparecem em posições diferentes.”. Qual justificativa usa os dados desse caso?
+
+a) O código registra uma sequência, e a ordem faz parte do resultado.
+
+b) Cada posição oferece duas escolhas, então 2·2·2 = 8.
+
+c) Há três opções para a primeira posição e duas para a segunda.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O código registra uma sequência, e a ordem faz parte do resultado.**
+
+O código registra uma sequência, e a ordem faz parte do resultado.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Senhas didáticas, repetição e espaços de escolha”?
+
+a) total = a·b
+
+b) opções disjuntas: total = a + b
+
+c) com repetição: a^n para n posições de a símbolos
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) com repetição: a^n para n posições de a símbolos**
+
+Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
+
+Um caso para relembrar: O código registra uma sequência, e a ordem faz parte do resultado.
+
+Referência: Rosen, 6ª ed., §5.1. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.
+
+c) Usar o mesmo número de opções em todas as posições quando a repetição está proibida.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes.**
+
+A condição da regra é o que decide. Evite este atalho: Usar o mesmo número de opções em todas as posições quando a repetição está proibida.
+
+</details>
+
+### Tela 17 · Pratique
+
+Se as duas letras desse código forem distintas, quantos códigos restam?
+
+a) 160.
+
+b) 80.
+
+c) 120.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 120.**
+
+A segunda letra tem três opções, portanto 4·3·10=120.
+
+</details>
+
+---
+
+## Ponto 44 · Permutações: coloque todos em ordem
+
+### Tela 1 · Permutações: coloque todos em ordem
+
+Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+**P(n,n) = n!**
+
+### Tela 3 · Pratique
+
+Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?
+
+a) 10
+
+b) 24
+
+c) 16
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 24**
+
+As opções são 4·3·2·1, que totalizam 24.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? Recupere a condição usada neste caso.
+
+**Em TI.** Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem?
+
+a) 120
+
+b) 25
+
+c) 60
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 120**
+
+Ordenar as cinco operações dá 5! = 120.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?
+
+**2. Escolha a ferramenta**
+
+Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+**3. Conclua e confira**
+
+24 — As opções são 4·3·2·1, que totalizam 24.
+
+### Tela 7 · Pratique
+
+Quantas ordens diferentes há para três cartões diferentes?
+
+a) 9
+
+b) 3
+
+c) 6
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 6**
+
+Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? A resposta é “24”. Qual justificativa usa os dados desse caso?
+
+a) Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+b) As opções são 4·3·2·1, que totalizam 24.
+
+c) Ordenar as cinco operações dá 5! = 120.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) As opções são 4·3·2·1, que totalizam 24.**
+
+As opções são 4·3·2·1, que totalizam 24.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar nⁿ embora nenhum objeto possa aparecer duas vezes.
+
+Condição para recomeçar: Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Usar nⁿ embora nenhum objeto possa aparecer duas vezes.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Usar nⁿ embora nenhum objeto possa aparecer duas vezes.**
+
+Compare o atalho com a regra: Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? A resposta é “120”. Qual justificativa usa os dados desse caso?
+
+a) Ordenar as cinco operações dá 5! = 120.
+
+b) As opções são 4·3·2·1, que totalizam 24.
+
+c) Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Ordenar as cinco operações dá 5! = 120.**
+
+Ordenar as cinco operações dá 5! = 120.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem?
+
+Conferência: Ordenar as cinco operações dá 5! = 120.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Quantas ordens diferentes há para três cartões diferentes? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) As opções são 4·3·2·1, que totalizam 24.
+
+b) Ordenar as cinco operações dá 5! = 120.
+
+c) Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Há três escolhas para a primeira posição, duas para a segunda e uma para a última.**
+
+Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Permutações: coloque todos em ordem”?
+
+a) n!/(m₁!·m₂!·…)
+
+b) P(n,n) = n!
+
+c) P(n,r) = n!/(n−r)!
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) P(n,n) = n!**
+
+Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+Um caso para relembrar: Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+Referência: Rosen, 6ª ed., §§5.3 e 5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.
+
+b) Usar nⁿ embora nenhum objeto possa aparecer duas vezes.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.**
+
+A condição da regra é o que decide. Evite este atalho: Usar nⁿ embora nenhum objeto possa aparecer duas vezes.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quantas ordenações de ABCDE começam por A?
+
+a) 5.
+
+b) 24.
+
+c) 120.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 24.**
 
 A primeira posição está fixa; as quatro restantes podem ser permutadas de 4! formas.
 
-Referência: Rosen, 6ª ed., §§5.3 e 5.5
+</details>
 
-## 15. Combinações e coeficientes binomiais
+---
 
-A equipe {Ana,Bia,Caio} é a mesma se os nomes forem listados em outra ordem. Uma contagem que distingue essas listas precisa ser corrigida antes de contar equipes.
+## Ponto 45 · Arranjos: escolher e ordenar só algumas posições
 
-Uma seleção de r objetos entre n distintos, sem ordem e sem reposição, tem C(n,r)=n!/[r!(n−r)!] possibilidades. Vale C(n,r)=C(n,n−r), pois escolher quem entra determina quem fica fora. A identidade de Pascal é C(n,r)=C(n−1,r−1)+C(n−1,r), nos índices aplicáveis. No desenvolvimento de (x+y)ⁿ, o coeficiente de xⁿ⁻ʳyʳ é C(n,r). Quando são escolhidos r objetos indistinguíveis de n tipos, com repetição permitida e sem limites por tipo, a contagem é C(n+r−1,r).
+### Tela 1 · Arranjos: escolher e ordenar só algumas posições
 
-Uma escolha ordenada de r objetos conta cada subconjunto r! vezes, uma por ordem interna; dividir corrige a multiplicidade. Na identidade de Pascal, separe as seleções que incluem um objeto fixado das que não incluem. As categorias são disjuntas e cobrem todas as possibilidades.
+Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?
 
-### Exemplo guiado
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Escolher três pessoas entre oito, sem cargos, é uma seleção sem ordem.
+### Tela 2 · Dar nome à ideia
 
-A contagem ordenada 8·7·6 conta a mesma equipe de 3!=6 maneiras. Dividindo: C(8,3)=56.
+Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
 
-Confira pela divisão de casos sobre uma pessoa fixa: C(7,2)+C(7,3)=21+35=56. As duas justificativas descrevem a mesma família de equipes.
+**P(n,r) = n!/(n−r)!**
 
-### Atenção
+### Tela 3 · Pratique
 
-C(n,r) não serve automaticamente para posições distintas ou para escolhas com repetição. Antes da fórmula, escreva se a ordem importa, se objetos podem se repetir e se há limites por tipo.
+Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?
 
-### Aplicação
+a) 60
 
-Use combinações para comissões, amostras sem ordem e coeficientes. Para misturas de tipos com repetição, estabeleça explicitamente se as cópias de cada tipo são indistinguíveis.
+b) 10
 
-### Exercícios comentados
+c) 120
 
-1. Quanto vale C(8,3)?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 56.
-   b) 336.
-   c) 24.
+**a) 60**
 
-Resposta: 56.
+Há 5·4·3 atribuições aos três lugares distintos.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? Recupere a condição usada neste caso.
+
+**Em TI.** Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há?
+
+a) 15
+
+b) 36
+
+c) 30
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 30**
+
+A posição de cima tem seis opções e a de baixo tem cinco.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem?
+
+**2. Escolha a ferramenta**
+
+Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
+
+**3. Conclua e confira**
+
+60 — Há 5·4·3 atribuições aos três lugares distintos.
+
+### Tela 7 · Pratique
+
+Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro?
+
+a) 4·3·2·1
+
+b) 4·3
+
+c) 4·4
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 4·3**
+
+Preenchemos somente duas posições, sem repetir a pessoa.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? A resposta é “60”. Qual justificativa usa os dados desse caso?
+
+a) Há 5·4·3 atribuições aos três lugares distintos.
+
+b) A posição de cima tem seis opções e a de baixo tem cinco.
+
+c) Preenchemos somente duas posições, sem repetir a pessoa.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Há 5·4·3 atribuições aos três lugares distintos.**
+
+Há 5·4·3 atribuições aos três lugares distintos.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tratar primeiro e segundo lugares como um grupo sem ordem.
+
+Condição para recomeçar: Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Tratar primeiro e segundo lugares como um grupo sem ordem.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Tratar primeiro e segundo lugares como um grupo sem ordem.**
+
+Compare o atalho com a regra: Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? A resposta é “30”. Qual justificativa usa os dados desse caso?
+
+a) Há 5·4·3 atribuições aos três lugares distintos.
+
+b) Preenchemos somente duas posições, sem repetir a pessoa.
+
+c) A posição de cima tem seis opções e a de baixo tem cinco.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A posição de cima tem seis opções e a de baixo tem cinco.**
+
+A posição de cima tem seis opções e a de baixo tem cinco.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há?
+
+Conferência: A posição de cima tem seis opções e a de baixo tem cinco.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro? A resposta é “4·3”. Qual justificativa usa os dados desse caso?
+
+a) A posição de cima tem seis opções e a de baixo tem cinco.
+
+b) Preenchemos somente duas posições, sem repetir a pessoa.
+
+c) Há 5·4·3 atribuições aos três lugares distintos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Preenchemos somente duas posições, sem repetir a pessoa.**
+
+Preenchemos somente duas posições, sem repetir a pessoa.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Arranjos: escolher e ordenar só algumas posições”?
+
+a) P(n,r) = n!/(n−r)!
+
+b) n!/(m₁!·m₂!·…)
+
+c) P(n,n) = n!
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) P(n,r) = n!/(n−r)!**
+
+Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
+
+Um caso para relembrar: Preenchemos somente duas posições, sem repetir a pessoa.
+
+Referência: Rosen, 6ª ed., §§5.3 e 5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Tratar primeiro e segundo lugares como um grupo sem ordem.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas.**
+
+A condição da regra é o que decide. Evite este atalho: Tratar primeiro e segundo lugares como um grupo sem ordem.
+
+</details>
+
+### Tela 17 · Pratique
+
+Escolher presidente e secretário entre cinco pessoas exige qual contagem?
+
+a) 5·4.
+
+b) 5+4.
+
+c) 5·5, sem restrição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 5·4.**
+
+Os cargos distinguem as posições e a mesma pessoa não ocupa ambos nessa escolha.
+
+</details>
+
+---
+
+## Ponto 46 · Permutações com objetos indistinguíveis
+
+### Tela 1 · Permutações com objetos indistinguíveis
+
+Quantas sequências distintas podem ser feitas com três adesivos A, A, B?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+**n!/(m₁!·m₂!·…)**
+
+### Tela 3 · Pratique
+
+Quantas sequências distintas podem ser feitas com três adesivos A, A, B?
+
+a) 6
+
+b) 2
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 3**
+
+As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Quantas sequências distintas podem ser feitas com três adesivos A, A, B? Recupere a condição usada neste caso.
+
+**Em TI.** Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem?
+
+a) 12
+
+b) 6
+
+c) 24
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 6**
+
+Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Quantas sequências distintas podem ser feitas com três adesivos A, A, B?
+
+**2. Escolha a ferramenta**
+
+Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+**3. Conclua e confira**
+
+3 — As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+
+### Tela 7 · Pratique
+
+Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes?
+
+a) Dividir 4! por 3!.
+
+b) Dividir 4! por 4!.
+
+c) Multiplicar 4! por 3!.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Dividir 4! por 3!.**
+
+As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Quantas sequências distintas podem ser feitas com três adesivos A, A, B? A resposta é “3”. Qual justificativa usa os dados desse caso?
+
+a) Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+
+b) As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+c) As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.**
+
+As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.
+
+Condição para recomeçar: Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.**
+
+Compare o atalho com a regra: Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+b) Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+
+c) As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.**
+
+Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem?
+
+Conferência: Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes? A resposta é “Dividir 4! por 3!.”. Qual justificativa usa os dados desse caso?
+
+a) As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+b) As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+
+c) Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.**
+
+As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Permutações com objetos indistinguíveis”?
+
+a) P(n,n) = n!
+
+b) P(n,r) = n!/(n−r)!
+
+c) n!/(m₁!·m₂!·…)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) n!/(m₁!·m₂!·…)**
+
+Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+Um caso para relembrar: As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+Referência: Rosen, 6ª ed., §§5.3 e 5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.
+
+c) Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.**
+
+A condição da regra é o que decide. Evite este atalho: Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quantas ordenações distintas possuem as letras de ARARA?
+
+a) 120.
+
+b) 20.
+
+c) 10.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 10.**
+
+Divida 5! por 3! para os A e 2! para os R.
+
+</details>
+
+---
+
+## Ponto 47 · Combinações: montar grupos sem ordem
+
+### Tela 1 · Combinações: montar grupos sem ordem
+
+Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+**C(n,r) = P(n,r)/r!**
+
+### Tela 3 · Pratique
+
+Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?
+
+a) 25
+
+b) 10
+
+c) 20
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 10**
+
+Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? Recupere a condição usada neste caso.
+
+**Em TI.** Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher?
+
+a) 20
+
+b) 120
+
+c) 18
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 20**
+
+Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?
+
+**2. Escolha a ferramenta**
+
+Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+**3. Conclua e confira**
+
+10 — Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+
+### Tela 7 · Pratique
+
+Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem?
+
+a) 12
+
+b) 16
+
+c) 6
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 6**
+
+O produto 4·3 conta cada dupla duas vezes.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? A resposta é “10”. Qual justificativa usa os dados desse caso?
+
+a) O produto 4·3 conta cada dupla duas vezes.
+
+b) Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+
+c) Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.**
+
+Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Contar o grupo em todas as ordens como se fossem grupos diferentes.
+
+Condição para recomeçar: Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Contar o grupo em todas as ordens como se fossem grupos diferentes.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Contar o grupo em todas as ordens como se fossem grupos diferentes.**
+
+Compare o atalho com a regra: Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? A resposta é “20”. Qual justificativa usa os dados desse caso?
+
+a) Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+
+b) Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+
+c) O produto 4·3 conta cada dupla duas vezes.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.**
+
+Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher?
+
+Conferência: Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+
+b) Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+
+c) O produto 4·3 conta cada dupla duas vezes.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O produto 4·3 conta cada dupla duas vezes.**
+
+O produto 4·3 conta cada dupla duas vezes.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Combinações: montar grupos sem ordem”?
+
+a) C(n,r) = C(n,n−r)
+
+b) C(n,r) = P(n,r)/r!
+
+c) coeficiente = C(n,r)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) C(n,r) = P(n,r)/r!**
+
+Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+Um caso para relembrar: O produto 4·3 conta cada dupla duas vezes.
+
+Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.
+
+b) Contar o grupo em todas as ordens como se fossem grupos diferentes.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.**
+
+A condição da regra é o que decide. Evite este atalho: Contar o grupo em todas as ordens como se fossem grupos diferentes.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quanto vale C(8,3)?
+
+a) 24.
+
+b) 56.
+
+c) 336.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 56.**
 
 8·7·6 dividido por 3·2·1 resulta em 56.
 
-2. Quantos pares sem ordem podem ser escolhidos entre cinco pessoas?
+</details>
 
-   a) 20.
-   b) 25.
-   c) 10.
+---
 
-Resposta: 10.
+## Ponto 48 · Complemento e simetria das combinações
 
-C(5,2)=5·4/2=10.
+### Tela 1 · Complemento e simetria das combinações
 
-3. Quanto vale C(6,0)?
+Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem?
 
-   a) 6.
-   b) 1.
-   c) 0.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 1.
+### Tela 2 · Dar nome à ideia
 
-Há um único subconjunto vazio.
+Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
 
-4. Quanto vale C(6,6)?
+**C(n,r) = C(n,n−r)**
 
-   a) 1.
-   b) 6.
-   c) 720.
+### Tela 3 · Pratique
 
-Resposta: 1.
+Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem?
 
-Existe uma única seleção que inclui todos os seis objetos.
+a) Escolher as duas que não serão convocadas.
 
-5. Qual igualdade expressa a simetria das combinações?
+b) Escolher uma ordem para as oito convocadas.
 
-   a) C(n,r)=nʳ, sempre.
-   b) C(n,r)=r!.
-   c) C(n,r)=C(n,n−r).
+c) Escolher quaisquer dez pessoas novamente.
 
-Resposta: C(n,r)=C(n,n−r).
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Escolher as duas que não serão convocadas.**
+
+Cada convocação determina uma única dupla de fora e vice-versa.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem? Recupere a condição usada neste caso.
+
+**Em TI.** De oito arquivos, o sistema vai manter seis. Quantos conjuntos podem ser mantidos? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+De oito arquivos, o sistema vai manter seis. Quantos conjuntos podem ser mantidos?
+
+a) 48
+
+b) 56
+
+c) 28
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 28**
+
+Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem?
+
+**2. Escolha a ferramenta**
+
+Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
+
+**3. Conclua e confira**
+
+Escolher as duas que não serão convocadas. — Cada convocação determina uma única dupla de fora e vice-versa.
+
+### Tela 7 · Pratique
+
+Qual é C(7,0), o número de maneiras de escolher nenhum item?
+
+a) 7
+
+b) 1
+
+c) 0
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 1**
+
+Existe exatamente um subconjunto vazio.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem? A resposta é “Escolher as duas que não serão convocadas.”. Qual justificativa usa os dados desse caso?
+
+a) Cada convocação determina uma única dupla de fora e vice-versa.
+
+b) Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+
+c) Existe exatamente um subconjunto vazio.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Cada convocação determina uma única dupla de fora e vice-versa.**
+
+Cada convocação determina uma única dupla de fora e vice-versa.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Supor que a igualdade se mantém para arranjos ordenados.
+
+Condição para recomeçar: Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Supor que a igualdade se mantém para arranjos ordenados.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Supor que a igualdade se mantém para arranjos ordenados.**
+
+Compare o atalho com a regra: Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: De oito arquivos, o sistema vai manter seis. Quantos conjuntos podem ser mantidos? A resposta é “28”. Qual justificativa usa os dados desse caso?
+
+a) Cada convocação determina uma única dupla de fora e vice-versa.
+
+b) Existe exatamente um subconjunto vazio.
+
+c) Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.**
+
+Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+De oito arquivos, o sistema vai manter seis. Quantos conjuntos podem ser mantidos?
+
+Conferência: Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é C(7,0), o número de maneiras de escolher nenhum item? A resposta é “1”. Qual justificativa usa os dados desse caso?
+
+a) Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+
+b) Existe exatamente um subconjunto vazio.
+
+c) Cada convocação determina uma única dupla de fora e vice-versa.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Existe exatamente um subconjunto vazio.**
+
+Existe exatamente um subconjunto vazio.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Complemento e simetria das combinações”?
+
+a) C(n,r) = C(n,n−r)
+
+b) C(n,r) = P(n,r)/r!
+
+c) C(n,r) = C(n−1,r−1) + C(n−1,r)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) C(n,r) = C(n,n−r)**
+
+Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
+
+Um caso para relembrar: Existe exatamente um subconjunto vazio.
+
+Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Supor que a igualdade se mantém para arranjos ordenados.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem.**
+
+A condição da regra é o que decide. Evite este atalho: Supor que a igualdade se mantém para arranjos ordenados.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual igualdade expressa a simetria das combinações?
+
+a) C(n,r)=C(n,n−r).
+
+b) C(n,r)=nʳ, sempre.
+
+c) C(n,r)=r!.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) C(n,r)=C(n,n−r).**
 
 A escolha de quem entra equivale à escolha do complemento.
 
-6. Qual é o coeficiente de x³y² em (x+y)⁵?
+</details>
 
-   a) 5.
-   b) 10.
-   c) 20.
+---
 
-Resposta: 10.
+## Ponto 49 · Pascal: contar incluindo ou excluindo
 
-É C(5,2)=10, escolhendo em quais dois fatores aparece y.
+### Tela 1 · Pascal: contar incluindo ou excluindo
 
-7. Quanto vale C(5,2)+C(5,3)?
+Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?
 
-   a) 20.
-   b) 10.
-   c) 30.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: 20.
+### Tela 2 · Dar nome à ideia
 
-Ambos valem 10; pela identidade de Pascal a soma é C(6,3)=20.
+Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
 
-8. Quantas soluções inteiras não negativas tem a+b+c=4?
+**C(n,r) = C(n−1,r−1) + C(n−1,r)**
 
-   a) 12.
-   b) 81.
-   c) 15.
+### Tela 3 · Pratique
 
-Resposta: 15.
+Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?
 
-Distribuir quatro unidades indistinguíveis entre três variáveis dá C(4+3−1,3−1)=C(6,2)=15.
+a) 4
 
-9. Escolher três sabores distintos entre sete, sem importar a ordem, exige qual expressão?
+b) 10
 
-   a) 7³.
-   b) C(7,3).
-   c) P(7,3).
+c) 6
 
-Resposta: C(7,3).
+<details>
+<summary>Resposta comentada</summary>
 
-É uma seleção de três elementos distintos sem ordem nem repetição.
+**c) 6**
 
-10. Em uma prova de Pascal, por que os casos “inclui o objeto fixado” e “não inclui” podem ser somados?
+Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
 
-   a) São disjuntos e cobrem todas as seleções.
-   b) Porque a ordem dos objetos passou a importar.
-   c) Porque têm sempre o mesmo tamanho.
+</details>
 
-Resposta: São disjuntos e cobrem todas as seleções.
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? Recupere a condição usada neste caso.
+
+**Em TI.** Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona?
+
+a) C(4,2) + C(4,2)
+
+b) C(4,1) + C(4,2)
+
+c) C(5,1) + C(5,2)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) C(4,1) + C(4,2)**
+
+Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?
+
+**2. Escolha a ferramenta**
+
+Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
+
+**3. Conclua e confira**
+
+6 — Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
+
+### Tela 7 · Pratique
+
+Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo?
+
+a) C(5,3)
+
+b) C(5,2)
+
+c) C(6,3)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) C(5,3)**
+
+Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+
+b) Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+c) Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.**
+
+Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Contar o elemento fixo como possível nas duas categorias.
+
+Condição para recomeçar: Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Contar o elemento fixo como possível nas duas categorias.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Contar o elemento fixo como possível nas duas categorias.**
+
+Compare o atalho com a regra: Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? A resposta é “C(4,1) + C(4,2)”. Qual justificativa usa os dados desse caso?
+
+a) Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+b) Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+
+c) Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.**
+
+Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona?
+
+Conferência: Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo? A resposta é “C(5,3)”. Qual justificativa usa os dados desse caso?
+
+a) Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+b) Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
+
+c) Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os três itens ainda precisam ser escolhidos entre os cinco restantes.**
+
+Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Pascal: contar incluindo ou excluindo”?
+
+a) C(n,r) = C(n,n−r)
+
+b) coeficiente = C(n,r)
+
+c) C(n,r) = C(n−1,r−1) + C(n−1,r)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) C(n,r) = C(n−1,r−1) + C(n−1,r)**
+
+Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
+
+Um caso para relembrar: Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.
+
+c) Contar o elemento fixo como possível nas duas categorias.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.**
+
+A condição da regra é o que decide. Evite este atalho: Contar o elemento fixo como possível nas duas categorias.
+
+</details>
+
+### Tela 17 · Pratique
+
+Em uma prova de Pascal, por que os casos “inclui o objeto fixado” e “não inclui” podem ser somados?
+
+a) Porque a ordem dos objetos passou a importar.
+
+b) Porque têm sempre o mesmo tamanho.
+
+c) São disjuntos e cobrem todas as seleções.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) São disjuntos e cobrem todas as seleções.**
 
 O princípio aditivo é válido porque nenhuma seleção pertence aos dois casos.
 
-Referência: Rosen, 6ª ed., §§5.3–5.5
+</details>
 
-## 16. Restrições, sobreposições e princípio das gavetas
+---
 
-Vinte alunos usam uma ferramenta e quinze usam outra. A soma 35 não informa quantos alunos distintos usam alguma delas: pessoas podem estar nas duas listas.
+## Ponto 50 · Binômio e quantos caminhos dão o mesmo termo
 
-Para conjuntos finitos, a cardinalidade da união de dois conjuntos é a soma de suas cardinalidades menos a da interseção. Para três conjuntos, somamos os tamanhos individuais, subtraímos as três interseções de pares e adicionamos a interseção tripla. No princípio das gavetas, distribuir N objetos em k≥1 caixas garante uma caixa com pelo menos ⌈N/k⌉ objetos. São garantias de existência, não uma indicação de qual caixa atingirá o limite.
+### Tela 1 · Binômio e quantos caminhos dão o mesmo termo
 
-Na soma de dois tamanhos, um elemento da interseção aparece duas vezes e deve ficar uma. Com três conjuntos, um elemento da interseção tripla é contado três vezes, subtraído três vezes e, por isso, precisa ser adicionado uma vez. Para as gavetas, se todas as caixas tivessem menos que o limite necessário, a capacidade total não comportaria os N objetos.
+Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?
 
-### Exemplo guiado
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Entre os inteiros de 1 a 30, quantos são divisíveis por 2 ou por 3? Há 15 múltiplos de 2 e 10 de 3.
+### Tela 2 · Dar nome à ideia
 
-Os múltiplos comuns são os múltiplos de 6: existem 5. Subtraia a contagem repetida: 15+10−5=20.
+Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
 
-O “ou” é inclusivo: 6 e 12 entram uma vez. Como há 30 inteiros no universo, 10 não são divisíveis por nenhum dos dois.
+**coeficiente = C(n,r)**
 
-### Atenção
+### Tela 3 · Pratique
 
-Não use inclusão-exclusão sem identificar o universo e as interseções. No princípio das gavetas, a garantia depende da pior distribuição possível; uma distribuição particular mais concentrada não muda esse limite garantido.
+Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?
 
-### Aplicação
+a) 1
 
-Aplique essas ideias a listas sobrepostas, restrições de senhas e colisões em categorias. Distinguir “há uma repetição garantida” de “todos os grupos têm repetição” evita conclusões excessivas.
+b) 3
 
-### Exercícios comentados
+c) 6
 
-1. Se A tem 20 elementos, B tem 15 e A∩B tem 6, quantos elementos tem A∪B?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 35.
-   b) 41.
-   c) 29.
+**b) 3**
 
-Resposta: 29.
+Basta escolher a posição da única cara entre as três jogadas.
 
-20+15−6=29, corrigindo a dupla contagem dos elementos comuns.
+</details>
 
-2. Entre 1 e 30, quantos inteiros são divisíveis por 2 ou por 3?
+### Tela 4 · A mesma ideia em dois cenários
 
-   a) 15.
-   b) 20.
-   c) 25.
+**No dia a dia.** Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? Recupere a condição usada neste caso.
 
-Resposta: 20.
+**Em TI.** Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? Identifique onde a mesma condição aparece.
 
-Há 15 múltiplos de 2, 10 de 3 e 5 de 6: 15+10−5=20.
+### Tela 5 · Pratique
 
-3. Em um universo de 30 elementos, a união tem 20. Quantos estão fora dela?
+Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes?
 
-   a) 10.
-   b) 20.
-   c) 50.
+a) 6
 
-Resposta: 10.
+b) 8
 
-O complemento tem 30−20=10 elementos.
+c) 12
 
-4. Treze pessoas são agrupadas por mês de nascimento. O que é garantido?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) Todas nasceram no mesmo mês.
-   b) Cada mês tem ao menos uma pessoa.
-   c) Pelo menos duas nasceram no mesmo mês.
+**a) 6**
 
-Resposta: Pelo menos duas nasceram no mesmo mês.
+Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
 
-Há 13 pessoas para 12 categorias, então alguma categoria contém ao menos duas.
+</details>
 
-5. Dez objetos são distribuídos em três caixas. Qual ocupação mínima é garantida em alguma caixa?
+### Tela 6 · Exemplo guiado
 
-   a) Pelo menos 5 objetos.
-   b) Pelo menos 4 objetos.
-   c) Pelo menos 3 objetos.
+**1. Leia a situação**
 
-Resposta: Pelo menos 4 objetos.
+Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?
 
-O teto de 10/3 é 4. A distribuição 4,3,3 mostra que não se garante 5.
+**2. Escolha a ferramenta**
 
-6. Para garantir três objetos em alguma de cinco caixas, quantos objetos bastam e são necessários no pior caso?
+Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
 
-   a) 11.
-   b) 10.
-   c) 15.
+**3. Conclua e confira**
 
-Resposta: 11.
+3 — Basta escolher a posição da única cara entre as três jogadas.
 
-Com dez, é possível colocar dois por caixa. O décimo primeiro força uma caixa a chegar a três.
+### Tela 7 · Pratique
 
-7. Na inclusão-exclusão de três conjuntos, o que fazemos com a interseção tripla após subtrair as interseções de pares?
+Qual é o coeficiente de x²y² em (x+y)⁴?
 
-   a) Subtraímos mais uma vez.
-   b) Ignoramos sempre.
-   c) Adicionamos uma vez.
+a) 4
 
-Resposta: Adicionamos uma vez.
+b) 2
 
-O elemento triplo teve saldo zero após as duas etapas anteriores; precisa aparecer uma vez.
+c) 6
 
-8. Quantas sequências de quatro bits possuem ao menos um bit 1?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 14.
-   b) 15.
-   c) 16.
+**c) 6**
 
-Resposta: 15.
+Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? A resposta é “3”. Qual justificativa usa os dados desse caso?
+
+a) Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+b) Basta escolher a posição da única cara entre as três jogadas.
+
+c) Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Basta escolher a posição da única cara entre as três jogadas.**
+
+Basta escolher a posição da única cara entre as três jogadas.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Escolher r acontecimentos sem olhar quais fatores tiveram y.
+
+Condição para recomeçar: Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Escolher r acontecimentos sem olhar quais fatores tiveram y.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Escolher r acontecimentos sem olhar quais fatores tiveram y.**
+
+Compare o atalho com a regra: Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
+
+b) Basta escolher a posição da única cara entre as três jogadas.
+
+c) Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.**
+
+Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes?
+
+Conferência: Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual é o coeficiente de x²y² em (x+y)⁴? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) Basta escolher a posição da única cara entre as três jogadas.
+
+b) Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
+
+c) Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Duas das quatro escolhas devem ser y, então C(4,2) = 6.**
+
+Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Binômio e quantos caminhos dão o mesmo termo”?
+
+a) C(n,r) = P(n,r)/r!
+
+b) coeficiente = C(n,r)
+
+c) C(n,r) = C(n−1,r−1) + C(n−1,r)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) coeficiente = C(n,r)**
+
+Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
+
+Um caso para relembrar: Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+Quando se escolhe com repetição e sem ordem, conte as quantidades de cada categoria. Quatro escolhas entre três tipos correspondem a a+b+c=4, com inteiros não negativos. Quatro marcas e duas divisórias ocupam seis posições: escolher duas posições para as divisórias dá C(6,2)=15.
+
+Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.
+
+b) Escolher r acontecimentos sem olhar quais fatores tiveram y.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.**
+
+A condição da regra é o que decide. Evite este atalho: Escolher r acontecimentos sem olhar quais fatores tiveram y.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual é o coeficiente de x³y² em (x+y)⁵?
+
+a) 5.
+
+b) 10.
+
+c) 20.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 10.**
+
+É C(5,2)=10, escolhendo em quais dois fatores aparece y.
+
+</details>
+
+---
+
+## Ponto 51 · Restrições: conte o que sobra depois do veto
+
+### Tela 1 · Restrições: conte o que sobra depois do veto
+
+Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+**válidos = total − proibidos**
+
+### Tela 3 · Pratique
+
+Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?
+
+a) 7
+
+b) 10
+
+c) 13
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 7**
+
+O total já conta os três cancelados, então basta retirá-los.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? Recupere a condição usada neste caso.
+
+**Em TI.** Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um código binário de três posições não pode ser só zero. Quantos códigos válidos há?
+
+a) 6
+
+b) 8
+
+c) 7
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 7**
+
+Dos oito códigos binários possíveis, apenas 000 é excluído.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam?
+
+**2. Escolha a ferramenta**
+
+Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+**3. Conclua e confira**
+
+7 — O total já conta os três cancelados, então basta retirá-los.
+
+### Tela 7 · Pratique
+
+Quantas sequências de três faces de moeda têm pelo menos uma cara?
+
+a) 8
+
+b) 7
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 7**
+
+Há oito sequências ao todo e só uma sem cara.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) O total já conta os três cancelados, então basta retirá-los.
+
+b) Dos oito códigos binários possíveis, apenas 000 é excluído.
+
+c) Há oito sequências ao todo e só uma sem cara.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) O total já conta os três cancelados, então basta retirá-los.**
+
+O total já conta os três cancelados, então basta retirá-los.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Subtrair resultados proibidos que não pertenciam ao total inicial.
+
+Condição para recomeçar: Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Subtrair resultados proibidos que não pertenciam ao total inicial.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Subtrair resultados proibidos que não pertenciam ao total inicial.**
+
+Compare o atalho com a regra: Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) O total já conta os três cancelados, então basta retirá-los.
+
+b) Há oito sequências ao todo e só uma sem cara.
+
+c) Dos oito códigos binários possíveis, apenas 000 é excluído.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Dos oito códigos binários possíveis, apenas 000 é excluído.**
+
+Dos oito códigos binários possíveis, apenas 000 é excluído.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um código binário de três posições não pode ser só zero. Quantos códigos válidos há?
+
+Conferência: Dos oito códigos binários possíveis, apenas 000 é excluído.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Quantas sequências de três faces de moeda têm pelo menos uma cara? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) Dos oito códigos binários possíveis, apenas 000 é excluído.
+
+b) Há oito sequências ao todo e só uma sem cara.
+
+c) O total já conta os três cancelados, então basta retirá-los.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Há oito sequências ao todo e só uma sem cara.**
+
+Há oito sequências ao todo e só uma sem cara.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Restrições: conte o que sobra depois do veto”?
+
+a) válidos = total − proibidos
+
+b) card(A∪B) = card(A) + card(B) − card(A∩B)
+
+c) A+B+C − AB−AC−BC + ABC
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) válidos = total − proibidos**
+
+Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+Um caso para relembrar: Há oito sequências ao todo e só uma sem cara.
+
+Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Subtrair resultados proibidos que não pertenciam ao total inicial.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos.**
+
+A condição da regra é o que decide. Evite este atalho: Subtrair resultados proibidos que não pertenciam ao total inicial.
+
+</details>
+
+### Tela 17 · Pratique
+
+Quantas sequências de quatro bits possuem ao menos um bit 1?
+
+a) 15.
+
+b) 16.
+
+c) 14.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 15.**
 
 Do total 2⁴=16, retire apenas 0000.
 
-9. Se A e B são disjuntos, quanto vale a cardinalidade de A∪B?
+</details>
 
-   a) A soma das cardinalidades de A e B.
-   b) A soma mais 1.
-   c) O produto das cardinalidades.
+---
 
-Resposta: A soma das cardinalidades de A e B.
+## Ponto 52 · Inclusão-exclusão com dois grupos
 
-A interseção tem tamanho zero, então não há dupla contagem a corrigir.
+### Tela 1 · Inclusão-exclusão com dois grupos
 
-10. Se um cadastro associa 101 pessoas a apenas 100 códigos possíveis, o que é garantido?
+Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo?
 
-   a) Todas recebem códigos distintos.
-   b) Exatamente duas pessoas recebem o mesmo código, necessariamente.
-   c) Duas pessoas recebem o mesmo código.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Duas pessoas recebem o mesmo código.
+### Tela 2 · Dar nome à ideia
 
-As gavetas garantem pelo menos uma colisão, mas não determinam a quantidade exata de colisões.
+Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
 
-Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6
+**card(A∪B) = card(A) + card(B) − card(A∩B)**
 
-## 17. Construir recorrências e escolher as bases
+### Tela 3 · Pratique
 
-Quantas sequências binárias de comprimento n não têm dois bits 1 consecutivos? Listar todas cresce rapidamente; classificar pelo começo da sequência conecta o problema a comprimentos menores.
+Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo?
 
-Uma relação de recorrência determina termos a partir de anteriores; condições iniciais selecionam uma sequência específica. Para contar sequências de bits sem 11, use a₀=1 para a sequência vazia e a₁=2 para 0 e 1. Para n≥2, aₙ=aₙ₋₁+aₙ₋₂: as sequências que começam por 0 correspondem a problemas de tamanho n−1; as que começam por 1 precisam começar por 10 e correspondem ao tamanho n−2. Uma recorrência precisa declarar domínio, índices e bases.
+a) 30
 
-Os dois casos do modelo são disjuntos e cobrem todas as sequências válidas. Remover o prefixo fixado produz uma bijeção com a família menor correspondente. As bases tratam os tamanhos nos quais a classificação por dois caracteres ainda não pode ser aplicada diretamente.
+b) 20
 
-### Exemplo guiado
+c) 25
 
-Para sequências sem 11: a₀=1 e a₁=2. Calcule a₂=a₁+a₀=3.
+<details>
+<summary>Resposta comentada</summary>
 
-Depois a₃=3+2=5 e a₄=5+3=8. As três sequências válidas de comprimento 2 são 00,01 e 10.
+**c) 25**
 
-O valor a₄=8 depende das bases 1 e 2. A mesma regra com bases diferentes produziria outra sequência; ela é relacionada a Fibonacci, mas os índices precisam ser ajustados.
+A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
 
-### Atenção
+</details>
 
-A sequência vazia conta como uma possibilidade quando contamos todas as sequências de comprimento zero. Usar a₀=0 neste problema altera todos os termos seguintes. Não reutilize bases de outro problema só porque a fórmula recursiva parece igual.
+### Tela 4 · A mesma ideia em dois cenários
 
-### Aplicação
+**No dia a dia.** Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo? Recupere a condição usada neste caso.
 
-Para modelar um processo, desenhe um caso pequeno, separe casos disjuntos e explique como cada um reduz o tamanho. Só depois escreva a recorrência e determine as bases.
+**Em TI.** Um sistema registra 28 contas com alerta A, 17 com alerta B e 9 com os dois. Quantas contas distintas dispararam pelo menos um alerta? Identifique onde a mesma condição aparece.
 
-### Exercícios comentados
+### Tela 5 · Pratique
 
-1. Com a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂, quanto vale a₂?
+Um sistema registra 28 contas com alerta A, 17 com alerta B e 9 com os dois. Quantas contas distintas dispararam pelo menos um alerta?
 
-   a) 4.
-   b) 3.
-   c) 2.
+a) 27
 
-Resposta: 3.
+b) 36
 
-a₂=a₁+a₀=2+1.
+c) 45
 
-2. Na mesma sequência, quanto vale a₄?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) 8.
-   b) 5.
-   c) 13.
+**b) 36**
 
-Resposta: 8.
+Subtraímos as nove contas duplicadas da soma 45.
 
-Os termos iniciais são 1,2,3,5,8.
+</details>
 
-3. Quantas sequências de bits de comprimento zero existem?
+### Tela 6 · Exemplo guiado
 
-   a) Nenhuma.
-   b) Duas.
-   c) Uma, a sequência vazia.
+**1. Leia a situação**
 
-Resposta: Uma, a sequência vazia.
+Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo?
 
-Há uma única maneira de não escolher posições; essa convenção é a base combinatória adequada.
+**2. Escolha a ferramenta**
 
-4. Quantas sequências de três bits não contêm 11?
+Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
 
-   a) 8.
-   b) 5.
-   c) 6.
+**3. Conclua e confira**
 
-Resposta: 5.
+25 — A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
 
-São 000,001,010,100 e 101.
+### Tela 7 · Pratique
 
-5. Por que os casos “começa por 0” e “começa por 10” podem ser somados para n≥2?
+Se A e B são disjuntos e têm 7 e 9 itens, qual é a quantidade na união?
 
-   a) São disjuntos e cobrem todas as sequências válidas.
-   b) Porque têm necessariamente a mesma quantidade.
-   c) Porque toda sequência contém 10.
+a) 16
 
-Resposta: São disjuntos e cobrem todas as sequências válidas.
+b) 9
 
-Toda sequência válida começa por 0 ou, se começa por 1, precisa ter 0 na segunda posição.
+c) 2
 
-6. Uma recorrência sem condições iniciais normalmente determina uma única sequência?
+<details>
+<summary>Resposta comentada</summary>
 
-   a) Sim, sempre.
-   b) Sim, se houver uma soma.
-   c) Não; as bases selecionam uma sequência entre várias.
+**a) 16**
 
-Resposta: Não; as bases selecionam uma sequência entre várias.
+A interseção é vazia e nada precisa ser descontado da soma.
 
-A mesma regra pode gerar sequências diferentes a partir de valores iniciais distintos.
+</details>
 
-7. Com b₀=3 e bₙ=bₙ₋₁+2 para n≥1, quanto vale b₃?
+### Tela 8 · Pratique
 
-   a) 11.
-   b) 9.
-   c) 6.
+O caso dizia: Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo? A resposta é “25”. Qual justificativa usa os dados desse caso?
 
-Resposta: 9.
+a) Subtraímos as nove contas duplicadas da soma 45.
+
+b) A interseção é vazia e nada precisa ser descontado da soma.
+
+c) A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.**
+
+A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Subtrair a interseção duas vezes e perder quem pertence aos dois grupos.
+
+Condição para recomeçar: Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Subtrair a interseção duas vezes e perder quem pertence aos dois grupos.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Subtrair a interseção duas vezes e perder quem pertence aos dois grupos.**
+
+Compare o atalho com a regra: Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um sistema registra 28 contas com alerta A, 17 com alerta B e 9 com os dois. Quantas contas distintas dispararam pelo menos um alerta? A resposta é “36”. Qual justificativa usa os dados desse caso?
+
+a) A interseção é vazia e nada precisa ser descontado da soma.
+
+b) Subtraímos as nove contas duplicadas da soma 45.
+
+c) A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Subtraímos as nove contas duplicadas da soma 45.**
+
+Subtraímos as nove contas duplicadas da soma 45.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um sistema registra 28 contas com alerta A, 17 com alerta B e 9 com os dois. Quantas contas distintas dispararam pelo menos um alerta?
+
+Conferência: Subtraímos as nove contas duplicadas da soma 45.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se A e B são disjuntos e têm 7 e 9 itens, qual é a quantidade na união? A resposta é “16”. Qual justificativa usa os dados desse caso?
+
+a) A interseção é vazia e nada precisa ser descontado da soma.
+
+b) A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
+
+c) Subtraímos as nove contas duplicadas da soma 45.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A interseção é vazia e nada precisa ser descontado da soma.**
+
+A interseção é vazia e nada precisa ser descontado da soma.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Inclusão-exclusão com dois grupos”?
+
+a) A+B+C − AB−AC−BC + ABC
+
+b) máximo ≥ ⌈n/k⌉
+
+c) card(A∪B) = card(A) + card(B) − card(A∩B)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) card(A∪B) = card(A) + card(B) − card(A∩B)**
+
+Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
+
+Um caso para relembrar: A interseção é vazia e nada precisa ser descontado da soma.
+
+Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.
+
+c) Subtrair a interseção duas vezes e perder quem pertence aos dois grupos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez.**
+
+A condição da regra é o que decide. Evite este atalho: Subtrair a interseção duas vezes e perder quem pertence aos dois grupos.
+
+</details>
+
+### Tela 17 · Pratique
+
+Entre 1 e 30, quantos inteiros são divisíveis por 2 ou por 3?
+
+a) 25.
+
+b) 15.
+
+c) 20.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 20.**
+
+Há 15 múltiplos de 2, 10 de 3 e 5 de 6: 15+10−5=20.
+
+</details>
+
+---
+
+## Ponto 53 · Três grupos e a interseção que volta
+
+### Tela 1 · Três grupos e a interseção que volta
+
+Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+**A+B+C − AB−AC−BC + ABC**
+
+### Tela 3 · Pratique
+
+Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?
+
+a) 22
+
+b) 20
+
+c) 18
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 20**
+
+São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? Recupere a condição usada neste caso.
+
+**Em TI.** Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla?
+
+a) 0
+
+b) 1
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 0**
+
+Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?
+
+**2. Escolha a ferramenta**
+
+Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+**3. Conclua e confira**
+
+20 — São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+
+### Tela 7 · Pratique
+
+Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união?
+
+a) 4
+
+b) 8
+
+c) 12
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 12**
+
+As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? A resposta é “20”. Qual justificativa usa os dados desse caso?
+
+a) As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+b) São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+
+c) Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.**
+
+São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Esquecer de recolocar os itens presentes nos três grupos.
+
+Condição para recomeçar: Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Esquecer de recolocar os itens presentes nos três grupos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Esquecer de recolocar os itens presentes nos três grupos.**
+
+Compare o atalho com a regra: Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? A resposta é “0”. Qual justificativa usa os dados desse caso?
+
+a) Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+
+b) São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+
+c) As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.**
+
+Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla?
+
+Conferência: Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união? A resposta é “12”. Qual justificativa usa os dados desse caso?
+
+a) São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+
+b) Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+
+c) As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) As interseções estão vazias e os três grupos podem ser somados diretamente.**
+
+As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Três grupos e a interseção que volta”?
+
+a) válidos = total − proibidos
+
+b) A+B+C − AB−AC−BC + ABC
+
+c) máximo ≥ ⌈n/k⌉
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A+B+C − AB−AC−BC + ABC**
+
+Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+Um caso para relembrar: As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.
+
+b) Esquecer de recolocar os itens presentes nos três grupos.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.**
+
+A condição da regra é o que decide. Evite este atalho: Esquecer de recolocar os itens presentes nos três grupos.
+
+</details>
+
+### Tela 17 · Pratique
+
+Na inclusão-exclusão de três conjuntos, o que fazemos com a interseção tripla após subtrair as interseções de pares?
+
+a) Ignoramos sempre.
+
+b) Adicionamos uma vez.
+
+c) Subtraímos mais uma vez.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Adicionamos uma vez.**
+
+O elemento triplo teve saldo zero após as duas etapas anteriores; precisa aparecer uma vez.
+
+</details>
+
+---
+
+## Ponto 54 · Princípio das gavetas: repetições inevitáveis
+
+### Tela 1 · Princípio das gavetas: repetições inevitáveis
+
+Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+**máximo ≥ ⌈n/k⌉**
+
+### Tela 3 · Pratique
+
+Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?
+
+a) Pelo menos duas nasceram no mesmo mês.
+
+b) Todas nasceram no mesmo mês.
+
+c) Algum mês tem três aniversários.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Pelo menos duas nasceram no mesmo mês.**
+
+Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? Recupere a condição usada neste caso.
+
+**Em TI.** Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde?
+
+a) Pelo menos duas chaves em todos os baldes.
+
+b) Exatamente oito chaves em um balde.
+
+c) Pelo menos três chaves.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Pelo menos três chaves.**
+
+Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?
+
+**2. Escolha a ferramenta**
+
+Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+**3. Conclua e confira**
+
+Pelo menos duas nasceram no mesmo mês. — Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+
+### Tela 7 · Pratique
+
+Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes?
+
+a) 6
+
+b) 2
+
+c) 3
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 2**
+
+O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? A resposta é “Pelo menos duas nasceram no mesmo mês.”. Qual justificativa usa os dados desse caso?
+
+a) Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+
+b) Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+
+c) O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Há treze pessoas e apenas doze meses, de modo que algum mês se repete.**
+
+Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Afirmar que todas as caixas precisam atingir esse limite.
+
+Condição para recomeçar: Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Afirmar que todas as caixas precisam atingir esse limite.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Afirmar que todas as caixas precisam atingir esse limite.**
+
+Compare o atalho com a regra: Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? A resposta é “Pelo menos três chaves.”. Qual justificativa usa os dados desse caso?
+
+a) Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+
+b) O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+c) Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.**
+
+Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde?
+
+Conferência: Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes? A resposta é “2”. Qual justificativa usa os dados desse caso?
+
+a) Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+
+b) O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+c) Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.**
+
+O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Princípio das gavetas: repetições inevitáveis”?
+
+a) máximo ≥ ⌈n/k⌉
+
+b) válidos = total − proibidos
+
+c) card(A∪B) = card(A) + card(B) − card(A∩B)
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) máximo ≥ ⌈n/k⌉**
+
+Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+Um caso para relembrar: O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Afirmar que todas as caixas precisam atingir esse limite.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.**
+
+A condição da regra é o que decide. Evite este atalho: Afirmar que todas as caixas precisam atingir esse limite.
+
+</details>
+
+### Tela 17 · Pratique
+
+Para garantir três objetos em alguma de cinco caixas, quantos objetos bastam e são necessários no pior caso?
+
+a) 11.
+
+b) 10.
+
+c) 15.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 11.**
+
+Com dez, é possível colocar dois por caixa. O décimo primeiro força uma caixa a chegar a três.
+
+</details>
+
+---
+
+## Ponto 55 · Recorrências: do cenário para a regra
+
+### Tela 1 · Recorrências: do cenário para a regra
+
+Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+**aₙ em função de valores anteriores**
+
+### Tela 3 · Pratique
+
+Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?
+
+a) a₀=2 e aₙ=aₙ₋₁+3.
+
+b) aₙ=2aₙ₋₁, sem caso inicial.
+
+c) a₀=3 e aₙ=aₙ₋₁+2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) a₀=3 e aₙ=aₙ₋₁+2.**
+
+O estado inicial guarda três peças; o acréscimo diário é dois.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? Recupere a condição usada neste caso.
+
+**Em TI.** Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações?
+
+a) 9
+
+b) 20
+
+c) 25
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 20**
+
+Começar em zero e somar cinco quatro vezes produz vinte.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale?
+
+**2. Escolha a ferramenta**
+
+Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+**3. Conclua e confira**
+
+a₀=3 e aₙ=aₙ₋₁+2. — O estado inicial guarda três peças; o acréscimo diário é dois.
+
+### Tela 7 · Pratique
+
+Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem?
+
+a) Os valores iniciais são diferentes.
+
+b) A regra sempre produz o mesmo resultado depois do primeiro termo.
+
+c) Só importa o expoente n.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Os valores iniciais são diferentes.**
+
+A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? A resposta é “a₀=3 e aₙ=aₙ₋₁+2.”. Qual justificativa usa os dados desse caso?
+
+a) Começar em zero e somar cinco quatro vezes produz vinte.
+
+b) A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+c) O estado inicial guarda três peças; o acréscimo diário é dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O estado inicial guarda três peças; o acréscimo diário é dois.**
+
+O estado inicial guarda três peças; o acréscimo diário é dois.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Escrever uma regra sem dar um ponto de partida.
+
+Condição para recomeçar: Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Escrever uma regra sem dar um ponto de partida.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Escrever uma regra sem dar um ponto de partida.**
+
+Compare o atalho com a regra: Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? A resposta é “20”. Qual justificativa usa os dados desse caso?
+
+a) A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+b) Começar em zero e somar cinco quatro vezes produz vinte.
+
+c) O estado inicial guarda três peças; o acréscimo diário é dois.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Começar em zero e somar cinco quatro vezes produz vinte.**
+
+Começar em zero e somar cinco quatro vezes produz vinte.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações?
+
+Conferência: Começar em zero e somar cinco quatro vezes produz vinte.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem? A resposta é “Os valores iniciais são diferentes.”. Qual justificativa usa os dados desse caso?
+
+a) A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+b) O estado inicial guarda três peças; o acréscimo diário é dois.
+
+c) Começar em zero e somar cinco quatro vezes produz vinte.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A regra determina como avançar, mas o valor inicial define a sequência particular.**
+
+A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Recorrências: do cenário para a regra”?
+
+a) total = soma dos casos de última decisão
+
+b) aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2
+
+c) aₙ em função de valores anteriores
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) aₙ em função de valores anteriores**
+
+Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+Um caso para relembrar: A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+Referência: Rosen, 6ª ed., §7.1. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.
+
+c) Escrever uma regra sem dar um ponto de partida.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa.**
+
+A condição da regra é o que decide. Evite este atalho: Escrever uma regra sem dar um ponto de partida.
+
+</details>
+
+### Tela 17 · Pratique
+
+Com b₀=3 e bₙ=bₙ₋₁+2 para n≥1, quanto vale b₃?
+
+a) 6.
+
+b) 11.
+
+c) 9.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 9.**
 
 A sequência começa 3,5,7,9.
 
-8. Se T₀=0 e Tₙ=2Tₙ₋₁+1, quanto vale T₃?
+</details>
 
-   a) 7.
-   b) 8.
-   c) 6.
+---
 
-Resposta: 7.
+## Ponto 56 · Recorrências de dois passos e condições iniciais
 
-Os termos são 0,1,3,7.
+### Tela 1 · Recorrências de dois passos e condições iniciais
 
-9. Se a recorrência usa n−2, qual cuidado é necessário?
+Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?
 
-   a) Substituir sempre termos negativos por zero, sem aviso.
-   b) Ignorar o caso n=0.
-   c) Declarar um início no qual esses índices façam sentido e fornecer as bases correspondentes.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: Declarar um início no qual esses índices façam sentido e fornecer as bases correspondentes.
+### Tela 2 · Dar nome à ideia
+
+Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+**aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2**
+
+### Tela 3 · Pratique
+
+Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?
+
+a) 4
+
+b) 3
+
+c) 2
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 3**
+
+O próximo tamanho é 2 + 1 = 3.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? Recupere a condição usada neste caso.
+
+**Em TI.** Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄?
+
+a) 8
+
+b) 5
+
+c) 13
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) 8**
+
+A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?
+
+**2. Escolha a ferramenta**
+
+Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+**3. Conclua e confira**
+
+3 — O próximo tamanho é 2 + 1 = 3.
+
+### Tela 7 · Pratique
+
+Se a₀=2 e a₁=4 na mesma regra, qual é a₂?
+
+a) 4
+
+b) 8
+
+c) 6
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 6**
+
+O termo de índice dois soma os termos de índices um e zero.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? A resposta é “3”. Qual justificativa usa os dados desse caso?
+
+a) O termo de índice dois soma os termos de índices um e zero.
+
+b) O próximo tamanho é 2 + 1 = 3.
+
+c) A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) O próximo tamanho é 2 + 1 = 3.**
+
+O próximo tamanho é 2 + 1 = 3.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Tentar aplicar a regra sem o segundo valor inicial.
+
+Condição para recomeçar: Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Tentar aplicar a regra sem o segundo valor inicial.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Tentar aplicar a regra sem o segundo valor inicial.**
+
+Compare o atalho com a regra: Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? A resposta é “8”. Qual justificativa usa os dados desse caso?
+
+a) A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+
+b) O próximo tamanho é 2 + 1 = 3.
+
+c) O termo de índice dois soma os termos de índices um e zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.**
+
+A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄?
+
+Conferência: A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Se a₀=2 e a₁=4 na mesma regra, qual é a₂? A resposta é “6”. Qual justificativa usa os dados desse caso?
+
+a) O próximo tamanho é 2 + 1 = 3.
+
+b) A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+
+c) O termo de índice dois soma os termos de índices um e zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O termo de índice dois soma os termos de índices um e zero.**
+
+O termo de índice dois soma os termos de índices um e zero.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Recorrências de dois passos e condições iniciais”?
+
+a) total = soma dos casos de última decisão
+
+b) aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2
+
+c) aₙ em função de valores anteriores
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2**
+
+Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+Um caso para relembrar: O termo de índice dois soma os termos de índices um e zero.
+
+Referência: Rosen, 6ª ed., §7.1. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.
+
+b) Tentar aplicar a regra sem o segundo valor inicial.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.**
+
+A condição da regra é o que decide. Evite este atalho: Tentar aplicar a regra sem o segundo valor inicial.
+
+</details>
+
+### Tela 17 · Pratique
+
+Se a recorrência usa n−2, qual cuidado é necessário?
+
+a) Ignorar o caso n=0.
+
+b) Declarar um início no qual esses índices façam sentido e fornecer as bases correspondentes.
+
+c) Substituir sempre termos negativos por zero, sem aviso.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Declarar um início no qual esses índices façam sentido e fornecer as bases correspondentes.**
 
 O domínio dos índices faz parte da definição matemática.
 
-10. Qual etapa deve vir antes de aplicar uma fórmula pronta de recorrência?
+</details>
 
-   a) Supor que todas as recorrências são Fibonacci.
-   b) Definir o que o termo conta e justificar a decomposição do problema.
-   c) Escolher bases por aparência.
+---
 
-Resposta: Definir o que o termo conta e justificar a decomposição do problema.
+## Ponto 57 · Última decisão e construção de recorrências
 
-Modelos semelhantes podem ter regras ou bases diferentes; o significado do termo orienta a conta.
+### Tela 1 · Última decisão e construção de recorrências
 
-Referência: Rosen, 6ª ed., §7.1
+Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?
 
-## 18. Resolver recorrências e missão integradora
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Conhecer uma regra que gera o próximo termo é útil, mas calcular o milésimo termo repetindo mil passos pode ser desnecessário. Uma fórmula explícita permite ver o padrão e precisa ser conferida nas bases e na regra.
+### Tela 2 · Dar nome à ideia
 
-Para aₙ=raₙ₋₁, com a₀ dado, aₙ=a₀rⁿ. Para T₀=0 e Tₙ=2Tₙ₋₁+1, a fórmula é Tₙ=2ⁿ−1. Ela pode ser conjecturada por expansão e verificada por indução. Na recorrência linear homogênea aₙ=c₁aₙ₋₁+c₂aₙ₋₂, raízes características distintas e não nulas r₁,r₂ da equação r²−c₁r−c₂=0 levam à forma aₙ=A r₁ⁿ+B r₂ⁿ, com A,B determinados pelas bases. Raiz repetida exige outra forma e não é coberta por essa fórmula de raízes distintas.
+Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
 
-Substituir aₙ=rⁿ na regra homogênea conduz à equação característica. Cada raiz fornece uma solução, e combinações lineares também satisfazem a regra. As bases definem os coeficientes. Para regras com termo adicional, como +1, é preciso incluir uma solução particular ou encontrar outra transformação; não se pode aplicar cegamente a fórmula homogênea.
+**total = soma dos casos de última decisão**
 
-### Exemplo guiado
+### Tela 3 · Pratique
 
-Considere a₀=1, a₁=3 e aₙ=3aₙ₋₁−2aₙ₋₂. A equação característica é r²−3r+2=0, com raízes 1 e 2.
+Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?
 
-Escreva aₙ=A+B·2ⁿ. As bases dão A+B=1 e A+2B=3, portanto B=2 e A=−1.
+a) a₄ + a₃
 
-Logo aₙ=2ⁿ⁺¹−1, que produz 1,3,7,15. Substituir na recorrência e nas duas bases confere a solução. A representação binária desses valores contém n+1 bits 1, conectando contagem, recorrência e bases numéricas.
+b) a₄ · a₃
 
-### Atenção
+c) a₅ + a₄
 
-Ajustar uma fórmula aos três primeiros termos não demonstra que ela vale sempre. Verifique as condições iniciais e prove que a fórmula satisfaz a regra no domínio inteiro. Também separe raízes distintas de repetidas na equação característica.
+<details>
+<summary>Resposta comentada</summary>
 
-### Aplicação
+**a) a₄ + a₃**
 
-Na missão final, modele uma contagem, obtenha uma recorrência, resolva um caso simples e justifique a resposta por indução. Use restos e bases numéricas como verificações adicionais, sempre explicando por que cada teste é pertinente.
+A peça final deixa um prefixo de comprimento quatro ou três.
 
-### Exercícios comentados
+</details>
 
-1. Se a₀=5 e aₙ=2aₙ₋₁, qual fórmula é correta?
+### Tela 4 · A mesma ideia em dois cenários
 
-   a) aₙ=5·2ⁿ.
-   b) aₙ=2·5ⁿ.
-   c) aₙ=5+2n.
+**No dia a dia.** Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? Recupere a condição usada neste caso.
 
-Resposta: aₙ=5·2ⁿ.
+**Em TI.** Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? Identifique onde a mesma condição aparece.
 
-A base é 5 e cada passo multiplica por 2.
+### Tela 5 · Pratique
 
-2. Para T₀=0 e Tₙ=2Tₙ₋₁+1, qual fórmula é correta?
+Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit?
 
-   a) Tₙ=2ⁿ.
-   b) Tₙ=n².
-   c) Tₙ=2ⁿ−1.
+a) 1
 
-Resposta: Tₙ=2ⁿ−1.
+b) Pode ser qualquer um.
+
+c) 0
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 0**
+
+O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅?
+
+**2. Escolha a ferramenta**
+
+Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
+
+**3. Conclua e confira**
+
+a₄ + a₃ — A peça final deixa um prefixo de comprimento quatro ou três.
+
+### Tela 7 · Pratique
+
+Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1?
+
+a) Todo caso vazio deve ter zero soluções.
+
+b) Há uma única montagem vazia.
+
+c) Existe uma peça visível de comprimento zero.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Há uma única montagem vazia.**
+
+A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? A resposta é “a₄ + a₃”. Qual justificativa usa os dados desse caso?
+
+a) A peça final deixa um prefixo de comprimento quatro ou três.
+
+b) O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+
+c) A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A peça final deixa um prefixo de comprimento quatro ou três.**
+
+A peça final deixa um prefixo de comprimento quatro ou três.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Somar casos que podem descrever a mesma solução.
+
+Condição para recomeçar: Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Somar casos que podem descrever a mesma solução.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Somar casos que podem descrever a mesma solução.**
+
+Compare o atalho com a regra: Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? A resposta é “0”. Qual justificativa usa os dados desse caso?
+
+a) A peça final deixa um prefixo de comprimento quatro ou três.
+
+b) A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+c) O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) O único padrão proibido é 11. O penúltimo 0 evita a proibição.**
+
+O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit?
+
+Conferência: O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1? A resposta é “Há uma única montagem vazia.”. Qual justificativa usa os dados desse caso?
+
+a) O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+
+b) A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+c) A peça final deixa um prefixo de comprimento quatro ou três.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A construção sem peças é uma possibilidade bem definida e serve como caso inicial.**
+
+A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Última decisão e construção de recorrências”?
+
+a) total = soma dos casos de última decisão
+
+b) aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2
+
+c) aₙ em função de valores anteriores
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) total = soma dos casos de última decisão**
+
+Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
+
+Um caso para relembrar: A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+Referência: Rosen, 6ª ed., §7.1. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Somar casos que podem descrever a mesma solução.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar.**
+
+A condição da regra é o que decide. Evite este atalho: Somar casos que podem descrever a mesma solução.
+
+</details>
+
+### Tela 17 · Pratique
+
+Por que os casos “começa por 0” e “começa por 10” podem ser somados para n≥2?
+
+a) São disjuntos e cobrem todas as sequências válidas.
+
+b) Porque têm necessariamente a mesma quantidade.
+
+c) Porque toda sequência contém 10.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) São disjuntos e cobrem todas as sequências válidas.**
+
+Toda sequência válida começa por 0 ou, se começa por 1, precisa ter 0 na segunda posição.
+
+</details>
+
+---
+
+## Ponto 58 · Expandir uma recorrência simples
+
+### Tela 1 · Expandir uma recorrência simples
+
+Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+**aₙ=a₀+nd quando aₙ=aₙ₋₁+d**
+
+### Tela 3 · Pratique
+
+Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?
+
+a) 15 km
+
+b) 16 km
+
+c) 19 km
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 19 km**
+
+Houve cinco aumentos de três, então 4 + 5·3 = 19.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? Recupere a condição usada neste caso.
+
+**Em TI.** Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações?
+
+a) 12
+
+b) 16
+
+c) 8
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 16**
+
+Multiplicamos o valor inicial por 2³, obtendo 2·8.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?
+
+**2. Escolha a ferramenta**
+
+Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+**3. Conclua e confira**
+
+19 km — Houve cinco aumentos de três, então 4 + 5·3 = 19.
+
+### Tela 7 · Pratique
+
+Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2?
+
+a) aₙ=5+2n
+
+b) aₙ=2+5n
+
+c) aₙ=5·2ⁿ
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) aₙ=5+2n**
+
+A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? A resposta é “19 km”. Qual justificativa usa os dados desse caso?
+
+a) Multiplicamos o valor inicial por 2³, obtendo 2·8.
+
+b) A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+c) Houve cinco aumentos de três, então 4 + 5·3 = 19.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Houve cinco aumentos de três, então 4 + 5·3 = 19.**
+
+Houve cinco aumentos de três, então 4 + 5·3 = 19.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Errar em uma unidade no número de aplicações.
+
+Condição para recomeçar: Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Errar em uma unidade no número de aplicações.
+
+b) Explicar a decisão com os dados do enunciado.
+
+c) Testar se a resposta satisfaz o requisito original.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Errar em uma unidade no número de aplicações.**
+
+Compare o atalho com a regra: Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? A resposta é “16”. Qual justificativa usa os dados desse caso?
+
+a) A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+b) Multiplicamos o valor inicial por 2³, obtendo 2·8.
+
+c) Houve cinco aumentos de três, então 4 + 5·3 = 19.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Multiplicamos o valor inicial por 2³, obtendo 2·8.**
+
+Multiplicamos o valor inicial por 2³, obtendo 2·8.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações?
+
+Conferência: Multiplicamos o valor inicial por 2³, obtendo 2·8.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2? A resposta é “aₙ=5+2n”. Qual justificativa usa os dados desse caso?
+
+a) A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+b) Houve cinco aumentos de três, então 4 + 5·3 = 19.
+
+c) Multiplicamos o valor inicial por 2³, obtendo 2·8.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A fórmula usa 5 na base e aumenta sempre duas unidades.**
+
+A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Expandir uma recorrência simples”?
+
+a) bases + substituição na regra
+
+b) ordem, restrição, sobreposição, recorrência
+
+c) aₙ=a₀+nd quando aₙ=aₙ₋₁+d
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) aₙ=a₀+nd quando aₙ=aₙ₋₁+d**
+
+Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+Um caso para relembrar: A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+Referência: Rosen, 6ª ed., §§7.1–7.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+b) Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.
+
+c) Errar em uma unidade no número de aplicações.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.**
+
+A condição da regra é o que decide. Evite este atalho: Errar em uma unidade no número de aplicações.
+
+</details>
+
+### Tela 17 · Pratique
+
+Para T₀=0 e Tₙ=2Tₙ₋₁+1, qual fórmula é correta?
+
+a) Tₙ=2ⁿ.
+
+b) Tₙ=n².
+
+c) Tₙ=2ⁿ−1.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Tₙ=2ⁿ−1.**
 
 A base dá 0 e 2(2ⁿ⁻¹−1)+1=2ⁿ−1.
 
-3. Na recorrência aₙ=3aₙ₋₁−2aₙ₋₂, qual equação característica aparece?
+</details>
 
-   a) r−3=0.
-   b) r²−3r+2=0.
-   c) r²+3r−2=0.
+---
 
-Resposta: r²−3r+2=0.
+## Ponto 59 · Testar fórmulas candidatas para uma recorrência
+
+### Tela 1 · Testar fórmulas candidatas para uma recorrência
+
+Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂?
+
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
+
+### Tela 2 · Dar nome à ideia
+
+Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+**bases + substituição na regra**
+
+### Tela 3 · Pratique
+
+Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂?
+
+a) 9
+
+b) 7
+
+c) 5
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) 7**
+
+Substituir dá 3·3 − 2·1 = 7.
+
+</details>
+
+### Tela 4 · A mesma ideia em dois cenários
+
+**No dia a dia.** Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂? Recupere a condição usada neste caso.
+
+**Em TI.** Para a recorrência a₀=1, a₁=3, aₙ=3aₙ₋₁−2aₙ₋₂, qual candidata funciona? Identifique onde a mesma condição aparece.
+
+### Tela 5 · Pratique
+
+Para a recorrência a₀=1, a₁=3, aₙ=3aₙ₋₁−2aₙ₋₂, qual candidata funciona?
+
+a) aₙ=2·2ⁿ−1
+
+b) aₙ=2n+1
+
+c) aₙ=3ⁿ
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) aₙ=2·2ⁿ−1**
+
+A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂?
+
+**2. Escolha a ferramenta**
+
+Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+**3. Conclua e confira**
+
+7 — Substituir dá 3·3 − 2·1 = 7.
+
+### Tela 7 · Pratique
+
+Uma fórmula acerta a₀ e a₁ mas não respeita a regra em n=2. O que conclui?
+
+a) Ela é válida por acertar as bases.
+
+b) Ela só falha se a₀ for zero.
+
+c) Ela não descreve a sequência.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Ela não descreve a sequência.**
+
+Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂? A resposta é “7”. Qual justificativa usa os dados desse caso?
+
+a) Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+b) Substituir dá 3·3 − 2·1 = 7.
+
+c) A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Substituir dá 3·3 − 2·1 = 7.**
+
+Substituir dá 3·3 − 2·1 = 7.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Aceitar uma fórmula só porque reproduz os dois primeiros termos.
+
+Condição para recomeçar: Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Explicar a decisão com os dados do enunciado.
+
+b) Testar se a resposta satisfaz o requisito original.
+
+c) Aceitar uma fórmula só porque reproduz os dois primeiros termos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Aceitar uma fórmula só porque reproduz os dois primeiros termos.**
+
+Compare o atalho com a regra: Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Para a recorrência a₀=1, a₁=3, aₙ=3aₙ₋₁−2aₙ₋₂, qual candidata funciona? A resposta é “aₙ=2·2ⁿ−1”. Qual justificativa usa os dados desse caso?
+
+a) A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+
+b) Substituir dá 3·3 − 2·1 = 7.
+
+c) Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.**
+
+A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Para a recorrência a₀=1, a₁=3, aₙ=3aₙ₋₁−2aₙ₋₂, qual candidata funciona?
+
+Conferência: A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Uma fórmula acerta a₀ e a₁ mas não respeita a regra em n=2. O que conclui? A resposta é “Ela não descreve a sequência.”. Qual justificativa usa os dados desse caso?
+
+a) Substituir dá 3·3 − 2·1 = 7.
+
+b) A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+
+c) Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Um único termo incompatível refuta a proposta de fórmula para todos os índices.**
+
+Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Testar fórmulas candidatas para uma recorrência”?
+
+a) aₙ=a₀+nd quando aₙ=aₙ₋₁+d
+
+b) bases + substituição na regra
+
+c) ordem, restrição, sobreposição, recorrência
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) bases + substituição na regra**
+
+Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+Um caso para relembrar: Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+Em aₙ=3aₙ₋₁−2aₙ₋₂, testar rⁿ leva à equação característica r²−3r+2=0. As raízes 1 e 2 sugerem aₙ=A+B·2ⁿ. De a₀=1 e a₁=3 vêm A+B=1 e A+2B=3, então B=2 e A=−1. Substitua nas bases e na recorrência para conferir.
+
+Referência: Rosen, 6ª ed., §§7.1–7.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.
+
+b) Aceitar uma fórmula só porque reproduz os dois primeiros termos.
+
+c) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos.**
+
+A condição da regra é o que decide. Evite este atalho: Aceitar uma fórmula só porque reproduz os dois primeiros termos.
+
+</details>
+
+### Tela 17 · Pratique
+
+Na recorrência aₙ=3aₙ₋₁−2aₙ₋₂, qual equação característica aparece?
+
+a) r−3=0.
+
+b) r²−3r+2=0.
+
+c) r²+3r−2=0.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) r²−3r+2=0.**
 
 Substitua aₙ=rⁿ e reúna os termos da regra homogênea.
 
-4. Quais são as raízes de r²−3r+2=0?
+</details>
 
-   a) 1 e 2.
-   b) −1 e −2.
-   c) 2 e 3.
+---
 
-Resposta: 1 e 2.
+## Ponto 60 · Missão final: escolher a ferramenta de contagem
 
-A fatoração é (r−1)(r−2).
+### Tela 1 · Missão final: escolher a ferramenta de contagem
 
-5. Com a₀=1 e a₁=3, quais coeficientes satisfazem aₙ=A+B·2ⁿ?
+Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?
 
-   a) A=1 e B=2.
-   b) A=2 e B=−1.
-   c) A=−1 e B=2.
+Antes de calcular, diga com suas palavras o que é preciso descobrir.
 
-Resposta: A=−1 e B=2.
+### Tela 2 · Dar nome à ideia
 
-A+B=1 e A+2B=3 dão B=2 e A=−1.
+Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
 
-6. Na sequência anterior, quanto vale a₄?
+**ordem, restrição, sobreposição, recorrência**
 
-   a) 63.
-   b) 31.
-   c) 15.
+### Tela 3 · Pratique
 
-Resposta: 31.
+Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?
 
-A fórmula 2ⁿ⁺¹−1 dá 2⁵−1=31.
+a) 35
 
-7. Qual é a escrita binária de 31?
+b) 210
 
-   a) 11111₂.
-   b) 10000₂.
-   c) 11110₂.
+c) 21
 
-Resposta: 11111₂.
+<details>
+<summary>Resposta comentada</summary>
 
-31=16+8+4+2+1, somando cinco potências consecutivas de 2.
+**a) 35**
 
-8. Por que a fórmula homogênea não pode ser aplicada diretamente a Tₙ=2Tₙ₋₁+1?
+É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
 
-   a) Porque nenhuma recorrência possui fórmula explícita.
-   b) Porque T₀=0 é proibido.
-   c) Há um termo adicional independente dos termos anteriores.
+</details>
 
-Resposta: Há um termo adicional independente dos termos anteriores.
+### Tela 4 · A mesma ideia em dois cenários
 
-O +1 torna a recorrência não homogênea e precisa ser tratado.
+**No dia a dia.** Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? Recupere a condição usada neste caso.
 
-9. Qual verificação é necessária para aceitar uma fórmula explícita proposta?
+**Em TI.** Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? Identifique onde a mesma condição aparece.
 
-   a) Observar que seus valores são positivos.
-   b) Conferir as bases e demonstrar que satisfaz a recorrência no domínio.
-   c) Conferir apenas o termo n=1.
+### Tela 5 · Pratique
 
-Resposta: Conferir as bases e demonstrar que satisfaz a recorrência no domínio.
+Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem?
+
+a) 21
+
+b) 13
+
+c) 17
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) 17**
+
+Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+
+</details>
+
+### Tela 6 · Exemplo guiado
+
+**1. Leia a situação**
+
+Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?
+
+**2. Escolha a ferramenta**
+
+Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
+
+**3. Conclua e confira**
+
+35 — É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
+
+### Tela 7 · Pratique
+
+Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho?
+
+a) Uma combinação de dois caminhos sem olhar o tamanho.
+
+b) Uma recorrência que soma as contagens dos dois tamanhos anteriores.
+
+c) Um fatorial de todos os movimentos possíveis.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Uma recorrência que soma as contagens dos dois tamanhos anteriores.**
+
+A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.
+
+</details>
+
+### Tela 8 · Pratique
+
+O caso dizia: Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? A resposta é “35”. Qual justificativa usa os dados desse caso?
+
+a) É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
+
+b) Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+
+c) A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.**
+
+É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
+
+</details>
+
+### Tela 9 · Investigue o erro
+
+Atalho que dá errado: Usar fatorial para qualquer problema que mencione escolhas.
+
+Condição para recomeçar: Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
+
+### Tela 10 · Pratique
+
+Qual atalho faria você perder uma condição importante neste ponto?
+
+a) Testar se a resposta satisfaz o requisito original.
+
+b) Usar fatorial para qualquer problema que mencione escolhas.
+
+c) Explicar a decisão com os dados do enunciado.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) Usar fatorial para qualquer problema que mencione escolhas.**
+
+Compare o atalho com a regra: Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
+
+</details>
+
+### Tela 11 · Pratique
+
+O caso dizia: Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? A resposta é “17”. Qual justificativa usa os dados desse caso?
+
+a) É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
+
+b) A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.
+
+c) Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Usando inclusão-exclusão, 12 + 9 − 4 = 17.**
+
+Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+
+</details>
+
+### Tela 12 · Do problema à decisão em TI
+
+Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem?
+
+Conferência: Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+
+Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.
+
+### Tela 13 · Pratique
+
+O caso dizia: Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho? A resposta é “Uma recorrência que soma as contagens dos dois tamanhos anteriores.”. Qual justificativa usa os dados desse caso?
+
+a) Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+
+b) A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.
+
+c) É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**b) A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.**
+
+A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.
+
+</details>
+
+### Tela 14 · Pratique
+
+Qual ferramenta resume a regra de “Missão final: escolher a ferramenta de contagem”?
+
+a) ordem, restrição, sobreposição, recorrência
+
+b) aₙ=a₀+nd quando aₙ=aₙ₋₁+d
+
+c) bases + substituição na regra
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) ordem, restrição, sobreposição, recorrência**
+
+Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
+
+</details>
+
+### Tela 15 · Mapa de bolso
+
+Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
+
+Um caso para relembrar: A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.
+
+Referência: Rosen, 6ª ed., §§7.1–7.2. Texto e exercícios da trilha são autorais.
+
+Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.
+
+### Tela 16 · Pratique
+
+Qual orientação vale ao resolver os casos deste ponto?
+
+a) Usar fatorial para qualquer problema que mencione escolhas.
+
+b) Escolher um resultado pelo tamanho e parar antes de conferir a condição.
+
+c) Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**c) Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.**
+
+A condição da regra é o que decide. Evite este atalho: Usar fatorial para qualquer problema que mencione escolhas.
+
+</details>
+
+### Tela 17 · Pratique
+
+Qual verificação é necessária para aceitar uma fórmula explícita proposta?
+
+a) Conferir as bases e demonstrar que satisfaz a recorrência no domínio.
+
+b) Conferir apenas o termo n=1.
+
+c) Observar que seus valores são positivos.
+
+<details>
+<summary>Resposta comentada</summary>
+
+**a) Conferir as bases e demonstrar que satisfaz a recorrência no domínio.**
 
 Bases e regra determinam a sequência; poucos exemplos não substituem a demonstração.
 
-10. Quantas sequências binárias não vazias têm comprimento no máximo 4?
-
-   a) 30.
-   b) 16.
-   c) 31.
-
-Resposta: 30.
-
-Somamos 2¹+2²+2³+2⁴=30. Incluir o comprimento zero acrescentaria uma sequência e daria 31.
-
-Referência: Rosen, 6ª ed., §§7.1–7.2
+</details>

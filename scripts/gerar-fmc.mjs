@@ -1,220 +1,295 @@
-import { mkdir, writeFile } from "node:fs/promises";
-import unit1 from "./autoria/fmc/unidade-1.mjs";
-import unit2 from "./autoria/fmc/unidade-2.mjs";
-import unit3 from "./autoria/fmc/unidade-3.mjs";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import {
+	originalLessons,
+	readFmcLessons,
+	units,
+} from "./autoria/fmc/trilha.mjs";
+import { studyPage } from "./autoria/leitor.mjs";
 import { pointSchema } from "./esquema-conteudo.mjs";
-export const lessons = [...unit1, ...unit2, ...unit3];
+
 const directory = new URL("../conteudos/fmc/", import.meta.url);
 const publicDirectory = new URL("../public/materiais/fmc/", import.meta.url);
-await mkdir(directory, { recursive: true });
-await mkdir(publicDirectory, { recursive: true });
-const formulas = [
-	"p⇒q ⇔ ¬q⇒¬p",
-	"n=Σ aᵢbⁱ",
-	"−2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹−1",
-	"n par ⇔ ∃k∈ℤ, n=2k",
-	"P(n₀) e ∀k≥n₀: P(k)⇒P(k+1)",
-	"0!=1; (n+1)!=(n+1)n!",
-	"n=dq+r, 0≤r<d",
-	"mdc(a,b)=mdc(b,a mod b)",
-	"n=∏ pᵢ^eᵢ",
-	"a≡b (mod m) ⇔ m∣(a−b)",
-	"ax≡b tem solução ⇔ mdc(a,m)∣b",
-	"a^(p−1)≡1 (mod p), p primo e p∤a",
-	"N=n₁n₂⋯nₖ",
-	"P(n,r)=n!/(n−r)!",
-	"C(n,r)=n!/[r!(n−r)!]",
-	"card(A∪B)=card(A)+card(B)−card(A∩B)",
-	"aₙ=aₙ₋₁+aₙ₋₂; a₀=1, a₁=2",
-	"aₙ=3aₙ₋₁−2aₙ₋₂; a₀=1, a₁=3",
-];
+const lessons = await readFmcLessons();
+const pointName = (n) => String(n).padStart(2, "0");
 const paragraph = (id, texto) => ({ id, tipo: "texto", texto });
-const content = (titulo, values, categoria = "explicacao") => ({
-	titulo,
-	categoria,
-	blocos: values.map((value, i) => paragraph(`texto-${i + 1}`, value)),
-});
-const escapeHtml = (s) =>
-	s
-		.replaceAll("&", "&amp;")
-		.replaceAll("<", "&lt;")
-		.replaceAll(">", "&gt;")
-		.replaceAll('"', "&quot;");
-const manifest = {
-	versao: 1,
-	data: "2026-11-24",
-	trilha: "fmc",
-	fonte:
-		"Rosen, Matemática Discreta e Suas Aplicações, 6ª edição; recorte descrito em FONTES.md",
-	unidades: [
-		{ unidade: 1, inicio: 1, fim: 6, titulo: "Representar e justificar" },
-		{ unidade: 2, inicio: 7, fim: 12, titulo: "Entender os números inteiros" },
-		{ unidade: 3, inicio: 13, fim: 18, titulo: "Contar e reconhecer padrões" },
-	],
-	passos: [],
-	totais: { passos: 18, telas: 306, questoes: 180, exemplos: 18 },
-};
-let html = "";
-let markdown =
-	"# FMC 1 · Conteúdo de estudo\n\nTexto, exemplos e exercícios autorais baseados no recorte do Rosen descrito em FONTES.md. A divisão em unidades é uma proposta do Trilbit, não o calendário oficial de uma turma.\n\n";
-const choicesOf = (l, i) => {
-	const texts = l.quiz[i].slice(1, 4);
-	return texts.map((_, j) => texts[(j + l.n + i) % texts.length]);
-};
-const checks = [];
-for (const l of lessons) {
-	const screens = [];
-	const add = (title, values, category) =>
-		screens.push({
-			modo: "conteudo",
-			conteudo: content(title, values, category),
-		});
-	const quiz = (i) => {
-		const [prompt, correct, ...rest] = l.quiz[i];
-		const explanation = rest.pop();
-		const texts = [correct, ...rest];
-		const alternatives = texts.map((_, j) => ({
-			id: String.fromCharCode(97 + j),
-			texto: texts[(j + l.n + i) % texts.length],
+const json = (data, indentation = 2) =>
+	`${JSON.stringify(data, null, indentation)}\n`;
+
+function makePoint(lesson) {
+	const { n, title, rule, formula, trap, cases, source, extension } = lesson;
+	const [everyday, computing] = cases;
+	const reading = (titulo, values, categoria = "explicacao", resource) => ({
+		modo: "conteudo",
+		conteudo: {
+			titulo,
+			categoria,
+			blocos: [
+				...values.map((texto, i) => paragraph(`texto-${i + 1}`, texto)),
+				...(resource ? [resource] : []),
+			],
+		},
+	});
+	const quiz = (index) => {
+		const [enunciado, correct, wrong1, wrong2, explicacao] = lesson.quiz[index];
+		const [scenario, , , , reasoning] = cases[(index + 1) % 3];
+		const options = [correct, wrong1, wrong2];
+		if (new Set(options).size !== 3)
+			throw new Error(`Alternativas repetidas no ponto ${n}: ${enunciado}`);
+		const alternativas = options.map((_, i) => ({
+			id: ["a", "b", "c"][i],
+			texto: options[(i + n + index) % options.length],
 		}));
-		screens.push({
+		return {
 			modo: "questao",
 			questao: {
 				tipo: "multipla-escolha",
-				enunciado: prompt,
-				alternativas: alternatives,
-				gabarito: alternatives.find((a) => a.texto === correct).id,
-				assunto: l.title,
-				orientacao: `Retome a definição e as condições do problema. ${l.goal}`,
-				explicacao: explanation,
-				essencial: i === 9,
+				enunciado,
+				alternativas,
+				gabarito: alternativas.find(({ texto }) => texto === correct).id,
+				assunto: title,
+				orientacao:
+					index < 3
+						? "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição."
+						: "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+				explicacao,
+				exemplo: `${scenario} ${reasoning}`,
+				essencial: index === 9,
 			},
-		});
+		};
 	};
-	add(l.title, [l.hook, `Ao concluir: ${l.goal}`, `Para começar: ${l.prereq}`]);
-	add("Dar nome às ideias", [l.concept]);
-	screens.at(-1).conteudo.blocos.push({
-		id: "formula-central",
-		tipo: "formula",
-		leitura: l.goal,
-		termos: [{ forma: "texto", valor: formulas[l.n - 1] }],
-	});
-	quiz(0);
-	add("Por que isso funciona?", [l.why]);
-	quiz(1);
-	screens.push({
+	const walkthrough = {
 		modo: "questao",
 		questao: {
 			tipo: "passo-a-passo",
-			enunciado: `Exemplo guiado · ${l.title}`,
-			assunto: l.title,
-			passos: l.example.map((value, i) => ({
+			enunciado: `Exemplo guiado · ${title}`,
+			assunto: title,
+			passos: [
+				["Leia a situação", everyday[0]],
+				["Escolha a ferramenta", rule],
+				["Conclua e confira", `${everyday[1]} — ${everyday[4]}`],
+			].map(([titulo, texto], i) => ({
 				id: `passo-${i + 1}`,
-				titulo: [
-					"Organizar as informações",
-					"Desenvolver o raciocínio",
-					"Concluir e conferir",
-				][i],
-				blocos: [paragraph(`exemplo-${i + 1}`, value)],
+				titulo,
+				blocos: [paragraph(`exemplo-${i + 1}`, texto)],
 			})),
 		},
-	});
-	quiz(2);
-	quiz(3);
-	add("O erro que vale investigar", [
-		l.trap,
-		"Explique por que o argumento falha e teste as condições antes de continuar.",
-	]);
-	quiz(4);
-	quiz(5);
-	add("Levar a ideia para outra situação", [l.transfer]);
-	quiz(6);
-	quiz(7);
-	add(
-		"Mapa de bolso",
-		[
-			l.concept,
-			`Referência: ${l.source}. Texto e exercícios desta trilha são autorais.`,
-			`Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo.`,
-		],
-		"material",
-	);
-	quiz(8);
-	quiz(9);
-	const file = pointSchema.parse({
+	};
+	const screens = [
+		reading(title, [
+			everyday[0],
+			"Antes de calcular, diga com suas palavras o que é preciso descobrir.",
+		]),
+		reading("Dar nome à ideia", [rule], "explicacao", {
+			id: "formula-central",
+			tipo: "formula",
+			leitura: rule,
+			termos: [{ forma: "texto", valor: formula }],
+		}),
+		quiz(0),
+		reading("A mesma ideia em dois cenários", [], "diagrama", {
+			id: "roteiro",
+			tipo: "diagrama",
+			legenda: "Compare o que o problema pede nos dois contextos.",
+			dados: {
+				modelo: "quadro",
+				linhas: [
+					{
+						simbolo: "No dia a dia",
+						leitura: everyday[0],
+						exemplo: "Recupere a condição usada neste caso.",
+					},
+					{
+						simbolo: "Em TI",
+						leitura: computing[0],
+						exemplo: "Identifique onde a mesma condição aparece.",
+					},
+				],
+			},
+		}),
+		quiz(1),
+		walkthrough,
+		quiz(2),
+		quiz(3),
+		reading("Investigue o erro", [
+			`Atalho que dá errado: ${trap}`,
+			`Condição para recomeçar: ${rule}`,
+		]),
+		quiz(8),
+		quiz(4),
+		reading("Do problema à decisão em TI", [
+			computing[0],
+			`Conferência: ${computing[4]}`,
+			"Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude.",
+		]),
+		quiz(5),
+		quiz(6),
+		reading(
+			"Mapa de bolso",
+			[
+				rule,
+				`Um caso para relembrar: ${cases[2][4]}`,
+				...(extension ? [extension] : []),
+				`Referência: ${source}. Texto e exercícios da trilha são autorais.`,
+			],
+			"material",
+			paragraph(
+				"roteiro-fmc-v2",
+				"Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais.",
+			),
+		),
+		quiz(7),
+		quiz(9),
+	];
+	return pointSchema.parse({
 		versao: 1,
 		trilha: "fmc",
-		ponto: l.n,
+		ponto: n,
 		atividades: [
 			{
-				id: `fmc-v1-passo-${String(l.n).padStart(2, "0")}`,
-				titulo: l.title,
-				questoes: screens.map((e, i) => ({
-					...e,
+				id: `fmc-v2-passo-${pointName(n)}`,
+				titulo: title,
+				questoes: screens.map((entry, i) => ({
+					...entry,
 					numero: i + 1,
 					ordem: i + 1,
 				})),
 			},
 		],
 	});
-	await writeFile(
-		new URL(`${String(l.n).padStart(2, "0")}.json`, directory),
-		JSON.stringify(file, null, 2) + "\n",
-	);
-	manifest.passos.push({
-		ponto: l.n,
-		titulo: l.title,
-		arquivo: `${String(l.n).padStart(2, "0")}.json`,
-		telas: 17,
-		questoes: 10,
-		exemplos: 1,
+}
+
+const points = lessons.map(makePoint);
+const manifest = {
+	versao: 2,
+	data: "2026-12-03",
+	trilha: "fmc",
+	fonte:
+		"Rosen, Matemática Discreta e Suas Aplicações, 6ª edição; recorte descrito em FONTES.md",
+	unidades: units,
+	passos: points.map((point) => {
+		const [activity] = point.atividades;
+		return {
+			ponto: point.ponto,
+			titulo: activity.titulo,
+			arquivo: `${pointName(point.ponto)}.json`,
+			telas: activity.questoes.length,
+			questoes: activity.questoes.filter(({ questao }) => questao?.gabarito)
+				.length,
+			exemplos: activity.questoes.filter(
+				({ questao }) => questao?.tipo === "passo-a-passo",
+			).length,
+		};
+	}),
+	totais: { passos: points.length, telas: 0, questoes: 0, exemplos: 0 },
+};
+for (const point of manifest.passos) {
+	manifest.totais.telas += point.telas;
+	manifest.totais.questoes += point.questoes;
+	manifest.totais.exemplos += point.exemplos;
+}
+
+function markdownPoint(point) {
+	const [activity] = point.atividades;
+	const screens = activity.questoes.map(({ numero, conteudo, questao }) => {
+		if (conteudo) {
+			const blocks = conteudo.blocos.map((block) => {
+				if (block.tipo === "formula") return `**${block.termos[0].valor}**`;
+				if (block.tipo === "diagrama")
+					return block.dados.linhas
+						.map((row) => `**${row.simbolo}.** ${row.leitura} ${row.exemplo}`)
+						.join("\n\n");
+				return block.texto;
+			});
+			return `### Tela ${numero} · ${conteudo.titulo}\n\n${blocks.join("\n\n")}`;
+		}
+		if (questao.tipo === "passo-a-passo")
+			return `### Tela ${numero} · Exemplo guiado\n\n${questao.passos
+				.map(
+					(step, i) =>
+						`**${i + 1}. ${step.titulo}**\n\n${step.blocos[0].texto}`,
+				)
+				.join("\n\n")}`;
+		const answer = questao.alternativas.find(
+			({ id }) => id === questao.gabarito,
+		);
+		return `### Tela ${numero} · Pratique\n\n${questao.enunciado}\n\n${questao.alternativas
+			.map(({ id, texto }) => `${id}) ${texto}`)
+			.join(
+				"\n\n",
+			)}\n\n<details>\n<summary>Resposta comentada</summary>\n\n**${answer.id}) ${answer.texto}**\n\n${questao.explicacao}\n\n</details>`;
 	});
-	const [prompt, answer, ...rest] = l.quiz[0];
-	rest.pop();
-	const options = [answer, ...rest];
-	checks.push({
+	return `## Ponto ${point.ponto} · ${activity.titulo}\n\n${screens.join("\n\n")}`;
+}
+
+const checks = points.map(({ atividades: [activity] }) => {
+	const q = activity.questoes.find(({ questao }) => questao?.gabarito).questao;
+	return {
+		prompt: q.enunciado,
+		alternatives: q.alternativas,
+		answer: q.gabarito,
+	};
+});
+const oldChecks = originalLessons.map(
+	({ quiz: [[prompt, correct, wrong1, wrong2]] }) => ({
 		prompt,
-		alternatives: options.map((texto, i) => ({
-			id: String.fromCharCode(97 + i),
+		alternatives: [correct, wrong1, wrong2].map((texto, i) => ({
+			id: ["a", "b", "c"][i],
 			texto,
 		})),
 		answer: "a",
-	});
-	markdown += `## ${l.n}. ${l.title}\n\n${l.hook}\n\n${l.concept}\n\n${l.why}\n\n### Exemplo guiado\n\n${l.example.join("\n\n")}\n\n### Atenção\n\n${l.trap}\n\n### Aplicação\n\n${l.transfer}\n\n### Exercícios comentados\n\n${l.quiz
-		.map(
-			([q, correct, ...other], i) =>
-				`${i + 1}. ${q}\n\n${choicesOf(l, i)
-					.map((v, k) => `   ${String.fromCharCode(97 + k)}) ${v}`)
-					.join("\n")}\n\nResposta: ${correct}\n\n${other.at(-1)}\n`,
-		)
-		.join("\n")}\nReferência: ${l.source}\n\n`;
-	html += `<section id="passo-${l.n}"><h2>${l.n}. ${escapeHtml(l.title)}</h2><p>${escapeHtml(l.hook)}</p><h3>Conceito</h3><p>${escapeHtml(l.concept)}</p><h3>Por que funciona?</h3><p>${escapeHtml(l.why)}</p><h3>Exemplo guiado</h3><ol>${l.example.map((v) => `<li>${escapeHtml(v)}</li>`).join("")}</ol><h3>Investigue o erro</h3><p>${escapeHtml(l.trap)}</p><p>${escapeHtml(l.transfer)}</p><h3>Pratique</h3>${l.quiz
-		.map(
-			([q, correct, ...rest], i) =>
-				`<article><h4>${i + 1}. ${escapeHtml(q)}</h4><ol type="a">${choicesOf(
-					l,
-					i,
-				)
-					.map((v) => `<li>${escapeHtml(v)}</li>`)
-					.join(
-						"",
-					)}</ol><details><summary>Resposta comentada</summary><p>${escapeHtml(correct)}</p><p>${escapeHtml(rest.at(-1))}</p></details></article>`,
-		)
-		.join("")}<p>Referência: ${escapeHtml(l.source)}.</p></section>`;
-}
-await writeFile(
-	new URL("manifesto.json", directory),
-	JSON.stringify(manifest, null, 2) + "\n",
+	}),
 );
-await writeFile(new URL("APOSTILA.md", directory), `${markdown.trimEnd()}\n`);
-await writeFile(
-	new URL("../src/server/fmc-material-checks.json", import.meta.url),
-	JSON.stringify(checks, null, "\t") + "\n",
+
+await mkdir(directory, { recursive: true });
+await mkdir(publicDirectory, { recursive: true });
+await Promise.all(
+	points.map((point) =>
+		writeFile(
+			new URL(`${pointName(point.ponto)}.json`, directory),
+			json(point),
+		),
+	),
 );
-await writeFile(
-	new URL("leitor.html", publicDirectory),
-	`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FMC 1 · Material de estudo</title><style>body{font:18px/1.7 system-ui;max-width:56rem;margin:auto;padding:1.5rem;color:#18203b;background:#fafbff;overflow-wrap:anywhere}section{margin:3rem 0;border-top:1px solid #ccd0dd}article{padding:1rem;border:1px solid #ccd0dd;border-radius:12px;margin:1rem 0}a{color:#5143e3}summary{cursor:pointer;padding:.5rem}li{margin:.5rem 0}</style><header><h1>FMC 1 · Representar, demonstrar e contar</h1><p>Três unidades, 18 módulos, 180 exercícios comentados e 18 exemplos guiados. Material autoral baseado no recorte do Rosen.</p><a href="/aprender?modulo=fmc">Voltar à trilha</a><nav aria-label="Módulos">${lessons.map((l) => `<a href="#passo-${l.n}">${l.n}. ${escapeHtml(l.title)}</a><br>`).join("")}</nav></header><main>${html}</main></html>`,
-);
+const intro =
+	"# FMC 1 · Representar, demonstrar e contar\n\nTrês unidades com 20 pontos cada. Em cada ponto, passe da situação cotidiana para a aplicação em TI, resolva um exemplo e tente as questões antes de abrir as respostas.\n\n";
+const outline = units
+	.map(
+		({ unidade, titulo, inicio, fim }) =>
+			`- Unidade ${unidade} · ${titulo} (pontos ${inicio}–${fim})`,
+	)
+	.join("\n");
+const sora = (
+	await readFile(new URL("../public/fonts/sora.woff2", import.meta.url))
+).toString("base64");
+await Promise.all([
+	writeFile(new URL("manifesto.json", directory), json(manifest)),
+	writeFile(
+		new URL("APOSTILA.md", directory),
+		`${intro}${outline}\n\n${points.map(markdownPoint).join("\n\n---\n\n")}\n`,
+	),
+	writeFile(
+		new URL("../src/server/fmc-material-checks.json", import.meta.url),
+		json(checks, "\t"),
+	),
+	writeFile(
+		new URL("../src/server/fmc-material-checks-v1.json", import.meta.url),
+		json(oldChecks, "\t"),
+	),
+	writeFile(
+		new URL("leitor.html", publicDirectory),
+		studyPage(points, sora, {
+			title: "Fundamentos de Matemática para Computação · FMC 1",
+			slug: "fmc",
+			storageKey: "fmc-v2-posicao",
+			trailHref: "/aprender?modulo=fmc",
+			intro:
+				"Três unidades, 60 pontos, 1.020 telas e 600 questões comentadas. Explore o mesmo princípio no dia a dia e em TI.",
+			units: units.map(({ titulo }) => titulo),
+			notice:
+				"Roteiro autoral do Trilbit, baseado no recorte do Rosen descrito em FONTES.md. Esta divisão em unidades é uma proposta de estudo.",
+		}),
+	),
+]);
 console.log(
-	"Gerados 18 módulos, 306 telas, 180 exercícios e 18 exemplos de FMC 1.",
+	`Gerados ${manifest.totais.passos} pontos, ${manifest.totais.telas} telas, ${manifest.totais.questoes} questões e ${manifest.totais.exemplos} exemplos de FMC 1.`,
 );

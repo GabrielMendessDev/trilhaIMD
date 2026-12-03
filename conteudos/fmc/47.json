@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 47,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-47",
+      "titulo": "Combinações: montar grupos sem ordem",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Combinações: montar grupos sem ordem",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "C(n,r) = P(n,r)/r!"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.",
+            "exemplo": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "25"
+              },
+              {
+                "id": "b",
+                "texto": "10"
+              },
+              {
+                "id": "c",
+                "texto": "20"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.",
+            "exemplo": "Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem? O produto 4·3 conta cada dupla duas vezes.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "20"
+              },
+              {
+                "id": "b",
+                "texto": "120"
+              },
+              {
+                "id": "c",
+                "texto": "18"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Combinações: montar grupos sem ordem",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "10 — Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O produto 4·3 conta cada dupla duas vezes.",
+            "exemplo": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "12"
+              },
+              {
+                "id": "b",
+                "texto": "16"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? A resposta é “10”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.",
+            "exemplo": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O produto 4·3 conta cada dupla duas vezes."
+              },
+              {
+                "id": "b",
+                "texto": "Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10."
+              },
+              {
+                "id": "c",
+                "texto": "Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Contar o grupo em todas as ordens como se fossem grupos diferentes."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.",
+            "exemplo": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Contar o grupo em todas as ordens como se fossem grupos diferentes."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? A resposta é “20”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.",
+            "exemplo": "Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem? O produto 4·3 conta cada dupla duas vezes.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos."
+              },
+              {
+                "id": "b",
+                "texto": "Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10."
+              },
+              {
+                "id": "c",
+                "texto": "O produto 4·3 conta cada dupla duas vezes."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O produto 4·3 conta cada dupla duas vezes.",
+            "exemplo": "Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10."
+              },
+              {
+                "id": "b",
+                "texto": "Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos."
+              },
+              {
+                "id": "c",
+                "texto": "O produto 4·3 conta cada dupla duas vezes."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Combinações: montar grupos sem ordem”?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos.",
+            "exemplo": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "C(n,r) = C(n,n−r)"
+              },
+              {
+                "id": "b",
+                "texto": "C(n,r) = P(n,r)/r!"
+              },
+              {
+                "id": "c",
+                "texto": "coeficiente = C(n,r)"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O produto 4·3 conta cada dupla duas vezes."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Contar o grupo em todas as ordens como se fossem grupos diferentes.",
+            "exemplo": "Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem? O produto 4·3 conta cada dupla duas vezes.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos."
+              },
+              {
+                "id": "b",
+                "texto": "Contar o grupo em todas as ordens como se fossem grupos diferentes."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quanto vale C(8,3)?",
+            "assunto": "Combinações: montar grupos sem ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "8·7·6 dividido por 3·2·1 resulta em 56.",
+            "exemplo": "Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "24."
+              },
+              {
+                "id": "b",
+                "texto": "56."
+              },
+              {
+                "id": "c",
+                "texto": "336."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

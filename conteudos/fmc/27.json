@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 27,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-27",
+      "titulo": "Euclides estendido: remontando o MDC",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Euclides estendido: remontando o MDC",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "mdc(a,b) = ax + by"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Duas medidas de 18 somam 36; subtrair 30 deixa seis.",
+            "exemplo": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? A conta 525 − 504 dá 21, que é o MDC de 105 e 252.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2·18 − 30"
+              },
+              {
+                "id": "b",
+                "texto": "18 − 30"
+              },
+              {
+                "id": "c",
+                "texto": "30 − 18"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A conta 525 − 504 dá 21, que é o MDC de 105 e 252.",
+            "exemplo": "Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30. Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "63"
+              },
+              {
+                "id": "b",
+                "texto": "31"
+              },
+              {
+                "id": "c",
+                "texto": "21"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Euclides estendido: remontando o MDC",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "2·18 − 30 — Duas medidas de 18 somam 36; subtrair 30 deixa seis."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30.",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.",
+            "exemplo": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? Duas medidas de 18 somam 36; subtrair 30 deixa seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2 = 16 − 30"
+              },
+              {
+                "id": "b",
+                "texto": "2 = 2·16 − 30"
+              },
+              {
+                "id": "c",
+                "texto": "2 = 30 − 2·16"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? A resposta é “2·18 − 30”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Duas medidas de 18 somam 36; subtrair 30 deixa seis.",
+            "exemplo": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? A conta 525 − 504 dá 21, que é o MDC de 105 e 252.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Duas medidas de 18 somam 36; subtrair 30 deixa seis."
+              },
+              {
+                "id": "b",
+                "texto": "A conta 525 − 504 dá 21, que é o MDC de 105 e 252."
+              },
+              {
+                "id": "c",
+                "texto": "Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Exigir que os coeficientes sejam sempre positivos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.",
+            "exemplo": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? Duas medidas de 18 somam 36; subtrair 30 deixa seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Exigir que os coeficientes sejam sempre positivos."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? A resposta é “21”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A conta 525 − 504 dá 21, que é o MDC de 105 e 252.",
+            "exemplo": "Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30. Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Duas medidas de 18 somam 36; subtrair 30 deixa seis."
+              },
+              {
+                "id": "b",
+                "texto": "Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada."
+              },
+              {
+                "id": "c",
+                "texto": "A conta 525 − 504 dá 21, que é o MDC de 105 e 252."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A conta 525 − 504 dá 21, que é o MDC de 105 e 252."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30. A resposta é “2 = 2·16 − 30”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.",
+            "exemplo": "Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? Duas medidas de 18 somam 36; subtrair 30 deixa seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A conta 525 − 504 dá 21, que é o MDC de 105 e 252."
+              },
+              {
+                "id": "b",
+                "texto": "Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada."
+              },
+              {
+                "id": "c",
+                "texto": "Duas medidas de 18 somam 36; subtrair 30 deixa seis."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Euclides estendido: remontando o MDC”?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos.",
+            "exemplo": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? A conta 525 − 504 dá 21, que é o MDC de 105 e 252.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "mdc(a,b) = ax + by"
+              },
+              {
+                "id": "b",
+                "texto": "d ∣ a e d ∣ b, com d máximo"
+              },
+              {
+                "id": "c",
+                "texto": "mmc(a,b) = ab/mdc(a,b), para a,b positivos"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Exigir que os coeficientes sejam sempre positivos.",
+            "exemplo": "Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30. Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Exigir que os coeficientes sejam sempre positivos."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual identidade de Bézout para 35 e 12 produz o MDC 1?",
+            "assunto": "Euclides estendido: remontando o MDC",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "36−35=1, logo 35 e 12 são coprimos.",
+            "exemplo": "Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? A conta 525 − 504 dá 21, que é o MDC de 105 e 252.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3·12−35=1."
+              },
+              {
+                "id": "b",
+                "texto": "35−2·12=1."
+              },
+              {
+                "id": "c",
+                "texto": "35+12=1."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

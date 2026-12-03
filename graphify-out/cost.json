@@ -30,6 +30,14 @@
       "files": 166,
       "usage_available": false,
       "note": "Agent usage unavailable; zero counts are unmeasured placeholders."
+    },
+    {
+      "date": "2026-12-03T15:50:25.316869+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 199,
+      "usage_available": false,
+      "note": "Agent token usage unavailable. Zero counts are placeholders for unmeasured usage."
     }
   ],
   "total_input_tokens": 0,

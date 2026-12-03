@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 35,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-35",
+      "titulo": "Inverso modular: o passo que desfaz outro",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Inverso modular: o passo que desfaz outro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "ax ≡ 1 (mod m) ⇔ x é inverso de a"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "3·5 = 15, que deixa resto um ao dividir por sete.",
+            "exemplo": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "5"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.",
+            "exemplo": "Qual é o inverso de 7 módulo 26? 7·15 = 105 = 26·4 + 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "MDC de 4 e 8 é 4."
+              },
+              {
+                "id": "b",
+                "texto": "Quatro é menor que oito."
+              },
+              {
+                "id": "c",
+                "texto": "O módulo tem mais de cinco valores."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Inverso modular: o passo que desfaz outro",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "5 — 3·5 = 15, que deixa resto um ao dividir por sete."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o inverso de 7 módulo 26?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "7·15 = 105 = 26·4 + 1.",
+            "exemplo": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? 3·5 = 15, que deixa resto um ao dividir por sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "13"
+              },
+              {
+                "id": "b",
+                "texto": "19"
+              },
+              {
+                "id": "c",
+                "texto": "15"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? A resposta é “5”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "3·5 = 15, que deixa resto um ao dividir por sete.",
+            "exemplo": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7·15 = 105 = 26·4 + 1."
+              },
+              {
+                "id": "b",
+                "texto": "3·5 = 15, que deixa resto um ao dividir por sete."
+              },
+              {
+                "id": "c",
+                "texto": "Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Esperar que todo valor não nulo tenha inverso."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.",
+            "exemplo": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? 3·5 = 15, que deixa resto um ao dividir por sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Esperar que todo valor não nulo tenha inverso."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? A resposta é “MDC de 4 e 8 é 4.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.",
+            "exemplo": "Qual é o inverso de 7 módulo 26? 7·15 = 105 = 26·4 + 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1."
+              },
+              {
+                "id": "b",
+                "texto": "3·5 = 15, que deixa resto um ao dividir por sete."
+              },
+              {
+                "id": "c",
+                "texto": "7·15 = 105 = 26·4 + 1."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual é o inverso de 7 módulo 26? A resposta é “15”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "7·15 = 105 = 26·4 + 1.",
+            "exemplo": "Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? 3·5 = 15, que deixa resto um ao dividir por sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3·5 = 15, que deixa resto um ao dividir por sete."
+              },
+              {
+                "id": "b",
+                "texto": "Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1."
+              },
+              {
+                "id": "c",
+                "texto": "7·15 = 105 = 26·4 + 1."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Inverso modular: o passo que desfaz outro”?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos.",
+            "exemplo": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "d ∣ b é a condição de existência"
+              },
+              {
+                "id": "b",
+                "texto": "ax ≡ 1 (mod m) ⇔ x é inverso de a"
+              },
+              {
+                "id": "c",
+                "texto": "ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: 7·15 = 105 = 26·4 + 1."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Esperar que todo valor não nulo tenha inverso.",
+            "exemplo": "Qual é o inverso de 7 módulo 26? 7·15 = 105 = 26·4 + 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos."
+              },
+              {
+                "id": "b",
+                "texto": "Esperar que todo valor não nulo tenha inverso."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O número 2 possui inverso módulo 6?",
+            "assunto": "Inverso modular: o passo que desfaz outro",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Só as classes coprimas ao módulo possuem inverso.",
+            "exemplo": "Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Sim, todo número diferente de zero tem inverso."
+              },
+              {
+                "id": "b",
+                "texto": "Não, pois mdc(2,6)=2."
+              },
+              {
+                "id": "c",
+                "texto": "Sim, o inverso é 3."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

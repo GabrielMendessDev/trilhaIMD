@@ -9,7 +9,9 @@ import { FeedbackProvider } from "./_components/feedback";
 export const metadata: Metadata = {
 	title: { default: "trilbit", template: "%s | trilbit" },
 	description: "Aprenda TI. Evolua por trilhas.",
-	icons: { icon: "/brand/trilbit-mark.svg" },
+	// Static mark: tabs freeze an SVG at its first frame, and the animated
+	// trilbit-mark.svg starts with every shape hidden.
+	icons: { icon: "/brand/trilbit-icon.svg" },
 };
 
 export default async function RootLayout({

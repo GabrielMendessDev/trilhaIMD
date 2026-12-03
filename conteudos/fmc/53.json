@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 53,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-53",
+      "titulo": "Três grupos e a interseção que volta",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Três grupos e a interseção que volta",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "A+B+C − AB−AC−BC + ABC"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.",
+            "exemplo": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "22"
+              },
+              {
+                "id": "b",
+                "texto": "20"
+              },
+              {
+                "id": "c",
+                "texto": "18"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.",
+            "exemplo": "Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união? As interseções estão vazias e os três grupos podem ser somados diretamente.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "0"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Três grupos e a interseção que volta",
+            "assunto": "Três grupos e a interseção que volta",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "20 — São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As interseções estão vazias e os três grupos podem ser somados diretamente.",
+            "exemplo": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "8"
+              },
+              {
+                "id": "c",
+                "texto": "12"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? A resposta é “20”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.",
+            "exemplo": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "As interseções estão vazias e os três grupos podem ser somados diretamente."
+              },
+              {
+                "id": "b",
+                "texto": "São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez."
+              },
+              {
+                "id": "c",
+                "texto": "Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Esquecer de recolocar os itens presentes nos três grupos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.",
+            "exemplo": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Esquecer de recolocar os itens presentes nos três grupos."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? A resposta é “0”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.",
+            "exemplo": "Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união? As interseções estão vazias e os três grupos podem ser somados diretamente.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares."
+              },
+              {
+                "id": "b",
+                "texto": "São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez."
+              },
+              {
+                "id": "c",
+                "texto": "As interseções estão vazias e os três grupos podem ser somados diretamente."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união? A resposta é “12”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As interseções estão vazias e os três grupos podem ser somados diretamente.",
+            "exemplo": "Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez."
+              },
+              {
+                "id": "b",
+                "texto": "Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares."
+              },
+              {
+                "id": "c",
+                "texto": "As interseções estão vazias e os três grupos podem ser somados diretamente."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Três grupos e a interseção que volta”?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez.",
+            "exemplo": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "válidos = total − proibidos"
+              },
+              {
+                "id": "b",
+                "texto": "A+B+C − AB−AC−BC + ABC"
+              },
+              {
+                "id": "c",
+                "texto": "máximo ≥ ⌈n/k⌉"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: As interseções estão vazias e os três grupos podem ser somados diretamente."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Esquecer de recolocar os itens presentes nos três grupos.",
+            "exemplo": "Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união? As interseções estão vazias e os três grupos podem ser somados diretamente.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez."
+              },
+              {
+                "id": "b",
+                "texto": "Esquecer de recolocar os itens presentes nos três grupos."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Na inclusão-exclusão de três conjuntos, o que fazemos com a interseção tripla após subtrair as interseções de pares?",
+            "assunto": "Três grupos e a interseção que volta",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O elemento triplo teve saldo zero após as duas etapas anteriores; precisa aparecer uma vez.",
+            "exemplo": "Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Ignoramos sempre."
+              },
+              {
+                "id": "b",
+                "texto": "Adicionamos uma vez."
+              },
+              {
+                "id": "c",
+                "texto": "Subtraímos mais uma vez."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

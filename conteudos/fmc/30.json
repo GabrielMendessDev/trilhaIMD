@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 30,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-30",
+      "titulo": "MDC e MMC pelos expoentes",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "MDC e MMC pelos expoentes",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "mdc: mínimo; mmc: máximo"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.",
+            "exemplo": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "18"
+              },
+              {
+                "id": "b",
+                "texto": "36"
+              },
+              {
+                "id": "c",
+                "texto": "180"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.",
+            "exemplo": "Qual expoente de 5 entra no MDC de 9 e 15? O fator cinco está ausente de 9, e o menor expoente é zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "360"
+              },
+              {
+                "id": "c",
+                "texto": "60"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · MDC e MMC pelos expoentes",
+            "assunto": "MDC e MMC pelos expoentes",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "18 — Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual expoente de 5 entra no MDC de 9 e 15?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O fator cinco está ausente de 9, e o menor expoente é zero.",
+            "exemplo": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "0"
+              },
+              {
+                "id": "c",
+                "texto": "1"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? A resposta é “18”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.",
+            "exemplo": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18."
+              },
+              {
+                "id": "b",
+                "texto": "Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60."
+              },
+              {
+                "id": "c",
+                "texto": "O fator cinco está ausente de 9, e o menor expoente é zero."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Inverter o papel do mínimo e do máximo."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.",
+            "exemplo": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Inverter o papel do mínimo e do máximo."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? A resposta é “60”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.",
+            "exemplo": "Qual expoente de 5 entra no MDC de 9 e 15? O fator cinco está ausente de 9, e o menor expoente é zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18."
+              },
+              {
+                "id": "b",
+                "texto": "O fator cinco está ausente de 9, e o menor expoente é zero."
+              },
+              {
+                "id": "c",
+                "texto": "Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual expoente de 5 entra no MDC de 9 e 15? A resposta é “0”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O fator cinco está ausente de 9, e o menor expoente é zero.",
+            "exemplo": "Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60."
+              },
+              {
+                "id": "b",
+                "texto": "O fator cinco está ausente de 9, e o menor expoente é zero."
+              },
+              {
+                "id": "c",
+                "texto": "Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “MDC e MMC pelos expoentes”?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero.",
+            "exemplo": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "mdc: mínimo; mmc: máximo"
+              },
+              {
+                "id": "b",
+                "texto": "p primo ⇒ divisores positivos {1,p}"
+              },
+              {
+                "id": "c",
+                "texto": "τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O fator cinco está ausente de 9, e o menor expoente é zero."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Inverter o papel do mínimo e do máximo.",
+            "exemplo": "Qual expoente de 5 entra no MDC de 9 e 15? O fator cinco está ausente de 9, e o menor expoente é zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Inverter o papel do mínimo e do máximo."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O que significa a unicidade da fatoração prima?",
+            "assunto": "MDC e MMC pelos expoentes",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Trocar a ordem dos fatores não gera uma fatoração essencialmente diferente.",
+            "exemplo": "Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os fatores primos e seus expoentes são determinados, ignorando a ordem."
+              },
+              {
+                "id": "b",
+                "texto": "Só existe uma ordem possível para multiplicá-los."
+              },
+              {
+                "id": "c",
+                "texto": "Todo número tem exatamente dois fatores primos distintos."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

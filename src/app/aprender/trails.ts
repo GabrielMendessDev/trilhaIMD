@@ -1,15 +1,24 @@
+import { fmcStepsPerUnit } from "../../domain/fmc-units.mjs";
+
 export type TrailId = "elementar" | "combinatoria" | "calculo" | "fmc" | "vga";
 
-export function trailUnit(trail: TrailId, stage: number) {
+export function trailUnit(trail: TrailId, stage: number, publishedCount = 0) {
 	return trail === "elementar"
 		? Math.ceil(stage / 20)
 		: trail === "fmc"
-			? Math.ceil(stage / 6)
+			? Math.ceil(stage / fmcStepsPerUnit(publishedCount))
 			: 1;
 }
 
-export function stageChallenge(stage: number, trail?: TrailId) {
-	if (trail === "fmc") return stage % 6 === 0 ? "Missão da unidade" : undefined;
+export function stageChallenge(
+	stage: number,
+	trail?: TrailId,
+	publishedCount = 0,
+) {
+	if (trail === "fmc")
+		return stage % fmcStepsPerUnit(publishedCount) === 0
+			? "Missão da unidade"
+			: undefined;
 	if (trail === "elementar") {
 		if (stage % 20 === 0) return "Missão da unidade";
 		return;
@@ -90,7 +99,7 @@ export const trails = [
 		diagramTitle: "Porta lógica E",
 		diagramCaption: "A saída vale 1 quando as duas entradas valem 1.",
 		positions: Array.from(
-			{ length: 18 },
+			{ length: 60 },
 			(_, i) => [31, 48, 65, 48, 31, 48][i % 6] ?? 48,
 		),
 		connection: "circuit",

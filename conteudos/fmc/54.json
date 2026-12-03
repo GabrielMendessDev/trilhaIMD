@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 54,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-54",
+      "titulo": "Princípio das gavetas: repetições inevitáveis",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Princípio das gavetas: repetições inevitáveis",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "máximo ≥ ⌈n/k⌉"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Há treze pessoas e apenas doze meses, de modo que algum mês se repete.",
+            "exemplo": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Pelo menos duas nasceram no mesmo mês."
+              },
+              {
+                "id": "b",
+                "texto": "Todas nasceram no mesmo mês."
+              },
+              {
+                "id": "c",
+                "texto": "Algum mês tem três aniversários."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.",
+            "exemplo": "Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes? O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Pelo menos duas chaves em todos os baldes."
+              },
+              {
+                "id": "b",
+                "texto": "Exatamente oito chaves em um balde."
+              },
+              {
+                "id": "c",
+                "texto": "Pelo menos três chaves."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Princípio das gavetas: repetições inevitáveis",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "Pelo menos duas nasceram no mesmo mês. — Há treze pessoas e apenas doze meses, de modo que algum mês se repete."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.",
+            "exemplo": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? Há treze pessoas e apenas doze meses, de modo que algum mês se repete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "2"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? A resposta é “Pelo menos duas nasceram no mesmo mês.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Há treze pessoas e apenas doze meses, de modo que algum mês se repete.",
+            "exemplo": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Há treze pessoas e apenas doze meses, de modo que algum mês se repete."
+              },
+              {
+                "id": "b",
+                "texto": "Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16."
+              },
+              {
+                "id": "c",
+                "texto": "O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Afirmar que todas as caixas precisam atingir esse limite."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.",
+            "exemplo": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? Há treze pessoas e apenas doze meses, de modo que algum mês se repete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Afirmar que todas as caixas precisam atingir esse limite."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? A resposta é “Pelo menos três chaves.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.",
+            "exemplo": "Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes? O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Há treze pessoas e apenas doze meses, de modo que algum mês se repete."
+              },
+              {
+                "id": "b",
+                "texto": "O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope."
+              },
+              {
+                "id": "c",
+                "texto": "Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes? A resposta é “2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.",
+            "exemplo": "Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? Há treze pessoas e apenas doze meses, de modo que algum mês se repete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16."
+              },
+              {
+                "id": "b",
+                "texto": "O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope."
+              },
+              {
+                "id": "c",
+                "texto": "Há treze pessoas e apenas doze meses, de modo que algum mês se repete."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Princípio das gavetas: repetições inevitáveis”?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média.",
+            "exemplo": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "máximo ≥ ⌈n/k⌉"
+              },
+              {
+                "id": "b",
+                "texto": "válidos = total − proibidos"
+              },
+              {
+                "id": "c",
+                "texto": "card(A∪B) = card(A) + card(B) − card(A∩B)"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §5.2 e §§7.5–7.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Afirmar que todas as caixas precisam atingir esse limite.",
+            "exemplo": "Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes? O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Afirmar que todas as caixas precisam atingir esse limite."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Para garantir três objetos em alguma de cinco caixas, quantos objetos bastam e são necessários no pior caso?",
+            "assunto": "Princípio das gavetas: repetições inevitáveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Com dez, é possível colocar dois por caixa. O décimo primeiro força uma caixa a chegar a três.",
+            "exemplo": "Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "11."
+              },
+              {
+                "id": "b",
+                "texto": "10."
+              },
+              {
+                "id": "c",
+                "texto": "15."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

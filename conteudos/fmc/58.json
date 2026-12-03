@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 58,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-58",
+      "titulo": "Expandir uma recorrência simples",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Expandir uma recorrência simples",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "aₙ=a₀+nd quando aₙ=aₙ₋₁+d"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Houve cinco aumentos de três, então 4 + 5·3 = 19.",
+            "exemplo": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? Multiplicamos o valor inicial por 2³, obtendo 2·8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "15 km"
+              },
+              {
+                "id": "b",
+                "texto": "16 km"
+              },
+              {
+                "id": "c",
+                "texto": "19 km"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Multiplicamos o valor inicial por 2³, obtendo 2·8.",
+            "exemplo": "Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2? A fórmula usa 5 na base e aumenta sempre duas unidades.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "12"
+              },
+              {
+                "id": "b",
+                "texto": "16"
+              },
+              {
+                "id": "c",
+                "texto": "8"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Expandir uma recorrência simples",
+            "assunto": "Expandir uma recorrência simples",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "19 km — Houve cinco aumentos de três, então 4 + 5·3 = 19."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A fórmula usa 5 na base e aumenta sempre duas unidades.",
+            "exemplo": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? Houve cinco aumentos de três, então 4 + 5·3 = 19.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "aₙ=5+2n"
+              },
+              {
+                "id": "b",
+                "texto": "aₙ=2+5n"
+              },
+              {
+                "id": "c",
+                "texto": "aₙ=5·2ⁿ"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? A resposta é “19 km”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Houve cinco aumentos de três, então 4 + 5·3 = 19.",
+            "exemplo": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? Multiplicamos o valor inicial por 2³, obtendo 2·8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Multiplicamos o valor inicial por 2³, obtendo 2·8."
+              },
+              {
+                "id": "b",
+                "texto": "A fórmula usa 5 na base e aumenta sempre duas unidades."
+              },
+              {
+                "id": "c",
+                "texto": "Houve cinco aumentos de três, então 4 + 5·3 = 19."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Errar em uma unidade no número de aplicações."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.",
+            "exemplo": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? Houve cinco aumentos de três, então 4 + 5·3 = 19.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Errar em uma unidade no número de aplicações."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? A resposta é “16”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Multiplicamos o valor inicial por 2³, obtendo 2·8.",
+            "exemplo": "Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2? A fórmula usa 5 na base e aumenta sempre duas unidades.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A fórmula usa 5 na base e aumenta sempre duas unidades."
+              },
+              {
+                "id": "b",
+                "texto": "Multiplicamos o valor inicial por 2³, obtendo 2·8."
+              },
+              {
+                "id": "c",
+                "texto": "Houve cinco aumentos de três, então 4 + 5·3 = 19."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Multiplicamos o valor inicial por 2³, obtendo 2·8."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2? A resposta é “aₙ=5+2n”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A fórmula usa 5 na base e aumenta sempre duas unidades.",
+            "exemplo": "Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? Houve cinco aumentos de três, então 4 + 5·3 = 19.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A fórmula usa 5 na base e aumenta sempre duas unidades."
+              },
+              {
+                "id": "b",
+                "texto": "Houve cinco aumentos de três, então 4 + 5·3 = 19."
+              },
+              {
+                "id": "c",
+                "texto": "Multiplicamos o valor inicial por 2³, obtendo 2·8."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Expandir uma recorrência simples”?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência.",
+            "exemplo": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? Multiplicamos o valor inicial por 2³, obtendo 2·8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "bases + substituição na regra"
+              },
+              {
+                "id": "b",
+                "texto": "ordem, restrição, sobreposição, recorrência"
+              },
+              {
+                "id": "c",
+                "texto": "aₙ=a₀+nd quando aₙ=aₙ₋₁+d"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A fórmula usa 5 na base e aumenta sempre duas unidades."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§7.1–7.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Errar em uma unidade no número de aplicações.",
+            "exemplo": "Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2? A fórmula usa 5 na base e aumenta sempre duas unidades.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência."
+              },
+              {
+                "id": "c",
+                "texto": "Errar em uma unidade no número de aplicações."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Para T₀=0 e Tₙ=2Tₙ₋₁+1, qual fórmula é correta?",
+            "assunto": "Expandir uma recorrência simples",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A base dá 0 e 2(2ⁿ⁻¹−1)+1=2ⁿ−1.",
+            "exemplo": "Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? Multiplicamos o valor inicial por 2³, obtendo 2·8.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Tₙ=2ⁿ."
+              },
+              {
+                "id": "b",
+                "texto": "Tₙ=n²."
+              },
+              {
+                "id": "c",
+                "texto": "Tₙ=2ⁿ−1."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

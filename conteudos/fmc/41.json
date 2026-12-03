@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 41,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-41",
+      "titulo": "Contar alternativas sem repetir",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Contar alternativas sem repetir",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "opções disjuntas: total = a + b"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Cada filme está em uma única categoria, então somamos três e quatro.",
+            "exemplo": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? A pessoa só abre um arquivo. As duas listas não se sobrepõem.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3"
+              },
+              {
+                "id": "b",
+                "texto": "7"
+              },
+              {
+                "id": "c",
+                "texto": "12"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A pessoa só abre um arquivo. As duas listas não se sobrepõem.",
+            "exemplo": "Qual condição deve valer para somar dois grupos sem nenhum ajuste? Se houver interseção, a soma conta os itens repetidos mais de uma vez.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7"
+              },
+              {
+                "id": "b",
+                "texto": "10"
+              },
+              {
+                "id": "c",
+                "texto": "5"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Contar alternativas sem repetir",
+            "assunto": "Contar alternativas sem repetir",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "7 — Cada filme está em uma única categoria, então somamos três e quatro."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual condição deve valer para somar dois grupos sem nenhum ajuste?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Se houver interseção, a soma conta os itens repetidos mais de uma vez.",
+            "exemplo": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? Cada filme está em uma única categoria, então somamos três e quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os grupos têm o mesmo tamanho."
+              },
+              {
+                "id": "b",
+                "texto": "Uma opção deve acontecer depois da outra."
+              },
+              {
+                "id": "c",
+                "texto": "Nenhum resultado pertence aos dois."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada filme está em uma única categoria, então somamos três e quatro.",
+            "exemplo": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? A pessoa só abre um arquivo. As duas listas não se sobrepõem.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Se houver interseção, a soma conta os itens repetidos mais de uma vez."
+              },
+              {
+                "id": "b",
+                "texto": "Cada filme está em uma única categoria, então somamos três e quatro."
+              },
+              {
+                "id": "c",
+                "texto": "A pessoa só abre um arquivo. As duas listas não se sobrepõem."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Somar grupos com membros em comum sem descontar duplicatas."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.",
+            "exemplo": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? Cada filme está em uma única categoria, então somamos três e quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Somar grupos com membros em comum sem descontar duplicatas."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A pessoa só abre um arquivo. As duas listas não se sobrepõem.",
+            "exemplo": "Qual condição deve valer para somar dois grupos sem nenhum ajuste? Se houver interseção, a soma conta os itens repetidos mais de uma vez.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A pessoa só abre um arquivo. As duas listas não se sobrepõem."
+              },
+              {
+                "id": "b",
+                "texto": "Cada filme está em uma única categoria, então somamos três e quatro."
+              },
+              {
+                "id": "c",
+                "texto": "Se houver interseção, a soma conta os itens repetidos mais de uma vez."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A pessoa só abre um arquivo. As duas listas não se sobrepõem."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual condição deve valer para somar dois grupos sem nenhum ajuste? A resposta é “Nenhum resultado pertence aos dois.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se houver interseção, a soma conta os itens repetidos mais de uma vez.",
+            "exemplo": "Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? Cada filme está em uma única categoria, então somamos três e quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Cada filme está em uma única categoria, então somamos três e quatro."
+              },
+              {
+                "id": "b",
+                "texto": "A pessoa só abre um arquivo. As duas listas não se sobrepõem."
+              },
+              {
+                "id": "c",
+                "texto": "Se houver interseção, a soma conta os itens repetidos mais de uma vez."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Contar alternativas sem repetir”?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas.",
+            "exemplo": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? A pessoa só abre um arquivo. As duas listas não se sobrepõem.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "total = a·b"
+              },
+              {
+                "id": "b",
+                "texto": "opções disjuntas: total = a + b"
+              },
+              {
+                "id": "c",
+                "texto": "com repetição: a^n para n posições de a símbolos"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Se houver interseção, a soma conta os itens repetidos mais de uma vez."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §5.1. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar grupos com membros em comum sem descontar duplicatas.",
+            "exemplo": "Qual condição deve valer para somar dois grupos sem nenhum ajuste? Se houver interseção, a soma conta os itens repetidos mais de uma vez.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas."
+              },
+              {
+                "id": "b",
+                "texto": "Somar grupos com membros em comum sem descontar duplicatas."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Por que somar tamanhos de categorias que se sobrepõem pode dar errado?",
+            "assunto": "Contar alternativas sem repetir",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A soma simples pressupõe categorias disjuntas; a interseção exige correção.",
+            "exemplo": "Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? A pessoa só abre um arquivo. As duas listas não se sobrepõem.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Porque toda sobreposição é vazia."
+              },
+              {
+                "id": "b",
+                "texto": "Um resultado pode ser contado mais de uma vez."
+              },
+              {
+                "id": "c",
+                "texto": "Porque o princípio aditivo nunca funciona."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

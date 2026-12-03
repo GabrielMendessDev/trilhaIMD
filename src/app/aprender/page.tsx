@@ -8,6 +8,7 @@ import {
 import { JourneyBanner } from "~/app/_components/journey-banner";
 import { UnlockEffect } from "~/app/_components/reward-effects";
 import { TrailSymbol } from "~/app/_components/trail-symbol";
+import { fmcLegacyLength, fmcStepsPerUnit } from "~/domain/fmc-curriculum";
 import { auth } from "~/server/auth";
 import {
 	getLearningProgress,
@@ -45,8 +46,13 @@ export default async function AprenderPage({
 		progress,
 		trail.id,
 	);
+	const mapTrail =
+		trail.id === "fmc" && published.length === fmcLegacyLength
+			? { ...trail, positions: trail.positions.slice(0, fmcLegacyLength) }
+			: trail;
+	const fmcUnitSize = fmcStepsPerUnit(published.length);
 	const selected =
-		trail.positions.findIndex((_, i) => String(i + 1) === query.etapa) + 1 ||
+		mapTrail.positions.findIndex((_, i) => String(i + 1) === query.etapa) + 1 ||
 		next?.number ||
 		1;
 	const latest = progress?.done
@@ -115,7 +121,9 @@ export default async function AprenderPage({
 									<Icon className="size-4" name="star" />{" "}
 									{trail.id === "elementar"
 										? "60 passos conectados"
-										: "Checkpoints 5 e 10"}
+										: trail.id === "fmc"
+											? `Missões nas etapas ${fmcUnitSize}, ${fmcUnitSize * 2} e ${fmcUnitSize * 3}`
+											: "Checkpoints 5 e 10"}
 								</span>
 							</div>
 							<TrailMap
@@ -128,7 +136,7 @@ export default async function AprenderPage({
 								)}
 								publishedStages={published}
 								sequential={Boolean(progress)}
-								trail={trail}
+								trail={mapTrail}
 							/>
 						</div>
 					</section>
@@ -146,6 +154,11 @@ export default async function AprenderPage({
 							<Link className="ui-link" href="/materiais/elementar/index.html">
 								Ler a trilha completa · 60 passos{" "}
 								<Icon className="size-4" name="arrow" />
+							</Link>
+						)}
+						{trail.id === "fmc" && (
+							<Link className="ui-link" href="/materiais/fmc/leitor.html">
+								Ler a apostila de FMC 1 <Icon className="size-4" name="arrow" />
 							</Link>
 						)}
 						<figure className="trail-concept">

@@ -1,32 +1,32 @@
 {
-  "versao": 1,
-  "data": "2026-11-24",
+  "versao": 2,
+  "data": "2026-12-03",
   "trilha": "fmc",
   "fonte": "Rosen, Matemática Discreta e Suas Aplicações, 6ª edição; recorte descrito em FONTES.md",
   "unidades": [
     {
       "unidade": 1,
       "inicio": 1,
-      "fim": 6,
+      "fim": 20,
       "titulo": "Representar e justificar"
     },
     {
       "unidade": 2,
-      "inicio": 7,
-      "fim": 12,
+      "inicio": 21,
+      "fim": 40,
       "titulo": "Entender os números inteiros"
     },
     {
       "unidade": 3,
-      "inicio": 13,
-      "fim": 18,
+      "inicio": 41,
+      "fim": 60,
       "titulo": "Contar e reconhecer padrões"
     }
   ],
   "passos": [
     {
       "ponto": 1,
-      "titulo": "Linguagem matemática: ler antes de calcular",
+      "titulo": "Frases que podem ser verdadeiras ou falsas",
       "arquivo": "01.json",
       "telas": 17,
       "questoes": 10,
@@ -34,7 +34,7 @@
     },
     {
       "ponto": 2,
-      "titulo": "Bases numéricas: o valor de cada posição",
+      "titulo": "Negação, e e ou no cotidiano",
       "arquivo": "02.json",
       "telas": 17,
       "questoes": 10,
@@ -42,7 +42,7 @@
     },
     {
       "ponto": 3,
-      "titulo": "Bits, sinais e aproximações",
+      "titulo": "Hipótese, conclusão e contrapositiva",
       "arquivo": "03.json",
       "telas": 17,
       "questoes": 10,
@@ -50,7 +50,7 @@
     },
     {
       "ponto": 4,
-      "titulo": "Demonstrações: explicar por que sempre funciona",
+      "titulo": "Todos, existe e contraexemplos",
       "arquivo": "04.json",
       "telas": 17,
       "questoes": 10,
@@ -58,7 +58,7 @@
     },
     {
       "ponto": 5,
-      "titulo": "Indução: construir a ponte entre os casos",
+      "titulo": "Conjuntos, elementos e cartões de acesso",
       "arquivo": "05.json",
       "telas": 17,
       "questoes": 10,
@@ -66,7 +66,7 @@
     },
     {
       "ponto": 6,
-      "titulo": "Recursão e missão da primeira unidade",
+      "titulo": "A mesma quantidade, outra escrita",
       "arquivo": "06.json",
       "telas": 17,
       "questoes": 10,
@@ -74,7 +74,7 @@
     },
     {
       "ponto": 7,
-      "titulo": "Divisibilidade e divisão euclidiana",
+      "titulo": "Conversões binárias com divisões",
       "arquivo": "07.json",
       "telas": 17,
       "questoes": 10,
@@ -82,7 +82,7 @@
     },
     {
       "ponto": 8,
-      "titulo": "MDC, MMC e o algoritmo de Euclides",
+      "titulo": "Hexadecimal e grupos de quatro bits",
       "arquivo": "08.json",
       "telas": 17,
       "questoes": 10,
@@ -90,7 +90,7 @@
     },
     {
       "ponto": 9,
-      "titulo": "Primos e fatoração: as peças dos inteiros",
+      "titulo": "Bits, combinações e limites sem sinal",
       "arquivo": "09.json",
       "telas": 17,
       "questoes": 10,
@@ -98,7 +98,7 @@
     },
     {
       "ponto": 10,
-      "titulo": "Congruências: números com o mesmo resto",
+      "titulo": "Inteiros com sinal e complemento de dois",
       "arquivo": "10.json",
       "telas": 17,
       "questoes": 10,
@@ -106,7 +106,7 @@
     },
     {
       "ponto": 11,
-      "titulo": "Inversos e equações modulares",
+      "titulo": "Frações binárias e precisão de máquina",
       "arquivo": "11.json",
       "telas": 17,
       "questoes": 10,
@@ -114,7 +114,7 @@
     },
     {
       "ponto": 12,
-      "titulo": "Ciclos, códigos e missão dos inteiros",
+      "titulo": "Prova direta e paridade",
       "arquivo": "12.json",
       "telas": 17,
       "questoes": 10,
@@ -122,7 +122,7 @@
     },
     {
       "ponto": 13,
-      "titulo": "Contar sem listar: soma e produto",
+      "titulo": "Prova por contraposição",
       "arquivo": "13.json",
       "telas": 17,
       "questoes": 10,
@@ -130,7 +130,7 @@
     },
     {
       "ponto": 14,
-      "titulo": "Permutações e arranjos: quando a ordem importa",
+      "titulo": "Contradição e prova de impossibilidade",
       "arquivo": "14.json",
       "telas": 17,
       "questoes": 10,
@@ -138,7 +138,7 @@
     },
     {
       "ponto": 15,
-      "titulo": "Combinações e coeficientes binomiais",
+      "titulo": "Indução: a primeira peça do dominó",
       "arquivo": "15.json",
       "telas": 17,
       "questoes": 10,
@@ -146,7 +146,7 @@
     },
     {
       "ponto": 16,
-      "titulo": "Restrições, sobreposições e princípio das gavetas",
+      "titulo": "Indução aplicada a somas",
       "arquivo": "16.json",
       "telas": 17,
       "questoes": 10,
@@ -154,7 +154,7 @@
     },
     {
       "ponto": 17,
-      "titulo": "Construir recorrências e escolher as bases",
+      "titulo": "Indução forte e casos que saltam",
       "arquivo": "17.json",
       "telas": 17,
       "questoes": 10,
@@ -162,17 +162,353 @@
     },
     {
       "ponto": 18,
-      "titulo": "Resolver recorrências e missão integradora",
+      "titulo": "Recursão, caso-base e medida que diminui",
       "arquivo": "18.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 19,
+      "titulo": "Fatorial, rastreamento e chamadas repetidas",
+      "arquivo": "19.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 20,
+      "titulo": "Missão: da regra escrita ao algoritmo",
+      "arquivo": "20.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 21,
+      "titulo": "Divisores e agrupamentos exatos",
+      "arquivo": "21.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 22,
+      "titulo": "Divisão euclidiana com resto positivo ou zero",
+      "arquivo": "22.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 23,
+      "titulo": "Dividir números negativos sem perder o intervalo",
+      "arquivo": "23.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 24,
+      "titulo": "MDC: a maior medida que cabe nos dois",
+      "arquivo": "24.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 25,
+      "titulo": "MMC: quando dois ritmos coincidem",
+      "arquivo": "25.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 26,
+      "titulo": "Euclides: trocar números por restos",
+      "arquivo": "26.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 27,
+      "titulo": "Euclides estendido: remontando o MDC",
+      "arquivo": "27.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 28,
+      "titulo": "Primos, compostos e o caso do um",
+      "arquivo": "28.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 29,
+      "titulo": "Fatoração e quantos divisores existem",
+      "arquivo": "29.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 30,
+      "titulo": "MDC e MMC pelos expoentes",
+      "arquivo": "30.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 31,
+      "titulo": "Congruências: compare posições de um ciclo",
+      "arquivo": "31.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 32,
+      "titulo": "Somar deslocamentos no mesmo ciclo",
+      "arquivo": "32.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 33,
+      "titulo": "Multiplicar em ciclos sem números gigantes",
+      "arquivo": "33.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 34,
+      "titulo": "Potências modulares com quadraturas",
+      "arquivo": "34.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 35,
+      "titulo": "Inverso modular: o passo que desfaz outro",
+      "arquivo": "35.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 36,
+      "titulo": "Equações modulares com solução única",
+      "arquivo": "36.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 37,
+      "titulo": "Equações com várias soluções ou nenhuma",
+      "arquivo": "37.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 38,
+      "titulo": "Períodos e repetições de potências",
+      "arquivo": "38.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 39,
+      "titulo": "Códigos de verificação e seus limites",
+      "arquivo": "39.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 40,
+      "titulo": "Missão: decifrar uma regra de ciclo",
+      "arquivo": "40.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 41,
+      "titulo": "Contar alternativas sem repetir",
+      "arquivo": "41.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 42,
+      "titulo": "Princípio do produto e árvores de escolhas",
+      "arquivo": "42.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 43,
+      "titulo": "Senhas didáticas, repetição e espaços de escolha",
+      "arquivo": "43.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 44,
+      "titulo": "Permutações: coloque todos em ordem",
+      "arquivo": "44.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 45,
+      "titulo": "Arranjos: escolher e ordenar só algumas posições",
+      "arquivo": "45.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 46,
+      "titulo": "Permutações com objetos indistinguíveis",
+      "arquivo": "46.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 47,
+      "titulo": "Combinações: montar grupos sem ordem",
+      "arquivo": "47.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 48,
+      "titulo": "Complemento e simetria das combinações",
+      "arquivo": "48.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 49,
+      "titulo": "Pascal: contar incluindo ou excluindo",
+      "arquivo": "49.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 50,
+      "titulo": "Binômio e quantos caminhos dão o mesmo termo",
+      "arquivo": "50.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 51,
+      "titulo": "Restrições: conte o que sobra depois do veto",
+      "arquivo": "51.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 52,
+      "titulo": "Inclusão-exclusão com dois grupos",
+      "arquivo": "52.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 53,
+      "titulo": "Três grupos e a interseção que volta",
+      "arquivo": "53.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 54,
+      "titulo": "Princípio das gavetas: repetições inevitáveis",
+      "arquivo": "54.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 55,
+      "titulo": "Recorrências: do cenário para a regra",
+      "arquivo": "55.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 56,
+      "titulo": "Recorrências de dois passos e condições iniciais",
+      "arquivo": "56.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 57,
+      "titulo": "Última decisão e construção de recorrências",
+      "arquivo": "57.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 58,
+      "titulo": "Expandir uma recorrência simples",
+      "arquivo": "58.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 59,
+      "titulo": "Testar fórmulas candidatas para uma recorrência",
+      "arquivo": "59.json",
+      "telas": 17,
+      "questoes": 10,
+      "exemplos": 1
+    },
+    {
+      "ponto": 60,
+      "titulo": "Missão final: escolher a ferramenta de contagem",
+      "arquivo": "60.json",
       "telas": 17,
       "questoes": 10,
       "exemplos": 1
     }
   ],
   "totais": {
-    "passos": 18,
-    "telas": 306,
-    "questoes": 180,
-    "exemplos": 18
+    "passos": 60,
+    "telas": 1020,
+    "questoes": 600,
+    "exemplos": 60
   }
 }

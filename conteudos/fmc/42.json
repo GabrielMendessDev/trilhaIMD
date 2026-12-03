@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 42,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-42",
+      "titulo": "Princípio do produto e árvores de escolhas",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Princípio do produto e árvores de escolhas",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "total = a·b"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.",
+            "exemplo": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "5"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.",
+            "exemplo": "Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas? A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7"
+              },
+              {
+                "id": "b",
+                "texto": "4"
+              },
+              {
+                "id": "c",
+                "texto": "12"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Princípio do produto e árvores de escolhas",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "6 — Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.",
+            "exemplo": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dobrar a maior quantidade, 2·5."
+              },
+              {
+                "id": "b",
+                "texto": "Somar 3 + 5."
+              },
+              {
+                "id": "c",
+                "texto": "Multiplicar 3·5."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.",
+            "exemplo": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches."
+              },
+              {
+                "id": "b",
+                "texto": "Um tema e um tamanho compõem a configuração. Para cada tema existem três opções."
+              },
+              {
+                "id": "c",
+                "texto": "A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Somar as escolhas de cada etapa quando o resultado precisa de todas."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.",
+            "exemplo": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Somar as escolhas de cada etapa quando o resultado precisa de todas."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? A resposta é “12”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.",
+            "exemplo": "Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas? A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches."
+              },
+              {
+                "id": "b",
+                "texto": "A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos."
+              },
+              {
+                "id": "c",
+                "texto": "Um tema e um tamanho compõem a configuração. Para cada tema existem três opções."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Um tema e um tamanho compõem a configuração. Para cada tema existem três opções."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas? A resposta é “Somar 3 + 5.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.",
+            "exemplo": "Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Um tema e um tamanho compõem a configuração. Para cada tema existem três opções."
+              },
+              {
+                "id": "b",
+                "texto": "A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos."
+              },
+              {
+                "id": "c",
+                "texto": "Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Princípio do produto e árvores de escolhas”?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções.",
+            "exemplo": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "total = a·b"
+              },
+              {
+                "id": "b",
+                "texto": "opções disjuntas: total = a + b"
+              },
+              {
+                "id": "c",
+                "texto": "com repetição: a^n para n posições de a símbolos"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §5.1. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar as escolhas de cada etapa quando o resultado precisa de todas.",
+            "exemplo": "Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas? A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Somar as escolhas de cada etapa quando o resultado precisa de todas."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quando as quantidades de opções variam entre ramos, qual estratégia é segura?",
+            "assunto": "Princípio do produto e árvores de escolhas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Uma árvore de escolhas ou uma separação de casos evita contar caminhos inexistentes.",
+            "exemplo": "Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Separar casos disjuntos e somar os produtos corretos de cada caso."
+              },
+              {
+                "id": "b",
+                "texto": "Multiplicar sempre os maiores números encontrados."
+              },
+              {
+                "id": "c",
+                "texto": "Ignorar as restrições."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

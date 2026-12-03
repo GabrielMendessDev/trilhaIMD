@@ -153,9 +153,12 @@ export function replacementFor(entry: Entry, number: number) {
 	};
 }
 export function contextualExample(entry: Entry, number: number) {
+	const metadata = entry.payload as {
+		assunto?: string;
+		exemplo?: string;
+	} | null;
+	if (typeof metadata?.exemplo === "string" && metadata.exemplo.trim())
+		return metadata.exemplo;
 	const extra = supportFor(number);
-	return extra &&
-		extra.topic === (entry.payload as { assunto?: string } | null)?.assunto
-		? extra.example
-		: undefined;
+	return extra?.topic === metadata?.assunto ? extra?.example : undefined;
 }

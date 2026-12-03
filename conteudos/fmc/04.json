@@ -4,8 +4,8 @@
   "ponto": 4,
   "atividades": [
     {
-      "id": "fmc-v1-passo-04",
-      "titulo": "Demonstrações: explicar por que sempre funciona",
+      "id": "fmc-v2-passo-04",
+      "titulo": "Todos, existe e contraexemplos",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Testar que 2², 4² e 6² são pares sugere uma regra. Para convencer alguém de que todo quadrado de par é par, precisamos usar o significado de “par”, não uma lista maior de testes."
+                "texto": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Escolher entre demonstração direta, contraposição, contradição e contraexemplo."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Hipótese, conclusão e negação de afirmações."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Demonstrações: explicar por que sempre funciona",
+            "titulo": "Todos, existe e contraexemplos",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma prova direta parte da hipótese e chega à conclusão usando definições e fatos justificados. Na contraposição, provamos ¬q⇒¬p para estabelecer p⇒q. Na contradição, supomos a negação do que queremos provar e deduzimos uma impossibilidade. Um contraexemplo refuta uma universal; não demonstra uma universal verdadeira. Um inteiro é par se n=2k para algum k∈ℤ, e ímpar se n=2k+1."
+                "texto": "Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
+                "leitura": "Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "n par ⇔ ∃k∈ℤ, n=2k"
+                    "valor": "¬∀x P(x) ⇔ ∃x ¬P(x)"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a definição de inteiro par?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "A definição usa um múltiplo inteiro de 2, incluindo 0 e os pares negativos.",
+            "enunciado": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Um convidado sem confirmação basta como contraexemplo.",
+            "exemplo": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? Para existência, uma testemunha no domínio é suficiente.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "n=2k+1 para algum k∈ℤ."
+                "texto": "A afirmação é verdadeira se os outros confirmaram."
               },
               {
                 "id": "b",
-                "texto": "n>0."
+                "texto": "A afirmação ainda é verdadeira porque ninguém recusou."
               },
               {
                 "id": "c",
-                "texto": "n=2k para algum k∈ℤ."
+                "texto": "A afirmação é falsa."
               }
             ],
             "gabarito": "c"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "As técnicas preservam a lógica da afirmação. Definições transformam palavras em expressões que podem ser manipuladas. Separar hipótese e conclusão impede a circularidade de supor justamente o resultado que se queria demonstrar."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se n=2k+1, qual expressão mostra que n² é ímpar?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "Expandir (2k+1)² dá 4k²+4k+1, que tem a forma 2m+1.",
+            "enunciado": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Para existência, uma testemunha no domínio é suficiente.",
+            "exemplo": "Qual é a negação de “existe uma mochila azul nesta sala”? Negar a existência exclui a propriedade azul de cada mochila do domínio.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "n²=4k²+1, sempre."
+                "texto": "Que várias entradas funcionam."
               },
               {
                 "id": "b",
-                "texto": "n²=2(2k²+2k)+1."
+                "texto": "Uma entrada reproduzível que gera o travamento."
               },
               {
                 "id": "c",
-                "texto": "n²=2k²+1."
+                "texto": "Que toda entrada possível trava."
               }
             ],
             "gabarito": "b"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Demonstrações: explicar por que sempre funciona",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
+            "enunciado": "Exemplo guiado · Todos, existe e contraexemplos",
+            "assunto": "Todos, existe e contraexemplos",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Para provar que n² ímpar implica n ímpar, considere a contrapositiva: se n é par, então n² é par."
+                    "texto": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Escreva n=2k. Então n²=4k²=2(2k²), que é par por definição."
+                    "texto": "Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "A contrapositiva foi demonstrada para todo inteiro k. Logo a implicação original também é verdadeira. Nenhuma lista finita de exemplos foi usada como prova geral."
+                    "texto": "A afirmação é falsa. — Um convidado sem confirmação basta como contraexemplo."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a contrapositiva de “se n² é ímpar, então n é ímpar”?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "Negue e troque hipótese e conclusão, usando que um inteiro não ímpar é par.",
+            "enunciado": "Qual é a negação de “existe uma mochila azul nesta sala”?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Negar a existência exclui a propriedade azul de cada mochila do domínio.",
+            "exemplo": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? Um convidado sem confirmação basta como contraexemplo.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Se n é par, então n² é par."
+                "texto": "Nenhuma mochila nesta sala é azul."
               },
               {
                 "id": "b",
-                "texto": "Se n é ímpar, então n² é ímpar."
+                "texto": "Existe uma mochila de outra cor."
               },
               {
                 "id": "c",
-                "texto": "Se n² é par, então n é par."
+                "texto": "Todas as mochilas nesta sala são azuis."
               }
             ],
             "gabarito": "a"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual número refuta “todo primo é ímpar”?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "2 é primo e é par, por isso contradiz a afirmação universal.",
+            "enunciado": "O caso dizia: Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? A resposta é “A afirmação é falsa.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um convidado sem confirmação basta como contraexemplo.",
+            "exemplo": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? Para existência, uma testemunha no domínio é suficiente.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "3."
+                "texto": "Para existência, uma testemunha no domínio é suficiente."
               },
               {
                 "id": "b",
-                "texto": "5."
+                "texto": "Negar a existência exclui a propriedade azul de cada mochila do domínio."
               },
               {
                 "id": "c",
-                "texto": "2."
+                "texto": "Um convidado sem confirmação basta como contraexemplo."
               }
             ],
             "gabarito": "c"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Provar a recíproca não prova a implicação original. Também não é válido começar uma prova de a=b afirmando a=b e apenas reorganizar a igualdade sem demonstrar a reversibilidade dos passos."
+                "texto": "Atalho que dá errado: Negar “todos” dizendo que “nenhum” atende à condição."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Por que testar mil casos não prova uma afirmação sobre todos os naturais?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "Testes ajudam a formular conjecturas, mas não substituem um argumento válido para todo o domínio.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.",
+            "exemplo": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? Um convidado sem confirmação basta como contraexemplo.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Porque toda afirmação universal é falsa."
+                "texto": "Negar “todos” dizendo que “nenhum” atende à condição."
               },
               {
                 "id": "b",
-                "texto": "Ainda podem existir naturais não testados que a violem."
+                "texto": "Explicar a decisão com os dados do enunciado."
               },
               {
                 "id": "c",
-                "texto": "Porque exemplos nunca são úteis para investigar."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "a"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Em uma prova por contradição de P, o que assumimos inicialmente?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "A negação, junto às hipóteses, deve levar a uma impossibilidade lógica.",
+            "enunciado": "O caso dizia: Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? A resposta é “Uma entrada reproduzível que gera o travamento.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para existência, uma testemunha no domínio é suficiente.",
+            "exemplo": "Qual é a negação de “existe uma mochila azul nesta sala”? Negar a existência exclui a propriedade azul de cada mochila do domínio.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "A negação de P."
+                "texto": "Negar a existência exclui a propriedade azul de cada mochila do domínio."
               },
               {
                 "id": "b",
-                "texto": "Que P já está demonstrada."
+                "texto": "Para existência, uma testemunha no domínio é suficiente."
               },
               {
                 "id": "c",
-                "texto": "Uma afirmação sem relação com P."
+                "texto": "Um convidado sem confirmação basta como contraexemplo."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Ao justificar um algoritmo, declare as hipóteses sobre a entrada e o resultado esperado. Distinguir um argumento geral de testes experimentais será essencial para indução e recorrências."
+                "texto": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Para existência, uma testemunha no domínio é suficiente."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "De a=2r e b=2s, qual escrita prova que a+b é par?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "Como r+s é inteiro, a soma tem a forma de um múltiplo inteiro de 2.",
+            "enunciado": "O caso dizia: Qual é a negação de “existe uma mochila azul nesta sala”? A resposta é “Nenhuma mochila nesta sala é azul.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Negar a existência exclui a propriedade azul de cada mochila do domínio.",
+            "exemplo": "Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? Um convidado sem confirmação basta como contraexemplo.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "a+b=r+s."
+                "texto": "Negar a existência exclui a propriedade azul de cada mochila do domínio."
               },
               {
                 "id": "b",
-                "texto": "a+b=2rs."
+                "texto": "Um convidado sem confirmação basta como contraexemplo."
               },
               {
                 "id": "c",
-                "texto": "a+b=2(r+s)."
+                "texto": "Para existência, uma testemunha no domínio é suficiente."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual inferência é inválida?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "Afirmar o consequente confunde a implicação com sua recíproca.",
+            "enunciado": "Qual ferramenta resume a regra de “Todos, existe e contraexemplos”?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso.",
+            "exemplo": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? Para existência, uma testemunha no domínio é suficiente.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "p⇒q e q falsa, portanto p falsa."
+                "texto": "V ou F"
               },
               {
                 "id": "b",
-                "texto": "p⇒q e q verdadeira, portanto p verdadeira."
+                "texto": "¬p, p ∧ q, p ∨ q"
               },
               {
                 "id": "c",
-                "texto": "p⇒q e p verdadeira, portanto q verdadeira."
+                "texto": "¬∀x P(x) ⇔ ∃x ¬P(x)"
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma prova direta parte da hipótese e chega à conclusão usando definições e fatos justificados. Na contraposição, provamos ¬q⇒¬p para estabelecer p⇒q. Na contradição, supomos a negação do que queremos provar e deduzimos uma impossibilidade. Um contraexemplo refuta uma universal; não demonstra uma universal verdadeira. Um inteiro é par se n=2k para algum k∈ℤ, e ímpar se n=2k+1."
+                "texto": "Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§1.6–1.7. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: Negar a existência exclui a propriedade azul de cada mochila do domínio."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§1.1–1.4 e 2.1–2.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Um único contraexemplo é suficiente para quê?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "A universal exige todos os casos; um caso contrário basta para negá-la.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Negar “todos” dizendo que “nenhum” atende à condição.",
+            "exemplo": "Qual é a negação de “existe uma mochila azul nesta sala”? Negar a existência exclui a propriedade azul de cada mochila do domínio.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Refutar uma afirmação universal."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "b",
-                "texto": "Provar uma afirmação universal."
+                "texto": "Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso."
               },
               {
                 "id": "c",
-                "texto": "Demonstrar qualquer existência em outro domínio."
+                "texto": "Negar “todos” dizendo que “nenhum” atende à condição."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual atitude evita uma demonstração circular?",
-            "assunto": "Demonstrações: explicar por que sempre funciona",
-            "orientacao": "Retome a definição e as condições do problema. Escolher entre demonstração direta, contraposição, contradição e contraexemplo.",
-            "explicacao": "Uma prova precisa fundamentar a conclusão a partir de premissas justificadas.",
+            "enunciado": "Qual é a negação de “existe n∈ℕ com P(n)”?",
+            "assunto": "Todos, existe e contraexemplos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Negar a existência exige que nenhum elemento tenha a propriedade.",
+            "exemplo": "Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? Para existência, uma testemunha no domínio é suficiente.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Repetir a conclusão como primeiro argumento."
+                "texto": "Existe n∈ℕ com não P(n)."
               },
               {
                 "id": "b",
-                "texto": "Confirmar só um exemplo favorável."
+                "texto": "Para todo n∈ℕ, P(n)."
               },
               {
                 "id": "c",
-                "texto": "Usar as hipóteses e definições sem assumir a conclusão."
+                "texto": "Para todo n∈ℕ, não P(n)."
               }
             ],
             "gabarito": "c"

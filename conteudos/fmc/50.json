@@ -1,0 +1,510 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 50,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-50",
+      "titulo": "Binômio e quantos caminhos dão o mesmo termo",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Binômio e quantos caminhos dão o mesmo termo",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "coeficiente = C(n,r)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Basta escolher a posição da única cara entre as três jogadas.",
+            "exemplo": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "1"
+              },
+              {
+                "id": "b",
+                "texto": "3"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.",
+            "exemplo": "Qual é o coeficiente de x²y² em (x+y)⁴? Duas das quatro escolhas devem ser y, então C(4,2) = 6.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "8"
+              },
+              {
+                "id": "c",
+                "texto": "12"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Binômio e quantos caminhos dão o mesmo termo",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "3 — Basta escolher a posição da única cara entre as três jogadas."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o coeficiente de x²y² em (x+y)⁴?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Duas das quatro escolhas devem ser y, então C(4,2) = 6.",
+            "exemplo": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? Basta escolher a posição da única cara entre as três jogadas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "2"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? A resposta é “3”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Basta escolher a posição da única cara entre as três jogadas.",
+            "exemplo": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Duas das quatro escolhas devem ser y, então C(4,2) = 6."
+              },
+              {
+                "id": "b",
+                "texto": "Basta escolher a posição da única cara entre as três jogadas."
+              },
+              {
+                "id": "c",
+                "texto": "Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Escolher r acontecimentos sem olhar quais fatores tiveram y."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.",
+            "exemplo": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? Basta escolher a posição da única cara entre as três jogadas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher r acontecimentos sem olhar quais fatores tiveram y."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.",
+            "exemplo": "Qual é o coeficiente de x²y² em (x+y)⁴? Duas das quatro escolhas devem ser y, então C(4,2) = 6.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições."
+              },
+              {
+                "id": "b",
+                "texto": "Basta escolher a posição da única cara entre as três jogadas."
+              },
+              {
+                "id": "c",
+                "texto": "Duas das quatro escolhas devem ser y, então C(4,2) = 6."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual é o coeficiente de x²y² em (x+y)⁴? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Duas das quatro escolhas devem ser y, então C(4,2) = 6.",
+            "exemplo": "Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? Basta escolher a posição da única cara entre as três jogadas.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Basta escolher a posição da única cara entre as três jogadas."
+              },
+              {
+                "id": "b",
+                "texto": "Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições."
+              },
+              {
+                "id": "c",
+                "texto": "Duas das quatro escolhas devem ser y, então C(4,2) = 6."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Binômio e quantos caminhos dão o mesmo termo”?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y.",
+            "exemplo": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "C(n,r) = P(n,r)/r!"
+              },
+              {
+                "id": "b",
+                "texto": "coeficiente = C(n,r)"
+              },
+              {
+                "id": "c",
+                "texto": "C(n,r) = C(n−1,r−1) + C(n−1,r)"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Duas das quatro escolhas devem ser y, então C(4,2) = 6."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Quando se escolhe com repetição e sem ordem, conte as quantidades de cada categoria. Quatro escolhas entre três tipos correspondem a a+b+c=4, com inteiros não negativos. Quatro marcas e duas divisórias ocupam seis posições: escolher duas posições para as divisórias dá C(6,2)=15."
+              },
+              {
+                "id": "texto-4",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Escolher r acontecimentos sem olhar quais fatores tiveram y.",
+            "exemplo": "Qual é o coeficiente de x²y² em (x+y)⁴? Duas das quatro escolhas devem ser y, então C(4,2) = 6.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher r acontecimentos sem olhar quais fatores tiveram y."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o coeficiente de x³y² em (x+y)⁵?",
+            "assunto": "Binômio e quantos caminhos dão o mesmo termo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "É C(5,2)=10, escolhendo em quais dois fatores aparece y.",
+            "exemplo": "Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "5."
+              },
+              {
+                "id": "b",
+                "texto": "10."
+              },
+              {
+                "id": "c",
+                "texto": "20."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

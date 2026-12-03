@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 56,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-56",
+      "titulo": "Recorrências de dois passos e condições iniciais",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Recorrências de dois passos e condições iniciais",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O próximo tamanho é 2 + 1 = 3.",
+            "exemplo": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "3"
+              },
+              {
+                "id": "c",
+                "texto": "2"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.",
+            "exemplo": "Se a₀=2 e a₁=4 na mesma regra, qual é a₂? O termo de índice dois soma os termos de índices um e zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "8"
+              },
+              {
+                "id": "b",
+                "texto": "5"
+              },
+              {
+                "id": "c",
+                "texto": "13"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Recorrências de dois passos e condições iniciais",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "3 — O próximo tamanho é 2 + 1 = 3."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se a₀=2 e a₁=4 na mesma regra, qual é a₂?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O termo de índice dois soma os termos de índices um e zero.",
+            "exemplo": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? O próximo tamanho é 2 + 1 = 3.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "8"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? A resposta é “3”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O próximo tamanho é 2 + 1 = 3.",
+            "exemplo": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O termo de índice dois soma os termos de índices um e zero."
+              },
+              {
+                "id": "b",
+                "texto": "O próximo tamanho é 2 + 1 = 3."
+              },
+              {
+                "id": "c",
+                "texto": "A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Tentar aplicar a regra sem o segundo valor inicial."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.",
+            "exemplo": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? O próximo tamanho é 2 + 1 = 3.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Tentar aplicar a regra sem o segundo valor inicial."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? A resposta é “8”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.",
+            "exemplo": "Se a₀=2 e a₁=4 na mesma regra, qual é a₂? O termo de índice dois soma os termos de índices um e zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8."
+              },
+              {
+                "id": "b",
+                "texto": "O próximo tamanho é 2 + 1 = 3."
+              },
+              {
+                "id": "c",
+                "texto": "O termo de índice dois soma os termos de índices um e zero."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Se a₀=2 e a₁=4 na mesma regra, qual é a₂? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O termo de índice dois soma os termos de índices um e zero.",
+            "exemplo": "Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? O próximo tamanho é 2 + 1 = 3.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O próximo tamanho é 2 + 1 = 3."
+              },
+              {
+                "id": "b",
+                "texto": "A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8."
+              },
+              {
+                "id": "c",
+                "texto": "O termo de índice dois soma os termos de índices um e zero."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Recorrências de dois passos e condições iniciais”?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem.",
+            "exemplo": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "total = soma dos casos de última decisão"
+              },
+              {
+                "id": "b",
+                "texto": "aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2"
+              },
+              {
+                "id": "c",
+                "texto": "aₙ em função de valores anteriores"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O termo de índice dois soma os termos de índices um e zero."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §7.1. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Tentar aplicar a regra sem o segundo valor inicial.",
+            "exemplo": "Se a₀=2 e a₁=4 na mesma regra, qual é a₂? O termo de índice dois soma os termos de índices um e zero.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem."
+              },
+              {
+                "id": "b",
+                "texto": "Tentar aplicar a regra sem o segundo valor inicial."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se a recorrência usa n−2, qual cuidado é necessário?",
+            "assunto": "Recorrências de dois passos e condições iniciais",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O domínio dos índices faz parte da definição matemática.",
+            "exemplo": "Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Ignorar o caso n=0."
+              },
+              {
+                "id": "b",
+                "texto": "Declarar um início no qual esses índices façam sentido e fornecer as bases correspondentes."
+              },
+              {
+                "id": "c",
+                "texto": "Substituir sempre termos negativos por zero, sem aviso."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

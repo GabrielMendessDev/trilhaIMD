@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 29,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-29",
+      "titulo": "Fatoração e quantos divisores existem",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Fatoração e quantos divisores existem",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.",
+            "exemplo": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? Quatro vezes três vezes sete é 84.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "8"
+              },
+              {
+                "id": "b",
+                "texto": "9"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Quatro vezes três vezes sete é 84.",
+            "exemplo": "Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem? A escolha produz 2²·3¹ = 4·3 = 12.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2²·3·7"
+              },
+              {
+                "id": "b",
+                "texto": "2·3²·7"
+              },
+              {
+                "id": "c",
+                "texto": "2·3·7"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Fatoração e quantos divisores existem",
+            "assunto": "Fatoração e quantos divisores existem",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "9 — Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A escolha produz 2²·3¹ = 4·3 = 12.",
+            "exemplo": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "18"
+              },
+              {
+                "id": "c",
+                "texto": "12"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? A resposta é “9”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.",
+            "exemplo": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? Quatro vezes três vezes sete é 84.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "A escolha produz 2²·3¹ = 4·3 = 12."
+              },
+              {
+                "id": "b",
+                "texto": "Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove."
+              },
+              {
+                "id": "c",
+                "texto": "Quatro vezes três vezes sete é 84."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Somar os expoentes para contar os divisores."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.",
+            "exemplo": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Somar os expoentes para contar os divisores."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? A resposta é “2²·3·7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Quatro vezes três vezes sete é 84.",
+            "exemplo": "Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem? A escolha produz 2²·3¹ = 4·3 = 12.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Quatro vezes três vezes sete é 84."
+              },
+              {
+                "id": "b",
+                "texto": "Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove."
+              },
+              {
+                "id": "c",
+                "texto": "A escolha produz 2²·3¹ = 4·3 = 12."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Quatro vezes três vezes sete é 84."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem? A resposta é “12”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A escolha produz 2²·3¹ = 4·3 = 12.",
+            "exemplo": "Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove."
+              },
+              {
+                "id": "b",
+                "texto": "Quatro vezes três vezes sete é 84."
+              },
+              {
+                "id": "c",
+                "texto": "A escolha produz 2²·3¹ = 4·3 = 12."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Fatoração e quantos divisores existem”?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível.",
+            "exemplo": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? Quatro vezes três vezes sete é 84.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "p primo ⇒ divisores positivos {1,p}"
+              },
+              {
+                "id": "b",
+                "texto": "τ(∏pᵢ^eᵢ) = ∏(eᵢ+1)"
+              },
+              {
+                "id": "c",
+                "texto": "mdc: mínimo; mmc: máximo"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A escolha produz 2²·3¹ = 4·3 = 12."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Somar os expoentes para contar os divisores.",
+            "exemplo": "Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem? A escolha produz 2²·3¹ = 4·3 = 12.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível."
+              },
+              {
+                "id": "b",
+                "texto": "Somar os expoentes para contar os divisores."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantos divisores positivos possui 12=2²·3?",
+            "assunto": "Fatoração e quantos divisores existem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Escolhemos expoente 0,1 ou 2 para 2 e 0 ou 1 para 3: 3·2=6.",
+            "exemplo": "Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? Quatro vezes três vezes sete é 84.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "12."
+              },
+              {
+                "id": "b",
+                "texto": "6."
+              },
+              {
+                "id": "c",
+                "texto": "5."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

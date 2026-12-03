@@ -4,8 +4,8 @@
   "ponto": 18,
   "atividades": [
     {
-      "id": "fmc-v1-passo-18",
-      "titulo": "Resolver recorrências e missão integradora",
+      "id": "fmc-v2-passo-18",
+      "titulo": "Recursão, caso-base e medida que diminui",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Conhecer uma regra que gera o próximo termo é útil, mas calcular o milésimo termo repetindo mil passos pode ser desnecessário. Uma fórmula explícita permite ver o padrão e precisa ser conferida nas bases e na regra."
+                "texto": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Encontrar e verificar fórmulas explícitas para recorrências simples."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Indução, potências, modelos recursivos e contagem."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Resolver recorrências e missão integradora",
+            "titulo": "Recursão, caso-base e medida que diminui",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para aₙ=raₙ₋₁, com a₀ dado, aₙ=a₀rⁿ. Para T₀=0 e Tₙ=2Tₙ₋₁+1, a fórmula é Tₙ=2ⁿ−1. Ela pode ser conjecturada por expansão e verificada por indução. Na recorrência linear homogênea aₙ=c₁aₙ₋₁+c₂aₙ₋₂, raízes características distintas e não nulas r₁,r₂ da equação r²−c₁r−c₂=0 levam à forma aₙ=A r₁ⁿ+B r₂ⁿ, com A,B determinados pelas bases. Raiz repetida exige outra forma e não é coberta por essa fórmula de raízes distintas."
+                "texto": "Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Encontrar e verificar fórmulas explícitas para recorrências simples.",
+                "leitura": "Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "aₙ=3aₙ₋₁−2aₙ₋₂; a₀=1, a₁=3"
+                    "valor": "f(n) chama f(n−1), com n ≥ 1"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se a₀=5 e aₙ=2aₙ₋₁, qual fórmula é correta?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "A base é 5 e cada passo multiplica por 2.",
+            "enunciado": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Nenhuma nova contagem é necessária quando a pilha está vazia.",
+            "exemplo": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? Cada chamada aumenta n, de modo que zero nunca é atingido.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "aₙ=5·2ⁿ."
+                "texto": "A pilha vazia tem zero fichas."
               },
               {
                 "id": "b",
-                "texto": "aₙ=2·5ⁿ."
+                "texto": "A pilha sempre começa com uma ficha."
               },
               {
                 "id": "c",
-                "texto": "aₙ=5+2n."
+                "texto": "Retirar todas as fichas sem registrar o total."
               }
             ],
             "gabarito": "a"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Substituir aₙ=rⁿ na regra homogênea conduz à equação característica. Cada raiz fornece uma solução, e combinações lineares também satisfazem a regra. As bases definem os coeficientes. Para regras com termo adicional, como +1, é preciso incluir uma solução particular ou encontrar outra transformação; não se pode aplicar cegamente a fórmula homogênea."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Para T₀=0 e Tₙ=2Tₙ₋₁+1, qual fórmula é correta?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "A base dá 0 e 2(2ⁿ⁻¹−1)+1=2ⁿ−1.",
+            "enunciado": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Cada chamada aumenta n, de modo que zero nunca é atingido.",
+            "exemplo": "Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)? As três reduções acumulam 2 + 2 + 2 antes de usar f(0).",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Tₙ=2ⁿ."
+                "texto": "A função sempre chega a zero em duas chamadas."
               },
               {
                 "id": "b",
-                "texto": "Tₙ=n²."
+                "texto": "O problema é usar números pares."
               },
               {
                 "id": "c",
-                "texto": "Tₙ=2ⁿ−1."
+                "texto": "Os argumentos se afastam do caso-base."
               }
             ],
             "gabarito": "c"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Resolver recorrências e missão integradora",
-            "assunto": "Resolver recorrências e missão integradora",
+            "enunciado": "Exemplo guiado · Recursão, caso-base e medida que diminui",
+            "assunto": "Recursão, caso-base e medida que diminui",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Considere a₀=1, a₁=3 e aₙ=3aₙ₋₁−2aₙ₋₂. A equação característica é r²−3r+2=0, com raízes 1 e 2."
+                    "texto": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Escreva aₙ=A+B·2ⁿ. As bases dão A+B=1 e A+2B=3, portanto B=2 e A=−1."
+                    "texto": "Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "Logo aₙ=2ⁿ⁺¹−1, que produz 1,3,7,15. Substituir na recorrência e nas duas bases confere a solução. A representação binária desses valores contém n+1 bits 1, conectando contagem, recorrência e bases numéricas."
+                    "texto": "A pilha vazia tem zero fichas. — Nenhuma nova contagem é necessária quando a pilha está vazia."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Na recorrência aₙ=3aₙ₋₁−2aₙ₋₂, qual equação característica aparece?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "Substitua aₙ=rⁿ e reúna os termos da regra homogênea.",
+            "enunciado": "Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As três reduções acumulam 2 + 2 + 2 antes de usar f(0).",
+            "exemplo": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? Nenhuma nova contagem é necessária quando a pilha está vazia.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "r−3=0."
+                "texto": "8"
               },
               {
                 "id": "b",
-                "texto": "r²−3r+2=0."
+                "texto": "6"
               },
               {
                 "id": "c",
-                "texto": "r²+3r−2=0."
+                "texto": "4"
               }
             ],
             "gabarito": "b"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quais são as raízes de r²−3r+2=0?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "A fatoração é (r−1)(r−2).",
+            "enunciado": "O caso dizia: Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? A resposta é “A pilha vazia tem zero fichas.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Nenhuma nova contagem é necessária quando a pilha está vazia.",
+            "exemplo": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? Cada chamada aumenta n, de modo que zero nunca é atingido.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1 e 2."
+                "texto": "Nenhuma nova contagem é necessária quando a pilha está vazia."
               },
               {
                 "id": "b",
-                "texto": "−1 e −2."
+                "texto": "Cada chamada aumenta n, de modo que zero nunca é atingido."
               },
               {
                 "id": "c",
-                "texto": "2 e 3."
+                "texto": "As três reduções acumulam 2 + 2 + 2 antes de usar f(0)."
               }
             ],
             "gabarito": "a"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Ajustar uma fórmula aos três primeiros termos não demonstra que ela vale sempre. Verifique as condições iniciais e prove que a fórmula satisfaz a regra no domínio inteiro. Também separe raízes distintas de repetidas na equação característica."
+                "texto": "Atalho que dá errado: Definir uma chamada recursiva que nunca chega à base."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Com a₀=1 e a₁=3, quais coeficientes satisfazem aₙ=A+B·2ⁿ?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "A+B=1 e A+2B=3 dão B=2 e A=−1.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.",
+            "exemplo": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? Nenhuma nova contagem é necessária quando a pilha está vazia.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "A=1 e B=2."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "b",
-                "texto": "A=2 e B=−1."
+                "texto": "Definir uma chamada recursiva que nunca chega à base."
               },
               {
                 "id": "c",
-                "texto": "A=−1 e B=2."
+                "texto": "Explicar a decisão com os dados do enunciado."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "b"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Na sequência anterior, quanto vale a₄?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "A fórmula 2ⁿ⁺¹−1 dá 2⁵−1=31.",
+            "enunciado": "O caso dizia: Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? A resposta é “Os argumentos se afastam do caso-base.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Cada chamada aumenta n, de modo que zero nunca é atingido.",
+            "exemplo": "Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)? As três reduções acumulam 2 + 2 + 2 antes de usar f(0).",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "63."
+                "texto": "Nenhuma nova contagem é necessária quando a pilha está vazia."
               },
               {
                 "id": "b",
-                "texto": "31."
+                "texto": "As três reduções acumulam 2 + 2 + 2 antes de usar f(0)."
               },
               {
                 "id": "c",
-                "texto": "15."
+                "texto": "Cada chamada aumenta n, de modo que zero nunca é atingido."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Na missão final, modele uma contagem, obtenha uma recorrência, resolva um caso simples e justifique a resposta por indução. Use restos e bases numéricas como verificações adicionais, sempre explicando por que cada teste é pertinente."
+                "texto": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Cada chamada aumenta n, de modo que zero nunca é atingido."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é a escrita binária de 31?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "31=16+8+4+2+1, somando cinco potências consecutivas de 2.",
+            "enunciado": "O caso dizia: Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As três reduções acumulam 2 + 2 + 2 antes de usar f(0).",
+            "exemplo": "Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? Nenhuma nova contagem é necessária quando a pilha está vazia.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "11111₂."
+                "texto": "Cada chamada aumenta n, de modo que zero nunca é atingido."
               },
               {
                 "id": "b",
-                "texto": "10000₂."
+                "texto": "As três reduções acumulam 2 + 2 + 2 antes de usar f(0)."
               },
               {
                 "id": "c",
-                "texto": "11110₂."
+                "texto": "Nenhuma nova contagem é necessária quando a pilha está vazia."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Por que a fórmula homogênea não pode ser aplicada diretamente a Tₙ=2Tₙ₋₁+1?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "O +1 torna a recorrência não homogênea e precisa ser tratado.",
+            "enunciado": "Qual ferramenta resume a regra de “Recursão, caso-base e medida que diminui”?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir.",
+            "exemplo": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? Cada chamada aumenta n, de modo que zero nunca é atingido.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Porque nenhuma recorrência possui fórmula explícita."
+                "texto": "f(n) chama f(n−1), com n ≥ 1"
               },
               {
                 "id": "b",
-                "texto": "Porque T₀=0 é proibido."
+                "texto": "0! = 1; n! = n·(n−1)!"
               },
               {
                 "id": "c",
-                "texto": "Há um termo adicional independente dos termos anteriores."
+                "texto": "especificar → reduzir → conferir"
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para aₙ=raₙ₋₁, com a₀ dado, aₙ=a₀rⁿ. Para T₀=0 e Tₙ=2Tₙ₋₁+1, a fórmula é Tₙ=2ⁿ−1. Ela pode ser conjecturada por expansão e verificada por indução. Na recorrência linear homogênea aₙ=c₁aₙ₋₁+c₂aₙ₋₂, raízes características distintas e não nulas r₁,r₂ da equação r²−c₁r−c₂=0 levam à forma aₙ=A r₁ⁿ+B r₂ⁿ, com A,B determinados pelas bases. Raiz repetida exige outra forma e não é coberta por essa fórmula de raízes distintas."
+                "texto": "Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§7.1–7.2. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: As três reduções acumulam 2 + 2 + 2 antes de usar f(0)."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §§4.3–4.4. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual verificação é necessária para aceitar uma fórmula explícita proposta?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "Bases e regra determinam a sequência; poucos exemplos não substituem a demonstração.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Definir uma chamada recursiva que nunca chega à base.",
+            "exemplo": "Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)? As três reduções acumulam 2 + 2 + 2 antes de usar f(0).",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Observar que seus valores são positivos."
+                "texto": "Definir uma chamada recursiva que nunca chega à base."
               },
               {
                 "id": "b",
-                "texto": "Conferir as bases e demonstrar que satisfaz a recorrência no domínio."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "c",
-                "texto": "Conferir apenas o termo n=1."
+                "texto": "Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quantas sequências binárias não vazias têm comprimento no máximo 4?",
-            "assunto": "Resolver recorrências e missão integradora",
-            "orientacao": "Retome a definição e as condições do problema. Encontrar e verificar fórmulas explícitas para recorrências simples.",
-            "explicacao": "Somamos 2¹+2²+2³+2⁴=30. Incluir o comprimento zero acrescentaria uma sequência e daria 31.",
+            "enunciado": "Por que n−1 aproxima a recursão do fatorial da base, para n>0?",
+            "assunto": "Recursão, caso-base e medida que diminui",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "No domínio natural, diminuir uma unidade conduz à base após finitíssimos passos.",
+            "exemplo": "Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? Cada chamada aumenta n, de modo que zero nunca é atingido.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "30."
+                "texto": "Porque é um natural menor, até atingir 0."
               },
               {
                 "id": "b",
-                "texto": "16."
+                "texto": "Porque sempre é negativo."
               },
               {
                 "id": "c",
-                "texto": "31."
+                "texto": "Porque já é o resultado de n!."
               }
             ],
             "gabarito": "a"

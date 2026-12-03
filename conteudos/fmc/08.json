@@ -4,8 +4,8 @@
   "ponto": 8,
   "atividades": [
     {
-      "id": "fmc-v1-passo-08",
-      "titulo": "MDC, MMC e o algoritmo de Euclides",
+      "id": "fmc-v2-passo-08",
+      "titulo": "Hexadecimal e grupos de quatro bits",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Duas rotinas se repetem a cada 12 e 18 minutos. Descobrir quando coincidem novamente é diferente de descobrir o maior bloco que reparte ambos os intervalos sem sobra."
+                "texto": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Divisão euclidiana e divisibilidade."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "MDC, MMC e o algoritmo de Euclides",
+            "titulo": "Hexadecimal e grupos de quatro bits",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para inteiros positivos a,b, mdc(a,b) é seu maior divisor comum positivo; mmc(a,b), o menor múltiplo comum positivo. Eles satisfazem mdc(a,b)·mmc(a,b)=ab. No algoritmo de Euclides, se a=bq+r, então mdc(a,b)=mdc(b,r); o último resto não nulo é o MDC. Existem inteiros u,v com mdc(a,b)=ua+vb, identidade de Bézout. Se o MDC é 1, os números são coprimos."
+                "texto": "Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
+                "leitura": "Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "mdc(a,b)=mdc(b,a mod b)"
+                    "valor": "2⁴ = 16"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale mdc(48,18)?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "48=2·18+12; 18=12+6; 12=2·6. O último resto não nulo é 6.",
+            "enunciado": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As letras A a F correspondem aos valores dez a quinze.",
+            "exemplo": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? 0010 é 2 e 1101 é 13, escrito D.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "3."
+                "texto": "14"
               },
               {
                 "id": "b",
-                "texto": "6."
+                "texto": "15"
               },
               {
                 "id": "c",
-                "texto": "12."
+                "texto": "16"
               }
             ],
             "gabarito": "b"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Um divisor comum de a e b divide r=a−bq. Um divisor comum de b e r divide a=bq+r. Portanto os conjuntos de divisores comuns coincidem, justificando cada etapa de Euclides. Reverter as substituições expressa o último resto como combinação dos números iniciais."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale mmc(12,18)?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "O MDC é 6, então o MMC é 12·18/6=36.",
+            "enunciado": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "0010 é 2 e 1101 é 13, escrito D.",
+            "exemplo": "Escreva 10110₂ em grupos de quatro bits sem mudar o valor. Acrescentar zeros à esquerda preserva os pesos ocupados.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "36."
+                "texto": "2D"
               },
               {
                 "id": "b",
-                "texto": "216."
+                "texto": "D2"
               },
               {
                 "id": "c",
-                "texto": "6."
+                "texto": "2B"
               }
             ],
             "gabarito": "a"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · MDC, MMC e o algoritmo de Euclides",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
+            "enunciado": "Exemplo guiado · Hexadecimal e grupos de quatro bits",
+            "assunto": "Hexadecimal e grupos de quatro bits",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Calcule mdc(252,105): 252=2·105+42; 105=2·42+21; 42=2·21+0."
+                    "texto": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "O último resto não nulo é 21. Recuando: 21=105−2·42=105−2(252−2·105)=5·105−2·252."
+                    "texto": "Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "Confira: 525−504=21. Além disso, mmc(252,105)=252·105/21=1260. MDC e MMC respondem perguntas diferentes."
+                    "texto": "15 — As letras A a F correspondem aos valores dez a quinze."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "No algoritmo de Euclides, qual resto fornece o MDC?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "As divisões preservam os divisores comuns até a divisão exata final.",
+            "enunciado": "Escreva 10110₂ em grupos de quatro bits sem mudar o valor.",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Acrescentar zeros à esquerda preserva os pesos ocupados.",
+            "exemplo": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? As letras A a F correspondem aos valores dez a quinze.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "O último resto, que é zero."
+                "texto": "1011 0000"
               },
               {
                 "id": "b",
-                "texto": "O primeiro resto, sempre."
+                "texto": "0101 1000"
               },
               {
                 "id": "c",
-                "texto": "O último resto não nulo."
+                "texto": "0001 0110"
               }
             ],
             "gabarito": "c"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual par é coprimo?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "14=2·7 e 25=5² não têm fator primo comum.",
+            "enunciado": "O caso dizia: Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? A resposta é “15”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As letras A a F correspondem aos valores dez a quinze.",
+            "exemplo": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? 0010 é 2 e 1101 é 13, escrito D.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "25 e 35."
+                "texto": "Acrescentar zeros à esquerda preserva os pesos ocupados."
               },
               {
                 "id": "b",
-                "texto": "14 e 25."
+                "texto": "As letras A a F correspondem aos valores dez a quinze."
               },
               {
                 "id": "c",
-                "texto": "14 e 21."
+                "texto": "0010 é 2 e 1101 é 13, escrito D."
               }
             ],
             "gabarito": "b"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "O último resto do algoritmo é zero; o MDC é o último resto não nulo. Para o MMC, dividir o produto pelo MDC evita contar fatores comuns duas vezes. Para casos envolvendo zero, declare a convenção: mdc(a,0)=a quando a>0."
+                "texto": "Atalho que dá errado: Agrupar bits da esquerda e completar com zeros à direita."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se a=bq+r, qual igualdade é válida?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "Um divisor de a e b divide r, e um divisor de b e r divide a.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.",
+            "exemplo": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? As letras A a F correspondem aos valores dez a quinze.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "mdc(a,b)=mdc(b,r)."
+                "texto": "Explicar a decisão com os dados do enunciado."
               },
               {
                 "id": "b",
-                "texto": "mdc(a,b)=q."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "c",
-                "texto": "mdc(a,b)=a+b."
+                "texto": "Agrupar bits da esquerda e completar com zeros à direita."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "c"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual identidade de Bézout para 35 e 12 produz o MDC 1?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "36−35=1, logo 35 e 12 são coprimos.",
+            "enunciado": "O caso dizia: Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? A resposta é “2D”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "0010 é 2 e 1101 é 13, escrito D.",
+            "exemplo": "Escreva 10110₂ em grupos de quatro bits sem mudar o valor. Acrescentar zeros à esquerda preserva os pesos ocupados.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "35−2·12=1."
+                "texto": "0010 é 2 e 1101 é 13, escrito D."
               },
               {
                 "id": "b",
-                "texto": "35+12=1."
+                "texto": "As letras A a F correspondem aos valores dez a quinze."
               },
               {
                 "id": "c",
-                "texto": "3·12−35=1."
+                "texto": "Acrescentar zeros à esquerda preserva os pesos ocupados."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Use o MMC para sincronizar ciclos e o MDC para simplificar razões. A identidade de Bézout será usada para decidir quando existe um inverso modular."
+                "texto": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: 0010 é 2 e 1101 é 13, escrito D."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale mdc(21,0), na convenção para primeiro argumento positivo?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "Os divisores comuns positivos são os divisores de 21, cujo maior é 21.",
+            "enunciado": "O caso dizia: Escreva 10110₂ em grupos de quatro bits sem mudar o valor. A resposta é “0001 0110”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Acrescentar zeros à esquerda preserva os pesos ocupados.",
+            "exemplo": "Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? As letras A a F correspondem aos valores dez a quinze.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "As letras A a F correspondem aos valores dez a quinze."
               },
               {
                 "id": "b",
-                "texto": "21."
+                "texto": "0010 é 2 e 1101 é 13, escrito D."
               },
               {
                 "id": "c",
-                "texto": "0."
+                "texto": "Acrescentar zeros à esquerda preserva os pesos ocupados."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se mdc(a,b)=4 e ab=240, quanto vale mmc(a,b), para a,b positivos?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "Pela identidade, o MMC é 240/4=60.",
+            "enunciado": "Qual ferramenta resume a regra de “Hexadecimal e grupos de quatro bits”?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores.",
+            "exemplo": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? 0010 é 2 e 1101 é 13, escrito D.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "60."
+                "texto": "n = 2q + r, r ∈ {0,1}"
               },
               {
                 "id": "b",
-                "texto": "960."
+                "texto": "2⁴ = 16"
               },
               {
                 "id": "c",
-                "texto": "244."
+                "texto": "a₂b² + a₁b + a₀"
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -391,17 +419,22 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para inteiros positivos a,b, mdc(a,b) é seu maior divisor comum positivo; mmc(a,b), o menor múltiplo comum positivo. Eles satisfazem mdc(a,b)·mmc(a,b)=ab. No algoritmo de Euclides, se a=bq+r, então mdc(a,b)=mdc(b,r); o último resto não nulo é o MDC. Existem inteiros u,v com mdc(a,b)=ua+vb, identidade de Bézout. Se o MDC é 1, os números são coprimos."
+                "texto": "Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: Acrescentar zeros à esquerda preserva os pesos ocupados."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Referência: Rosen, 6ª ed., §3.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +446,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Dois eventos se repetem a cada 8 e 12 minutos e coincidem agora. Em quanto tempo coincidem novamente?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "Procuramos o menor múltiplo comum positivo, que é 24.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Agrupar bits da esquerda e completar com zeros à direita.",
+            "exemplo": "Escreva 10110₂ em grupos de quatro bits sem mudar o valor. Acrescentar zeros à esquerda preserva os pesos ocupados.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "4 minutos."
+                "texto": "Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores."
               },
               {
                 "id": "b",
-                "texto": "96 minutos."
+                "texto": "Agrupar bits da esquerda e completar com zeros à direita."
               },
               {
                 "id": "c",
-                "texto": "24 minutos."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -441,24 +475,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual escrita confere mdc(252,105)=21 por Bézout?",
-            "assunto": "MDC, MMC e o algoritmo de Euclides",
-            "orientacao": "Retome a definição e as condições do problema. Calcular MDC e MMC e usar divisões sucessivas e combinações de Bézout.",
-            "explicacao": "A combinação resulta em 525−504=21 e vem da substituição reversa de Euclides.",
+            "enunciado": "Quanto vale 2A₁₆?",
+            "assunto": "Hexadecimal e grupos de quatro bits",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "2·16+10=42, pois A representa dez.",
+            "exemplo": "Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? 0010 é 2 e 1101 é 13, escrito D.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "252−105=21."
+                "texto": "210₁₀."
               },
               {
                 "id": "b",
-                "texto": "5·105−2·252=21."
+                "texto": "42₁₀."
               },
               {
                 "id": "c",
-                "texto": "2·105−5·252=21."
+                "texto": "26₁₀."
               }
             ],
             "gabarito": "b"

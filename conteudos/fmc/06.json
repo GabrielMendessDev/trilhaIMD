@@ -4,8 +4,8 @@
   "ponto": 6,
   "atividades": [
     {
-      "id": "fmc-v1-passo-06",
-      "titulo": "Recursão e missão da primeira unidade",
+      "id": "fmc-v2-passo-06",
+      "titulo": "A mesma quantidade, outra escrita",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Um programa que calcula o fatorial chama uma versão menor do mesmo problema. Sem uma condição de parada, a regra “multiplique e chame de novo” nunca produz uma resposta."
+                "texto": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Calcular definições recursivas e justificar a ligação entre recursão e indução."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Indução, bases numéricas e definição de função."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Recursão e missão da primeira unidade",
+            "titulo": "A mesma quantidade, outra escrita",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma definição recursiva fornece casos iniciais e uma regra para reduzir novos casos a anteriores. Para n≥0, 0!=1 e (n+1)!=(n+1)n!. Em Fibonacci, F₀=0, F₁=1 e Fₙ=Fₙ₋₁+Fₙ₋₂ para n≥2: são necessários dois valores iniciais. Uma medida natural que diminui até a base pode justificar o término de um algoritmo recursivo. A correção costuma ser provada por indução. O valor de uma expressão não deve ser confundido com o número de chamadas usadas para calculá-la."
+                "texto": "Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Calcular definições recursivas e justificar a ligação entre recursão e indução.",
+                "leitura": "Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "0!=1; (n+1)!=(n+1)n!"
+                    "valor": "a₂b² + a₁b + a₀"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale 0! na definição usual?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "A base 0!=1 permite a regra (n+1)!=(n+1)n! e é compatível com as identidades de contagem.",
+            "enunciado": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.",
+            "exemplo": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? A base dois usa somente os dígitos 0 e 1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "5"
               },
               {
                 "id": "b",
-                "texto": "0."
+                "texto": "6"
               },
               {
                 "id": "c",
-                "texto": "Não é definido."
+                "texto": "101"
               }
             ],
             "gabarito": "a"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Cada redução precisa aproximar o problema de uma base conhecida. A indução acompanha a mesma estrutura: verificamos a base e demonstramos que a regra preserva a propriedade desejada. Especificar um domínio impede chamadas indefinidas, como um fatorial recursivo que deveria aceitar somente naturais mas recebe −1."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale 4!?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "4·3·2·1=24.",
+            "enunciado": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A base dois usa somente os dígitos 0 e 1.",
+            "exemplo": "Uma loja conta 132 em base quatro. Qual é o valor em base dez? O cálculo é 1·16 + 3·4 + 2 = 30.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "16."
+                "texto": "Entrada válida, equivalente a seis."
               },
               {
                 "id": "b",
-                "texto": "10."
+                "texto": "Entrada válida se começar com 1."
               },
               {
                 "id": "c",
-                "texto": "24."
+                "texto": "Entrada inválida: 2 não é um dígito binário."
               }
             ],
             "gabarito": "c"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Recursão e missão da primeira unidade",
-            "assunto": "Recursão e missão da primeira unidade",
+            "enunciado": "Exemplo guiado · A mesma quantidade, outra escrita",
+            "assunto": "A mesma quantidade, outra escrita",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Defina a₀=2 e aₙ₊₁=3aₙ para n≥0. Os primeiros termos são 2,6,18,54."
+                    "texto": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "A conjectura aₙ=2·3ⁿ vale em n=0. Se aₖ=2·3ᵏ, então aₖ₊₁=3aₖ=2·3ᵏ⁺¹."
+                    "texto": "Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "A indução confirma a fórmula. Pela mesma regra a₄=162; escrito em base dois, esse inteiro é 10100010₂. A missão combina recorrência, demonstração e representação."
+                    "texto": "5 — As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Com F₀=0, F₁=1 e Fₙ=Fₙ₋₁+Fₙ₋₂, quanto vale F₅?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "Os termos de F₀ a F₅ são 0,1,1,2,3,5.",
+            "enunciado": "Uma loja conta 132 em base quatro. Qual é o valor em base dez?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O cálculo é 1·16 + 3·4 + 2 = 30.",
+            "exemplo": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "3."
+                "texto": "132"
               },
               {
                 "id": "b",
-                "texto": "5."
+                "texto": "30"
               },
               {
                 "id": "c",
-                "texto": "8."
+                "texto": "24"
               }
             ],
             "gabarito": "b"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Se a₀=2 e aₙ₊₁=3aₙ, quanto vale a₃?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "A partir de 2, multiplicamos por 3 três vezes: 2,6,18,54.",
+            "enunciado": "O caso dizia: Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? A resposta é “5”. Qual justificativa usa os dados desse caso?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.",
+            "exemplo": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? A base dois usa somente os dígitos 0 e 1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "54."
+                "texto": "As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso."
               },
               {
                 "id": "b",
-                "texto": "18."
+                "texto": "A base dois usa somente os dígitos 0 e 1."
               },
               {
                 "id": "c",
-                "texto": "81."
+                "texto": "O cálculo é 1·16 + 3·4 + 2 = 30."
               }
             ],
             "gabarito": "a"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma recorrência de ordem dois geralmente exige dois termos iniciais. E diminuir um número não garante término se o domínio e a base não forem compatíveis: decrementar um inteiro negativo para tentar chegar a zero o afasta da base."
+                "texto": "Atalho que dá errado: Ler os pesos de uma base como se fossem sempre centenas e dezenas."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual fórmula corresponde a a₀=2 e aₙ₊₁=3aₙ?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "A fórmula tem a base correta e cada termo é três vezes o anterior.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.",
+            "exemplo": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "aₙ=3·2ⁿ."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               },
               {
                 "id": "b",
-                "texto": "aₙ=2+3n."
+                "texto": "Ler os pesos de uma base como se fossem sempre centenas e dezenas."
               },
               {
                 "id": "c",
-                "texto": "aₙ=2·3ⁿ."
+                "texto": "Explicar a decisão com os dados do enunciado."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "b"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Por que n−1 aproxima a recursão do fatorial da base, para n>0?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "No domínio natural, diminuir uma unidade conduz à base após finitíssimos passos.",
+            "enunciado": "O caso dizia: Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? A resposta é “Entrada inválida: 2 não é um dígito binário.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A base dois usa somente os dígitos 0 e 1.",
+            "exemplo": "Uma loja conta 132 em base quatro. Qual é o valor em base dez? O cálculo é 1·16 + 3·4 + 2 = 30.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Porque já é o resultado de n!."
+                "texto": "As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso."
               },
               {
                 "id": "b",
-                "texto": "Porque é um natural menor, até atingir 0."
+                "texto": "O cálculo é 1·16 + 3·4 + 2 = 30."
               },
               {
                 "id": "c",
-                "texto": "Porque sempre é negativo."
+                "texto": "A base dois usa somente os dígitos 0 e 1."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Ao ler uma rotina recursiva, escreva domínio, base, redução e resultado pretendido. Depois simule uma entrada pequena e justifique por que as chamadas chegam à base."
+                "texto": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: A base dois usa somente os dígitos 0 e 1."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "Uma regra usa aₙ₋₁ e aₙ₋₂ para n≥2. Que informação inicial costuma ser necessária?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "O cálculo de a₂ depende dos dois termos anteriores.",
+            "enunciado": "O caso dizia: Uma loja conta 132 em base quatro. Qual é o valor em base dez? A resposta é “30”. Qual justificativa usa os dados desse caso?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O cálculo é 1·16 + 3·4 + 2 = 30.",
+            "exemplo": "Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "a₀ e a₁."
+                "texto": "A base dois usa somente os dígitos 0 e 1."
               },
               {
                 "id": "b",
-                "texto": "Apenas a₀, em qualquer caso."
+                "texto": "O cálculo é 1·16 + 3·4 + 2 = 30."
               },
               {
                 "id": "c",
-                "texto": "Nenhum termo inicial."
+                "texto": "As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual técnica combina naturalmente com a prova de correção de uma definição recursiva sobre ℕ?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "A prova segue as bases e as mesmas reduções usadas na definição.",
+            "enunciado": "Qual ferramenta resume a regra de “A mesma quantidade, outra escrita”?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b.",
+            "exemplo": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? A base dois usa somente os dígitos 0 e 1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Testar um único caso."
+                "texto": "a₂b² + a₁b + a₀"
               },
               {
                 "id": "b",
-                "texto": "Supor a conclusão."
+                "texto": "n = 2q + r, r ∈ {0,1}"
               },
               {
                 "id": "c",
-                "texto": "Indução matemática."
+                "texto": "2⁴ = 16"
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -391,17 +419,27 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Uma definição recursiva fornece casos iniciais e uma regra para reduzir novos casos a anteriores. Para n≥0, 0!=1 e (n+1)!=(n+1)n!. Em Fibonacci, F₀=0, F₁=1 e Fₙ=Fₙ₋₁+Fₙ₋₂ para n≥2: são necessários dois valores iniciais. Uma medida natural que diminui até a base pode justificar o término de um algoritmo recursivo. A correção costuma ser provada por indução. O valor de uma expressão não deve ser confundido com o número de chamadas usadas para calculá-la."
+                "texto": "Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§4.3–4.4. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: O cálculo é 1·16 + 3·4 + 2 = 30."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "Em octal, os dígitos válidos vão de 0 a 7. Como 8 = 2³, cada dígito octal substitui um grupo de três bits. Exemplo: 001 111₂ vira 17₈, que vale quinze."
+              },
+              {
+                "id": "texto-4",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +451,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale 10100010₂?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "As posições ativas somam 128+32+2=162.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Ler os pesos de uma base como se fossem sempre centenas e dezenas.",
+            "exemplo": "Uma loja conta 132 em base quatro. Qual é o valor em base dez? O cálculo é 1·16 + 3·4 + 2 = 30.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "164."
+                "texto": "Ler os pesos de uma base como se fossem sempre centenas e dezenas."
               },
               {
                 "id": "b",
-                "texto": "162."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "c",
-                "texto": "160."
+                "texto": "Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -441,24 +480,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "O que falta à regra “fat(n)=n·fat(n−1)” para definir o fatorial sobre ℕ?",
-            "assunto": "Recursão e missão da primeira unidade",
-            "orientacao": "Retome a definição e as condições do problema. Calcular definições recursivas e justificar a ligação entre recursão e indução.",
-            "explicacao": "Sem um caso inicial, a regra não determina onde o cálculo termina nem o valor a partir do qual se constrói o resultado.",
+            "enunciado": "Qual escrita é inválida na base indicada?",
+            "assunto": "A mesma quantidade, outra escrita",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Na base 2, os únicos algarismos são 0 e 1.",
+            "exemplo": "Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? A base dois usa somente os dígitos 0 e 1.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Uma base, como fat(0)=1."
+                "texto": "102₂."
               },
               {
                 "id": "b",
-                "texto": "Uma divisão por zero."
+                "texto": "102₃."
               },
               {
                 "id": "c",
-                "texto": "A afirmação de que n é sempre negativo."
+                "texto": "102₁₀."
               }
             ],
             "gabarito": "a"

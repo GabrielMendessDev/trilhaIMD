@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "~/app/_components/action-link";
 import { DashboardLayout } from "~/app/_components/dashboard";
-import { fmcCurriculum } from "~/domain/fmc-curriculum";
+import {
+	fmcCurriculum,
+	fmcLegacyLength,
+	fmcStepsPerUnit,
+	fmcUnits,
+} from "~/domain/fmc-curriculum";
 import { type ExamUnit, examPath, examUnits } from "~/domain/me-exams";
 import { auth } from "~/server/auth";
 import {
@@ -32,6 +37,16 @@ export default async function FmcPlanPage() {
 		...completed.map((p) => p.number),
 		...(next ? [next.number] : []),
 	]);
+	const publishedByNumber = new Map(
+		published.map((point) => [point.number, point]),
+	);
+	const steps =
+		published.length === fmcLegacyLength
+			? published.map((point) => ({
+					ponto: point.number,
+					titulo: point.title ?? `Lição ${point.number}`,
+				}))
+			: fmcCurriculum.passos;
 	return (
 		<DashboardLayout active="/aprender">
 			<main className="ui-page space-y-6">
@@ -43,10 +58,10 @@ export default async function FmcPlanPage() {
 					Consultar o material completo e os exercícios comentados
 				</Link>
 				<p>
-					Três unidades de seis módulos. Estude, pratique e revise antes de
-					realizar a avaliação.
+					Três unidades de {fmcStepsPerUnit(published.length)} pontos. Estude,
+					pratique e revise antes de realizar a avaliação.
 				</p>
-				{fmcCurriculum.unidades.map((unit) => (
+				{fmcUnits(published.length).map((unit) => (
 					<section
 						className="ui-panel space-y-4 p-5"
 						id={`unidade-${unit.unidade}`}
@@ -56,11 +71,11 @@ export default async function FmcPlanPage() {
 							Unidade {unit.unidade} · Etapas {unit.inicio} a {unit.fim}
 						</h2>
 						<ol className="space-y-3">
-							{fmcCurriculum.passos
+							{steps
 								.filter((p) => p.ponto >= unit.inicio && p.ponto <= unit.fim)
 								.map((p) => (
 									<li key={p.ponto}>
-										{published.some((s) => s.number === p.ponto) &&
+										{publishedByNumber.has(p.ponto) &&
 										user &&
 										progress &&
 										accessible.has(p.ponto) ? (

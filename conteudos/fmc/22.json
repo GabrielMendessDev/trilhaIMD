@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 22,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-22",
+      "titulo": "Divisão euclidiana com resto positivo ou zero",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Divisão euclidiana com resto positivo ou zero",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "n = dq + r, 0 ≤ r < d"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "53 = 8·6 + 5 e cinco é menor que oito.",
+            "exemplo": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "5 completos e 13 avulsas."
+              },
+              {
+                "id": "b",
+                "texto": "7 completos e 3 avulsas."
+              },
+              {
+                "id": "c",
+                "texto": "6 completos e 5 avulsas."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.",
+            "exemplo": "Qual par satisfaz a divisão de 31 por 7? O único resto admissível listado está entre zero e seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Página 1."
+              },
+              {
+                "id": "b",
+                "texto": "Página 4."
+              },
+              {
+                "id": "c",
+                "texto": "Página 5."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Divisão euclidiana com resto positivo ou zero",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "6 completos e 5 avulsas. — 53 = 8·6 + 5 e cinco é menor que oito."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual par satisfaz a divisão de 31 por 7?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O único resto admissível listado está entre zero e seis.",
+            "exemplo": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? 53 = 8·6 + 5 e cinco é menor que oito.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "q = 4 e r = 3"
+              },
+              {
+                "id": "b",
+                "texto": "q = 3 e r = 10"
+              },
+              {
+                "id": "c",
+                "texto": "q = 5 e r = −4"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? A resposta é “6 completos e 5 avulsas.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "53 = 8·6 + 5 e cinco é menor que oito.",
+            "exemplo": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela."
+              },
+              {
+                "id": "b",
+                "texto": "O único resto admissível listado está entre zero e seis."
+              },
+              {
+                "id": "c",
+                "texto": "53 = 8·6 + 5 e cinco é menor que oito."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Aceitar um resto igual ao divisor."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.",
+            "exemplo": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? 53 = 8·6 + 5 e cinco é menor que oito.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Aceitar um resto igual ao divisor."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? A resposta é “Página 4.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.",
+            "exemplo": "Qual par satisfaz a divisão de 31 por 7? O único resto admissível listado está entre zero e seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O único resto admissível listado está entre zero e seis."
+              },
+              {
+                "id": "b",
+                "texto": "17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela."
+              },
+              {
+                "id": "c",
+                "texto": "53 = 8·6 + 5 e cinco é menor que oito."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual par satisfaz a divisão de 31 por 7? A resposta é “q = 4 e r = 3”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O único resto admissível listado está entre zero e seis.",
+            "exemplo": "Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? 53 = 8·6 + 5 e cinco é menor que oito.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O único resto admissível listado está entre zero e seis."
+              },
+              {
+                "id": "b",
+                "texto": "53 = 8·6 + 5 e cinco é menor que oito."
+              },
+              {
+                "id": "c",
+                "texto": "17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Divisão euclidiana com resto positivo ou zero”?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d.",
+            "exemplo": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "d ∣ n ⇔ n = dq"
+              },
+              {
+                "id": "b",
+                "texto": "−17 = 5·(−4) + 3"
+              },
+              {
+                "id": "c",
+                "texto": "n = dq + r, 0 ≤ r < d"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O único resto admissível listado está entre zero e seis."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.4. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Aceitar um resto igual ao divisor.",
+            "exemplo": "Qual par satisfaz a divisão de 31 por 7? O único resto admissível listado está entre zero e seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d."
+              },
+              {
+                "id": "c",
+                "texto": "Aceitar um resto igual ao divisor."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Na divisão por um divisor positivo d, qual condição o resto deve satisfazer?",
+            "assunto": "Divisão euclidiana com resto positivo ou zero",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Essa faixa padroniza o resto e garante a unicidade da divisão.",
+            "exemplo": "Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "0<r≤d."
+              },
+              {
+                "id": "b",
+                "texto": "−d<r≤0."
+              },
+              {
+                "id": "c",
+                "texto": "0≤r<d."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

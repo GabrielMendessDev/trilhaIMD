@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 60,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-60",
+      "titulo": "Missão final: escolher a ferramenta de contagem",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Missão final: escolher a ferramenta de contagem",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "ordem, restrição, sobreposição, recorrência"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.",
+            "exemplo": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? Usando inclusão-exclusão, 12 + 9 − 4 = 17.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "35"
+              },
+              {
+                "id": "b",
+                "texto": "210"
+              },
+              {
+                "id": "c",
+                "texto": "21"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Usando inclusão-exclusão, 12 + 9 − 4 = 17.",
+            "exemplo": "Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho? A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "21"
+              },
+              {
+                "id": "b",
+                "texto": "13"
+              },
+              {
+                "id": "c",
+                "texto": "17"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Missão final: escolher a ferramenta de contagem",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "35 — É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.",
+            "exemplo": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Uma combinação de dois caminhos sem olhar o tamanho."
+              },
+              {
+                "id": "b",
+                "texto": "Uma recorrência que soma as contagens dos dois tamanhos anteriores."
+              },
+              {
+                "id": "c",
+                "texto": "Um fatorial de todos os movimentos possíveis."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? A resposta é “35”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.",
+            "exemplo": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? Usando inclusão-exclusão, 12 + 9 − 4 = 17.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada."
+              },
+              {
+                "id": "b",
+                "texto": "Usando inclusão-exclusão, 12 + 9 − 4 = 17."
+              },
+              {
+                "id": "c",
+                "texto": "A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar fatorial para qualquer problema que mencione escolhas."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.",
+            "exemplo": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "b",
+                "texto": "Usar fatorial para qualquer problema que mencione escolhas."
+              },
+              {
+                "id": "c",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? A resposta é “17”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Usando inclusão-exclusão, 12 + 9 − 4 = 17.",
+            "exemplo": "Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho? A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada."
+              },
+              {
+                "id": "b",
+                "texto": "A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2."
+              },
+              {
+                "id": "c",
+                "texto": "Usando inclusão-exclusão, 12 + 9 − 4 = 17."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Usando inclusão-exclusão, 12 + 9 − 4 = 17."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho? A resposta é “Uma recorrência que soma as contagens dos dois tamanhos anteriores.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.",
+            "exemplo": "Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usando inclusão-exclusão, 12 + 9 − 4 = 17."
+              },
+              {
+                "id": "b",
+                "texto": "A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2."
+              },
+              {
+                "id": "c",
+                "texto": "É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Missão final: escolher a ferramenta de contagem”?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores.",
+            "exemplo": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? Usando inclusão-exclusão, 12 + 9 − 4 = 17.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "ordem, restrição, sobreposição, recorrência"
+              },
+              {
+                "id": "b",
+                "texto": "aₙ=a₀+nd quando aₙ=aₙ₋₁+d"
+              },
+              {
+                "id": "c",
+                "texto": "bases + substituição na regra"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§7.1–7.2. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar fatorial para qualquer problema que mencione escolhas.",
+            "exemplo": "Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho? A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usar fatorial para qualquer problema que mencione escolhas."
+              },
+              {
+                "id": "b",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "c",
+                "texto": "Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual verificação é necessária para aceitar uma fórmula explícita proposta?",
+            "assunto": "Missão final: escolher a ferramenta de contagem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Bases e regra determinam a sequência; poucos exemplos não substituem a demonstração.",
+            "exemplo": "Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? Usando inclusão-exclusão, 12 + 9 − 4 = 17.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Conferir as bases e demonstrar que satisfaz a recorrência no domínio."
+              },
+              {
+                "id": "b",
+                "texto": "Conferir apenas o termo n=1."
+              },
+              {
+                "id": "c",
+                "texto": "Observar que seus valores são positivos."
+              }
+            ],
+            "gabarito": "a"
+          }
+        }
+      ]
+    }
+  ]
+}

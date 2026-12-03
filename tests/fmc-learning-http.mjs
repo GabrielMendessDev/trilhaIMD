@@ -48,7 +48,9 @@ test("FMC: conteúdo, exemplo guiado, vidas, revisão, XP, material e desbloquei
 		const graded = entries.filter((e) => e.answer !== null),
 			missed = graded[0];
 		assert.equal(graded.length, 10);
-		assert.ok((await page(base)).includes("Linguagem"));
+		assert.ok(
+			(await page(base)).includes("Frases que podem ser verdadeiras ou falsas"),
+		);
 		const blocked = await fetch(`${origin}/aprender/fmc/2`, {
 			headers: { cookie },
 			redirect: "manual",
@@ -89,7 +91,9 @@ test("FMC: conteúdo, exemplo guiado, vidas, revisão, XP, material e desbloquei
 		assert.equal(state.lives, 4);
 		assert.ok(state.completedAt);
 		assert.ok((await page(base)).includes("Etapa concluída!"));
-		assert.ok((await page("/aprender/fmc/2")).includes("Bases"));
+		assert.ok(
+			(await page("/aprender/fmc/2")).includes("Negação, e e ou no cotidiano"),
+		);
 		const material = entries.find((e) => e.content?.categoria === "material");
 		const materialPost = async (answer) =>
 			fetch(`${origin}/api/rpg`, {
@@ -149,7 +153,7 @@ test("a aula de FMC mantém as pausas e cada fim de unidade oferece sua prova", 
 		assert.match(await page("/aprender/fmc/1"), /Sessão 2 de 3/);
 
 		const points =
-			await db.$queryRaw`SELECT id,"trailSlug" AS trail,number FROM "TrailPoint" WHERE ("trailSlug"='fmc' AND number IN (6,12,18)) OR ("trailSlug"='elementar' AND number IN (19,20,40,60))`;
+			await db.$queryRaw`SELECT id,"trailSlug" AS trail,number FROM "TrailPoint" WHERE ("trailSlug"='fmc' AND number IN (20,40,60)) OR ("trailSlug"='elementar' AND number IN (19,20,40,60))`;
 		assert.equal(points.length, 7);
 		for (const { id: pointId, trail, number } of points) {
 			await db.$executeRaw`INSERT INTO "LearningPointProgress" ("userId","pointId","completedAt") VALUES (${id},${pointId},timezone('UTC',now()))`;
@@ -158,7 +162,7 @@ test("a aula de FMC mantém as pausas e cada fim de unidade oferece sua prova", 
 				assert.doesNotMatch(html, />Fazer a Prova \d<\/a>/);
 				continue;
 			}
-			const unit = number / (trail === "fmc" ? 6 : 20);
+			const unit = number / 20;
 			assert.ok(
 				html.includes(
 					`href="/aprender/${trail}/prova-${unit}">Fazer a Prova ${unit}</a>`,

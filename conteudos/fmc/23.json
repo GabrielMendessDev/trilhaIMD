@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 23,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-23",
+      "titulo": "Dividir números negativos sem perder o intervalo",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Dividir números negativos sem perder o intervalo",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "−17 = 5·(−4) + 3"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.",
+            "exemplo": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3"
+              },
+              {
+                "id": "b",
+                "texto": "9"
+              },
+              {
+                "id": "c",
+                "texto": "−3"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.",
+            "exemplo": "Qual é o quociente euclidiano de −1 por 4? Com q = −1, o resto é três; com q = 0, o resto seria inválido.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "−1"
+              },
+              {
+                "id": "c",
+                "texto": "1"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Dividir números negativos sem perder o intervalo",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "9 — Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o quociente euclidiano de −1 por 4?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Com q = −1, o resto é três; com q = 0, o resto seria inválido.",
+            "exemplo": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "0"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "−1"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? A resposta é “9”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.",
+            "exemplo": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Com q = −1, o resto é três; com q = 0, o resto seria inválido."
+              },
+              {
+                "id": "b",
+                "texto": "Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9."
+              },
+              {
+                "id": "c",
+                "texto": "−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Tomar um resto negativo de linguagem de programação como resto euclidiano."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.",
+            "exemplo": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Tomar um resto negativo de linguagem de programação como resto euclidiano."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? A resposta é “4”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.",
+            "exemplo": "Qual é o quociente euclidiano de −1 por 4? Com q = −1, o resto é três; com q = 0, o resto seria inválido.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro."
+              },
+              {
+                "id": "b",
+                "texto": "Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9."
+              },
+              {
+                "id": "c",
+                "texto": "Com q = −1, o resto é três; com q = 0, o resto seria inválido."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual é o quociente euclidiano de −1 por 4? A resposta é “−1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Com q = −1, o resto é três; com q = 0, o resto seria inválido.",
+            "exemplo": "Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9."
+              },
+              {
+                "id": "b",
+                "texto": "−1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro."
+              },
+              {
+                "id": "c",
+                "texto": "Com q = −1, o resto é três; com q = 0, o resto seria inválido."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Dividir números negativos sem perder o intervalo”?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário.",
+            "exemplo": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "d ∣ n ⇔ n = dq"
+              },
+              {
+                "id": "b",
+                "texto": "−17 = 5·(−4) + 3"
+              },
+              {
+                "id": "c",
+                "texto": "n = dq + r, 0 ≤ r < d"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Com q = −1, o resto é três; com q = 0, o resto seria inválido."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.4. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Tomar um resto negativo de linguagem de programação como resto euclidiano.",
+            "exemplo": "Qual é o quociente euclidiano de −1 por 4? Com q = −1, o resto é três; com q = 0, o resto seria inválido.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário."
+              },
+              {
+                "id": "b",
+                "texto": "Tomar um resto negativo de linguagem de programação como resto euclidiano."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o resto euclidiano de −17 por 5?",
+            "assunto": "Dividir números negativos sem perder o intervalo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "−17=5·(−4)+3; a convenção exige resto não negativo.",
+            "exemplo": "Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2."
+              },
+              {
+                "id": "b",
+                "texto": "3."
+              },
+              {
+                "id": "c",
+                "texto": "−2."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

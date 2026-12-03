@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 26,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-26",
+      "titulo": "Euclides: trocar números por restos",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Euclides: trocar números por restos",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "mdc(a,b) = mdc(b,a mod b)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "42 = 30·1 + 12, então o novo par é divisor e resto.",
+            "exemplo": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? Os restos positivos são 12 e 6. O último divisor não nulo é 6.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "30 e 1."
+              },
+              {
+                "id": "b",
+                "texto": "30 e 12."
+              },
+              {
+                "id": "c",
+                "texto": "42 e 12."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os restos positivos são 12 e 6. O último divisor não nulo é 6.",
+            "exemplo": "Por que um divisor de b e de r divide a quando a = bq + r? Se o divisor divide b e r, divide bq e a soma bq + r.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "12"
+              },
+              {
+                "id": "c",
+                "texto": "0"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Euclides: trocar números por restos",
+            "assunto": "Euclides: trocar números por restos",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "30 e 12. — 42 = 30·1 + 12, então o novo par é divisor e resto."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Por que um divisor de b e de r divide a quando a = bq + r?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Se o divisor divide b e r, divide bq e a soma bq + r.",
+            "exemplo": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? 42 = 30·1 + 12, então o novo par é divisor e resto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Todo divisor de r divide qualquer inteiro."
+              },
+              {
+                "id": "b",
+                "texto": "O quociente q sempre é igual a um."
+              },
+              {
+                "id": "c",
+                "texto": "Ele divide a soma de dois de seus múltiplos."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? A resposta é “30 e 12.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "42 = 30·1 + 12, então o novo par é divisor e resto.",
+            "exemplo": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? Os restos positivos são 12 e 6. O último divisor não nulo é 6.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Se o divisor divide b e r, divide bq e a soma bq + r."
+              },
+              {
+                "id": "b",
+                "texto": "42 = 30·1 + 12, então o novo par é divisor e resto."
+              },
+              {
+                "id": "c",
+                "texto": "Os restos positivos são 12 e 6. O último divisor não nulo é 6."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Encerrar no primeiro resto sem continuar até o zero."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.",
+            "exemplo": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? 42 = 30·1 + 12, então o novo par é divisor e resto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Encerrar no primeiro resto sem continuar até o zero."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os restos positivos são 12 e 6. O último divisor não nulo é 6.",
+            "exemplo": "Por que um divisor de b e de r divide a quando a = bq + r? Se o divisor divide b e r, divide bq e a soma bq + r.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os restos positivos são 12 e 6. O último divisor não nulo é 6."
+              },
+              {
+                "id": "b",
+                "texto": "42 = 30·1 + 12, então o novo par é divisor e resto."
+              },
+              {
+                "id": "c",
+                "texto": "Se o divisor divide b e r, divide bq e a soma bq + r."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Os restos positivos são 12 e 6. O último divisor não nulo é 6."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Por que um divisor de b e de r divide a quando a = bq + r? A resposta é “Ele divide a soma de dois de seus múltiplos.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se o divisor divide b e r, divide bq e a soma bq + r.",
+            "exemplo": "Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? 42 = 30·1 + 12, então o novo par é divisor e resto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "42 = 30·1 + 12, então o novo par é divisor e resto."
+              },
+              {
+                "id": "b",
+                "texto": "Os restos positivos são 12 e 6. O último divisor não nulo é 6."
+              },
+              {
+                "id": "c",
+                "texto": "Se o divisor divide b e r, divide bq e a soma bq + r."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Euclides: trocar números por restos”?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema.",
+            "exemplo": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? Os restos positivos são 12 e 6. O último divisor não nulo é 6.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "d ∣ a e d ∣ b, com d máximo"
+              },
+              {
+                "id": "b",
+                "texto": "mdc(a,b) = mdc(b,a mod b)"
+              },
+              {
+                "id": "c",
+                "texto": "mdc(a,b) = ax + by"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Se o divisor divide b e r, divide bq e a soma bq + r."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Encerrar no primeiro resto sem continuar até o zero.",
+            "exemplo": "Por que um divisor de b e de r divide a quando a = bq + r? Se o divisor divide b e r, divide bq e a soma bq + r.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema."
+              },
+              {
+                "id": "b",
+                "texto": "Encerrar no primeiro resto sem continuar até o zero."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se a=bq+r, qual igualdade é válida?",
+            "assunto": "Euclides: trocar números por restos",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Um divisor de a e b divide r, e um divisor de b e r divide a.",
+            "exemplo": "Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? Os restos positivos são 12 e 6. O último divisor não nulo é 6.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "mdc(a,b)=a+b."
+              },
+              {
+                "id": "b",
+                "texto": "mdc(a,b)=mdc(b,r)."
+              },
+              {
+                "id": "c",
+                "texto": "mdc(a,b)=q."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

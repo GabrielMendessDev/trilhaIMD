@@ -1,0 +1,510 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 40,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-40",
+      "titulo": "Missão: decifrar uma regra de ciclo",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Missão: decifrar uma regra de ciclo",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "decompor → reduzir → verificar"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O MMC de seis e dez é 30, a menor coincidência posterior.",
+            "exemplo": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "60"
+              },
+              {
+                "id": "b",
+                "texto": "16"
+              },
+              {
+                "id": "c",
+                "texto": "30"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "−20 = 9·(−3) + 7, com sete no intervalo de zero a oito.",
+            "exemplo": "Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui? O MDC de seis e quinze é três e não divide cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "2"
+              },
+              {
+                "id": "b",
+                "texto": "7"
+              },
+              {
+                "id": "c",
+                "texto": "−2"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Missão: decifrar uma regra de ciclo",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "30 — O MMC de seis e dez é 30, a menor coincidência posterior."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O MDC de seis e quinze é três e não divide cinco.",
+            "exemplo": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? O MMC de seis e dez é 30, a menor coincidência posterior.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Não há solução."
+              },
+              {
+                "id": "b",
+                "texto": "Há uma única solução."
+              },
+              {
+                "id": "c",
+                "texto": "Há cinco soluções."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? A resposta é “30”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O MMC de seis e dez é 30, a menor coincidência posterior.",
+            "exemplo": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "−20 = 9·(−3) + 7, com sete no intervalo de zero a oito."
+              },
+              {
+                "id": "b",
+                "texto": "O MDC de seis e quinze é três e não divide cinco."
+              },
+              {
+                "id": "c",
+                "texto": "O MMC de seis e dez é 30, a menor coincidência posterior."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar uma regra de inversão sem conferir se o MDC vale um."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.",
+            "exemplo": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? O MMC de seis e dez é 30, a menor coincidência posterior.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usar uma regra de inversão sem conferir se o MDC vale um."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? A resposta é “7”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "−20 = 9·(−3) + 7, com sete no intervalo de zero a oito.",
+            "exemplo": "Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui? O MDC de seis e quinze é três e não divide cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O MDC de seis e quinze é três e não divide cinco."
+              },
+              {
+                "id": "b",
+                "texto": "−20 = 9·(−3) + 7, com sete no intervalo de zero a oito."
+              },
+              {
+                "id": "c",
+                "texto": "O MMC de seis e dez é 30, a menor coincidência posterior."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: −20 = 9·(−3) + 7, com sete no intervalo de zero a oito."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui? A resposta é “Não há solução.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O MDC de seis e quinze é três e não divide cinco.",
+            "exemplo": "Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? O MMC de seis e dez é 30, a menor coincidência posterior.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O MDC de seis e quinze é três e não divide cinco."
+              },
+              {
+                "id": "b",
+                "texto": "O MMC de seis e dez é 30, a menor coincidência posterior."
+              },
+              {
+                "id": "c",
+                "texto": "−20 = 9·(−3) + 7, com sete no intervalo de zero a oito."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Missão: decifrar uma regra de ciclo”?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência.",
+            "exemplo": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "ax ≡ 1 (mod m) ⇔ x é inverso de a"
+              },
+              {
+                "id": "b",
+                "texto": "ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1"
+              },
+              {
+                "id": "c",
+                "texto": "decompor → reduzir → verificar"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: O MDC de seis e quinze é três e não divide cinco."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Experimento de RSA didático com números pequenos: p = 5 e q = 11 dão n = 55 e φ(n) = 40. Escolha e = 3, coprimo com 40, e d = 27, pois 3·27 ≡ 1 módulo 40. A transformação da mensagem 7 dá 7³ mod 55 = 13. Reaplicar a potência com o expoente 27 devolve 7. É um modelo matemático de sala de aula, sem aplicação como proteção real."
+              },
+              {
+                "id": "texto-4",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar uma regra de inversão sem conferir se o MDC vale um.",
+            "exemplo": "Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui? O MDC de seis e quinze é três e não divide cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência."
+              },
+              {
+                "id": "c",
+                "texto": "Usar uma regra de inversão sem conferir se o MDC vale um."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual d resolve 3d≡1 (mod 40)?",
+            "assunto": "Missão: decifrar uma regra de ciclo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "3·27=81=2·40+1.",
+            "exemplo": "Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "13."
+              },
+              {
+                "id": "b",
+                "texto": "3."
+              },
+              {
+                "id": "c",
+                "texto": "27."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

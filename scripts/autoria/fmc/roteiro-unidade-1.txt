@@ -1,0 +1,99 @@
+1 | Frases que podem ser verdadeiras ou falsas | Uma proposição declara algo que pode ser verdadeiro ou falso. Perguntas, ordens e frases que ainda dependem de uma variável não têm um valor de verdade determinado. | V ou F | Tratar uma pergunta como se ela afirmasse uma resposta.
+O mural da biblioteca tem três recados. Qual deles é uma proposição? | A biblioteca abre às oito. | A biblioteca está aberta? | Abra a biblioteca! | A primeira frase afirma um horário que pode ser conferido.
+Em um relatório de testes, qual mensagem declara um resultado? | O teste terminou em 2 segundos. | Quanto o teste demorou? | Execute o teste novamente. | O tempo informado pode ser comparado ao registro de execução.
+Numa ficha aparece x + 2 = 5 sem dizer quanto vale x. O que falta para conferir a frase para um caso? | Atribuir um valor a x. | Trocar a igualdade por uma pergunta. | Declarar que x pode ser qualquer coisa e marcar verdadeiro. | Com x = 3 a igualdade vale. Com x = 4 ela não vale.
+
+1 | Negação, e e ou no cotidiano | A negação troca verdadeiro por falso. O E exige as duas condições. O OU inclusivo exige pelo menos uma, inclusive quando as duas valem. | ¬p, p ∧ q, p ∨ q | Ler todo OU como escolha exclusiva.
+Uma oficina aceita ingresso ou convite. Bia tem os dois. Ela pode entrar? | Sim. | Não, porque tem os dois. | Só se jogar fora o convite. | Ter os dois documentos satisfaz a regra de pelo menos um.
+A sincronização exige internet e espaço livre. Há internet, mas acabou o espaço. O sistema atende à condição? | Não. | Sim, porque uma condição vale. | Sim, porque as condições são independentes. | Com E, faltar uma condição torna o resultado falso.
+Se p é a frase “a rua está seca”, qual é ¬p? | A rua não está seca. | A rua está seca e limpa. | Talvez a rua esteja seca. | A negação contradiz exatamente a condição de estar seca.
+
+1 | Hipótese, conclusão e contrapositiva | Se p então q só falha quando p ocorre e q não. A contrapositiva inverte a ordem e nega os dois lados, produzindo uma frase equivalente. | p ⇒ q ⇔ ¬q ⇒ ¬p | Concluir que q implica p a partir de p implica q.
+Se alguém é sócio, pode usar a sala. Ana pode usar a sala. Isso prova que Ana é sócia? | Não, visitante também pode ter autorização. | Sim, qualquer entrada prova que é sócia. | Sim, se o cartão for verde. | A regra dá uma condição suficiente, mas pode haver outras formas de autorização.
+Todo arquivo exportado por um módulo tem extensão .csv. Qual registro refuta a regra? | Exportado, com extensão .txt. | Não exportado, com extensão .txt. | Exportado, com extensão .csv. | O primeiro caso tem a hipótese verdadeira e a conclusão falsa.
+Se um objeto é de prata pura, então conduz eletricidade. Qual contrapositiva corresponde à frase? | Se não conduz eletricidade, não é de prata pura. | Se conduz eletricidade, é de prata pura. | Se não é de prata pura, não conduz eletricidade. | Negar a conclusão e a hipótese na ordem inversa preserva a implicação.
+
+1 | Todos, existe e contraexemplos | Diga sobre quais objetos a frase fala. “Todos” requer cobrir o domínio inteiro, enquanto “existe” pode ser demonstrado com um único caso. | ¬∀x P(x) ⇔ ∃x ¬P(x) | Negar “todos” dizendo que “nenhum” atende à condição.
+Uma lista afirma que todos os convidados confirmaram. Um convidado ainda não confirmou. Como isso afeta a afirmação? | A afirmação é falsa. | A afirmação é verdadeira se os outros confirmaram. | A afirmação ainda é verdadeira porque ninguém recusou. | Um convidado sem confirmação basta como contraexemplo.
+Uma revisora quer provar que existe uma entrada que trava o programa. O que ela precisa mostrar? | Uma entrada reproduzível que gera o travamento. | Que toda entrada possível trava. | Que várias entradas funcionam. | Para existência, uma testemunha no domínio é suficiente.
+Qual é a negação de “existe uma mochila azul nesta sala”? | Nenhuma mochila nesta sala é azul. | Existe uma mochila de outra cor. | Todas as mochilas nesta sala são azuis. | Negar a existência exclui a propriedade azul de cada mochila do domínio.
+
+1 | Conjuntos, elementos e cartões de acesso | O símbolo ∈ verifica se um objeto pertence a um conjunto. O símbolo ⊆ verifica se todos os elementos de um conjunto também pertencem a outro. | a ∈ A; A ⊆ B | Confundir um elemento com um conjunto que contém apenas esse elemento.
+Uma caixa A contém chave e moedas. Como dizer que a chave é um item de A? | chave ∈ A | chave ⊆ A | A ∈ chave | A chave é o objeto examinado, e A é o conjunto de itens.
+Um papel tem permissões A = {ler} e outro tem B = {ler, editar}. Como os dois conjuntos se relacionam? | A ⊆ B | B ⊆ A | A = B | A única permissão de A está em B, mas editar não está em A.
+Dois catálogos têm A = {a, b} e B = {b, c}. O que aparece nos dois? | {b} | {a, c} | {a, b, c} | A interseção retém somente os itens compartilhados.
+
+2 | A mesma quantidade, outra escrita | Escolher uma base é definir quanto vale cada posição. Em base b, os dígitos são de 0 até b − 1 e os pesos são potências de b. | a₂b² + a₁b + a₀ | Ler os pesos de uma base como se fossem sempre centenas e dezenas.
+Três fichas têm pesos 4, 2 e 1. A primeira e a última estão acesas: 101 na base 2. Qual é o total? | 5 | 6 | 101 | As fichas acesas valem 4 + 1; a posição do meio vale zero neste caso.
+Um painel recebeu o texto 102 marcado como número binário. Qual é o diagnóstico? | Entrada inválida: 2 não é um dígito binário. | Entrada válida, equivalente a seis. | Entrada válida se começar com 1. | A base dois usa somente os dígitos 0 e 1.
+Uma loja conta 132 em base quatro. Qual é o valor em base dez? | 30 | 24 | 132 | O cálculo é 1·16 + 3·4 + 2 = 30.
+
+2 | Conversões binárias com divisões | Na divisão por dois, o resto indica o dígito de menor peso que ainda falta. Repetir com o quociente revela os dígitos seguintes. | n = 2q + r, r ∈ {0,1} | Escrever os restos na ordem de produção.
+Uma contagem de 13 ingressos precisa ser escrita em binário. Qual registro serve? | 1101₂ | 1011₂ | 1110₂ | O valor de 1101 é 8 + 4 + 1 = 13.
+Um conversor encontra os restos 0, 1, 1 e 1 nessa ordem. Qual texto deve retornar? | 1110₂ | 0111₂ | 1101₂ | O primeiro resto é o bit de menor peso e aparece por último.
+Qual é a primeira decomposição ao converter 21 para binário? | 21 = 2·10 + 1 | 21 = 2·11 − 1 | 21 = 2·9 + 3 | O resto da divisão por dois deve ser 0 ou 1.
+
+2 | Hexadecimal e grupos de quatro bits | Quatro bits representam dezesseis valores, de 0 a 15. Um dígito hexadecimal guarda exatamente um desses valores. | 2⁴ = 16 | Agrupar bits da esquerda e completar com zeros à direita.
+Uma etiqueta usa A para marcar dez caixas. Quanto vale F nesse sistema? | 15 | 16 | 14 | As letras A a F correspondem aos valores dez a quinze.
+Um byte tem o padrão 0010 1101. Qual valor hexadecimal abrevia o padrão? | 2D | D2 | 2B | 0010 é 2 e 1101 é 13, escrito D.
+Escreva 10110₂ em grupos de quatro bits sem mudar o valor. | 0001 0110 | 1011 0000 | 0101 1000 | Acrescentar zeros à esquerda preserva os pesos ocupados.
+
+3 | Bits, combinações e limites sem sinal | Cada bit tem duas escolhas independentes. Com n bits existem 2ⁿ padrões; se todos representam inteiros sem sinal, os valores vão de zero a 2ⁿ − 1. | 0 ≤ x ≤ 2ⁿ − 1 | Confundir a quantidade de padrões com o maior valor.
+Um cofre didático usa três alavancas com duas posições. Quantos ajustes tem? | 8 | 6 | 7 | Cada alavanca dobra o total, de modo que 2·2·2 = 8.
+Um sensor envia números inteiros sem sinal em quatro bits. Qual é o maior valor? | 15 | 16 | 14 | Os dezesseis padrões começam em zero e terminam em quinze.
+Qual é o menor número de bits que permite marcar dez estados diferentes? | 4 | 3 | 10 | Três bits dão oito estados; quatro dão dezesseis.
+
+3 | Inteiros com sinal e complemento de dois | Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos. | −2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1 | Inverter só o primeiro bit para trocar o sinal.
+Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? | −1 | −7 | 15 | Os pesos somam −8 + 4 + 2 + 1 = −1.
+Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? | 11111011 | 10000101 | 00000101 | 256 − 5 = 251, cujo binário de oito bits é 11111011.
+Qual é o menor valor em quatro bits com complemento de dois? | −8 | −7 | −15 | O padrão 1000 tem apenas o peso negativo igual a −8.
+
+3 | Frações binárias e precisão de máquina | Depois da vírgula em binário, os pesos são 1/2, 1/4, 1/8 e assim por diante. Nem toda fração admite escrita finita nessa base. | 0,101₂ = 1/2 + 1/8 | Supor que qualquer decimal finito também termina em base dois.
+Uma receita usa 5/8 de xícara. Qual é essa quantidade em binário? | 0,101₂ | 0,011₂ | 0,110₂ | Somar 1/2 e 1/8 dá exatamente 5/8.
+Qual valor decimal termina em binário e pode ser guardado exatamente com bits fracionários suficientes? | 0,25 | 0,10 | 0,20 | 0,25 = 1/4. Os denominadores de 1/10 e 1/5 têm fator 5.
+Qual é a função do expoente na notação binária de ponto flutuante? | Mudar a escala do valor. | Guardar o sinal sozinho. | Contar o número de dígitos decimais. | Multiplicar por uma potência de dois desloca a posição da vírgula binária.
+
+4 | Prova direta e paridade | A prova direta parte da hipótese, reescreve os objetos com a definição e chega à conclusão sem depender de testes isolados. | n par ⇔ n = 2k, k ∈ ℤ | Testar três exemplos e apresentar isso como prova universal.
+Uma feira junta duas quantidades pares de bilhetes. Qual expressão prova que o total é par? | 2a + 2b = 2(a + b). | 2a + 2b = a + b. | Basta testar 4 + 6. | A soma a + b é inteira, então o resultado é um múltiplo de dois.
+Um dev quer provar que o dobro de qualquer contador inteiro é par. Qual certificado basta? | O dobro é 2n com n inteiro. | A tela exibiu 4 e 6 em dois testes. | O contador nunca vale zero. | A própria expressão coincide com a definição de número par.
+Como representar um inteiro ímpar qualquer? | 2k + 1, com k inteiro. | 2k, com k inteiro. | Somente 3 e 5. | Todo inteiro ímpar deixa resto um na divisão por dois.
+
+4 | Prova por contraposição | A contraposição demonstra ¬q ⇒ ¬p para justificar p ⇒ q. Ela é útil quando a negação da conclusão tem uma descrição mais fácil. | p ⇒ q equivale a ¬q ⇒ ¬p | Confundir contrapositiva com recíproca.
+Se um lote fecha em pares, seu total é par. Qual afirmação equivalente ajuda a auditar um total ímpar? | Se o total é ímpar, o lote não fecha em pares. | Se o total é par, o lote sempre já foi embalado. | Se o lote não fecha em pares, o total é par. | Um total ímpar é a negação da conclusão, então nega a hipótese.
+Um sistema define: se concluiu a importação, há recibo. Qual frase é sua contrapositiva? | Sem recibo, a importação não foi concluída. | Com recibo, foi a única importação possível. | Sem importação concluída, há recibo. | A equivalência troca conclusão e hipótese e nega ambas.
+Para provar que n² par implica n par, qual ponto de partida convém? | Suponha n ímpar e mostre que n² é ímpar. | Suponha n par e mostre que n² é par. | Teste apenas n = 2. | Partir do n ímpar e concluir n² ímpar prova a contrapositiva correta.
+
+4 | Contradição e prova de impossibilidade | Numa prova por contradição, admita temporariamente a negação do que quer demonstrar. Uma consequência incompatível com as hipóteses elimina essa suposição. | p e ¬p não podem valer juntos | Declarar “é impossível” sem mostrar a incompatibilidade.
+Sete pessoas precisam formar duplas completas, sem repetição. Qual argumento demonstra a impossibilidade? | Se houvesse k duplas, 7 = 2k, o que é impossível para k inteiro. | Basta dizer que sete é uma quantidade pequena. | Basta tentar duas organizações diferentes. | Toda coleção de duplas cobre um número par de pessoas.
+Dois registros distintos receberam o mesmo identificador em um sistema que exige unicidade. O que isso permite concluir? | O estado observado contradiz a regra de unicidade. | Os identificadores precisam ser positivos. | O estado confirma a unicidade. | A regra proíbe exatamente a coincidência observada entre registros diferentes.
+Qual é a suposição inicial ao provar por contradição que não existe solução inteira para 2x = 5? | Existe um inteiro x que satisfaz 2x = 5. | x = 5 é a única solução real. | x é obrigatoriamente positivo. | Supor existência permite chegar à afirmação impossível de que cinco é par.
+
+5 | Indução: a primeira peça do dominó | A indução precisa de um caso inicial e de uma transição que alcance o próximo caso. A hipótese de indução vale apenas para o caso que se assumiu na transição. | P(n₀), P(k) ⇒ P(k+1) | Provar a transição sem verificar se a partida já funciona.
+Uma brincadeira acende todas as lâmpadas em fila se a primeira acender e cada acesa ativar a próxima. O que inicia a cadeia? | Acender a primeira lâmpada. | Acender apenas a última. | Demonstrar só que uma lâmpada pode acender outra. | Sem uma primeira lâmpada acesa, a regra de transição não tem ponto de partida.
+Um laço processa listas com pelo menos um elemento. Qual caso corresponde à base natural de uma prova por comprimento? | Uma lista com um elemento. | Uma lista de tamanho arbitrariamente grande. | Somente uma lista vazia, fora do domínio informado. | O menor comprimento coberto pela afirmação é um.
+Na transição P(k) ⇒ P(k+1), o que se admite provisoriamente? | P(k). | P(k+1). | Que toda a prova já terminou. | A hipótese P(k) é a ponte usada para demonstrar o caso seguinte.
+
+5 | Indução aplicada a somas | Para estender uma fórmula de soma, separe o termo que acabou de entrar e substitua a soma anterior pela hipótese. | 1 + ⋯ + n = n(n+1)/2 | Acrescentar o termo errado na passagem de k para k+1.
+Caixas são empilhadas em 5 linhas, com 1 caixa na primeira e 5 na quinta. Quantas caixas há? | 15 | 10 | 25 | Somando 1 + 2 + 3 + 4 + 5, ou usando 5·6/2, o total é 15.
+Um laço soma os índices de 1 a k; na iteração seguinte entra qual valor? | k + 1 | k | 2k + 1 | O limite superior aumenta exatamente em uma unidade.
+Se S(k) = k(k+1)/2, qual fatoração aparece em S(k) + k + 1? | (k+1)(k+2)/2 | k(k+2)/2 | (k+1)²/2 | Colocando k + 1 em evidência, resta k/2 + 1.
+
+5 | Indução forte e casos que saltam | Na indução forte, a transição pode usar vários casos anteriores. Se a transição salta posições, as bases precisam cobrir todas as cadeias que se quer atingir. | P(n₀), …, P(k) ⇒ P(k+1) | Somar dois à etapa e testar apenas uma paridade como base.
+Uma regra prova que, se uma faixa é atingível, a faixa duas posições à frente também é. Quais bases iniciam pares e ímpares? | Uma faixa par e uma faixa ímpar. | Duas faixas pares consecutivas na cadeia par. | Apenas a última faixa. | Saltos de dois mantêm a paridade, então são necessárias partidas para as duas cadeias.
+Uma rotina de tamanhos n usa resultados de tamanhos n−1 e n−2. Quantos casos pequenos é natural estabelecer antes de recorrer? | Dois. | Um, sem condição adicional. | Nenhum, porque o computador evita casos pequenos. | A primeira aplicação da regra precisa consultar dois valores já definidos.
+Por que a indução forte ajuda a fatorar 18 sabendo que seus fatores são 2 e 9? | Ela permite usar a fatoração de 9, que é um caso menor. | Ela exige que se use somente o caso 17. | Ela dispensa todos os casos anteriores. | A hipótese forte cobre quaisquer tamanhos anteriores no domínio.
+
+6 | Recursão, caso-base e medida que diminui | Uma definição recursiva resolve casos simples diretamente e reduz os demais até esses casos. A medida de tamanho precisa diminuir. | f(n) chama f(n−1), com n ≥ 1 | Definir uma chamada recursiva que nunca chega à base.
+Uma pilha de fichas é contada retirando uma por vez. Qual é o caso-base? | A pilha vazia tem zero fichas. | A pilha sempre começa com uma ficha. | Retirar todas as fichas sem registrar o total. | Nenhuma nova contagem é necessária quando a pilha está vazia.
+Uma função chamada com n ≥ 1 chama f(n+1) e para apenas em zero. Qual é o problema? | Os argumentos se afastam do caso-base. | A função sempre chega a zero em duas chamadas. | O problema é usar números pares. | Cada chamada aumenta n, de modo que zero nunca é atingido.
+Para f(0)=0 e f(n)=2+f(n−1), qual é f(3)? | 6 | 4 | 8 | As três reduções acumulam 2 + 2 + 2 antes de usar f(0).
+
+6 | Fatorial, rastreamento e chamadas repetidas | O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno. | 0! = 1; n! = n·(n−1)! | Usar 0! = 0 e tornar todos os fatoriais iguais a zero.
+Quatro cartões diferentes serão enfileirados. Qual é 4!? | 24 | 16 | 10 | O produto 4·3·2·1 é 24.
+Na execução de fatorial(3), qual valor volta da base fatorial(0)? | 1 | 0 | 3 | O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.
+Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados? | Guardar o resultado já calculado para cada argumento. | Eliminar os casos-base. | Retornar o último valor para qualquer argumento. | Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.
+
+6 | Missão: da regra escrita ao algoritmo | Para confiar numa rotina, traduza o requisito, cubra a base, justifique a transição e procure casos que contrariem a regra. | especificar → reduzir → conferir | Tratar alguns testes que passaram como garantia para todas as entradas.
+Um placar deve dobrar o valor a cada rodada, começando em 1 na rodada 0. Qual valor se espera na rodada 3? | 8 | 6 | 16 | A cadeia é 1, 2, 4, 8; o índice zero é a base.
+Um filtro promete aceitar todos os arquivos pequenos. Qual teste refuta a promessa? | Um arquivo pequeno que o filtro rejeita. | Um arquivo grande que o filtro rejeita. | Um arquivo pequeno que o filtro aceita. | Só o primeiro caso satisfaz a hipótese e viola a conclusão prometida.
+Uma rotina recursiva de contagem de bytes aceita n ≥ 0. O que um argumento de correção precisa cobrir? | O valor para n = 0 e como cada redução preserva a soma. | Apenas a aparência do resultado no maior teste. | Somente que o programa compila. | A prova combina a base e o passo que leva a uma instância menor do mesmo problema.

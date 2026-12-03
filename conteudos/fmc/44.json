@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 44,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-44",
+      "titulo": "Permutações: coloque todos em ordem",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Permutações: coloque todos em ordem",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "P(n,n) = n!"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As opções são 4·3·2·1, que totalizam 24.",
+            "exemplo": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? Ordenar as cinco operações dá 5! = 120.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "10"
+              },
+              {
+                "id": "b",
+                "texto": "24"
+              },
+              {
+                "id": "c",
+                "texto": "16"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Ordenar as cinco operações dá 5! = 120.",
+            "exemplo": "Quantas ordens diferentes há para três cartões diferentes? Há três escolhas para a primeira posição, duas para a segunda e uma para a última.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "120"
+              },
+              {
+                "id": "b",
+                "texto": "25"
+              },
+              {
+                "id": "c",
+                "texto": "60"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Permutações: coloque todos em ordem",
+            "assunto": "Permutações: coloque todos em ordem",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "24 — As opções são 4·3·2·1, que totalizam 24."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas ordens diferentes há para três cartões diferentes?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Há três escolhas para a primeira posição, duas para a segunda e uma para a última.",
+            "exemplo": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? As opções são 4·3·2·1, que totalizam 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "9"
+              },
+              {
+                "id": "b",
+                "texto": "3"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? A resposta é “24”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As opções são 4·3·2·1, que totalizam 24.",
+            "exemplo": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? Ordenar as cinco operações dá 5! = 120.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Há três escolhas para a primeira posição, duas para a segunda e uma para a última."
+              },
+              {
+                "id": "b",
+                "texto": "As opções são 4·3·2·1, que totalizam 24."
+              },
+              {
+                "id": "c",
+                "texto": "Ordenar as cinco operações dá 5! = 120."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar nⁿ embora nenhum objeto possa aparecer duas vezes."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.",
+            "exemplo": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? As opções são 4·3·2·1, que totalizam 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "b",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              },
+              {
+                "id": "c",
+                "texto": "Usar nⁿ embora nenhum objeto possa aparecer duas vezes."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? A resposta é “120”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Ordenar as cinco operações dá 5! = 120.",
+            "exemplo": "Quantas ordens diferentes há para três cartões diferentes? Há três escolhas para a primeira posição, duas para a segunda e uma para a última.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Ordenar as cinco operações dá 5! = 120."
+              },
+              {
+                "id": "b",
+                "texto": "As opções são 4·3·2·1, que totalizam 24."
+              },
+              {
+                "id": "c",
+                "texto": "Há três escolhas para a primeira posição, duas para a segunda e uma para a última."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Ordenar as cinco operações dá 5! = 120."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quantas ordens diferentes há para três cartões diferentes? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Há três escolhas para a primeira posição, duas para a segunda e uma para a última.",
+            "exemplo": "Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? As opções são 4·3·2·1, que totalizam 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "As opções são 4·3·2·1, que totalizam 24."
+              },
+              {
+                "id": "b",
+                "texto": "Ordenar as cinco operações dá 5! = 120."
+              },
+              {
+                "id": "c",
+                "texto": "Há três escolhas para a primeira posição, duas para a segunda e uma para a última."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Permutações: coloque todos em ordem”?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha.",
+            "exemplo": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? Ordenar as cinco operações dá 5! = 120.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "n!/(m₁!·m₂!·…)"
+              },
+              {
+                "id": "b",
+                "texto": "P(n,n) = n!"
+              },
+              {
+                "id": "c",
+                "texto": "P(n,r) = n!/(n−r)!"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Há três escolhas para a primeira posição, duas para a segunda e uma para a última."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§5.3 e 5.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar nⁿ embora nenhum objeto possa aparecer duas vezes.",
+            "exemplo": "Quantas ordens diferentes há para três cartões diferentes? Há três escolhas para a primeira posição, duas para a segunda e uma para a última.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha."
+              },
+              {
+                "id": "b",
+                "texto": "Usar nⁿ embora nenhum objeto possa aparecer duas vezes."
+              },
+              {
+                "id": "c",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas ordenações de ABCDE começam por A?",
+            "assunto": "Permutações: coloque todos em ordem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A primeira posição está fixa; as quatro restantes podem ser permutadas de 4! formas.",
+            "exemplo": "Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? Ordenar as cinco operações dá 5! = 120.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "5."
+              },
+              {
+                "id": "b",
+                "texto": "24."
+              },
+              {
+                "id": "c",
+                "texto": "120."
+              }
+            ],
+            "gabarito": "b"
+          }
+        }
+      ]
+    }
+  ]
+}

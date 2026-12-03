@@ -1,0 +1,99 @@
+13 | Contar alternativas sem repetir | Some os tamanhos das opções quando cada resultado pertence a uma única opção. Antes de somar, confira se elas são disjuntas. | opções disjuntas: total = a + b | Somar grupos com membros em comum sem descontar duplicatas.
+Um cinema oferece três filmes nacionais e quatro estrangeiros, sem filmes nos dois grupos. Quantas escolhas de um filme há? | 7 | 12 | 3 | Cada filme está em uma única categoria, então somamos três e quatro.
+Um painel permite abrir um dos cinco arquivos de texto ou um dos dois áudios, em categorias exclusivas. Quantas escolhas existem? | 7 | 10 | 5 | A pessoa só abre um arquivo. As duas listas não se sobrepõem.
+Qual condição deve valer para somar dois grupos sem nenhum ajuste? | Nenhum resultado pertence aos dois. | Os grupos têm o mesmo tamanho. | Uma opção deve acontecer depois da outra. | Se houver interseção, a soma conta os itens repetidos mais de uma vez.
+
+13 | Princípio do produto e árvores de escolhas | Quando um resultado é formado em etapas e cada escolha inicial tem a mesma quantidade de continuações, multiplique os números de opções. | total = a·b | Somar as escolhas de cada etapa quando o resultado precisa de todas.
+Uma cafeteria oferece três bebidas e dois lanches. Quantos pares com uma bebida e um lanche podemos pedir? | 6 | 5 | 3 | Cada uma das três bebidas pode ser combinada com qualquer um dos dois lanches.
+Um formulário oferece quatro temas e três tamanhos de fonte, sem combinações proibidas. Quantas configurações aceita? | 12 | 7 | 4 | Um tema e um tamanho compõem a configuração. Para cada tema existem três opções.
+Se os caminhos A e B têm respectivamente três e cinco continuações, como contar todas as folhas? | Somar 3 + 5. | Multiplicar 3·5. | Dobrar a maior quantidade, 2·5. | A quantidade de continuações depende do caminho inicial; somamos os tamanhos dos ramos.
+
+13 | Senhas didáticas, repetição e espaços de escolha | Para contar códigos, descreva as opções de cada posição e quando podem se repetir. Posições diferentes tornam códigos diferentes. | com repetição: a^n para n posições de a símbolos | Usar o mesmo número de opções em todas as posições quando a repetição está proibida.
+Uma brincadeira pede três carimbos em sequência, cada um escolhido entre sol e lua, e permite repetir. Quantas sequências há? | 8 | 6 | 3 | Cada posição oferece duas escolhas, então 2·2·2 = 8.
+Um código tem duas letras distintas escolhidas entre A, B e C. Quantos códigos há? | 6 | 9 | 3 | Há três opções para a primeira posição e duas para a segunda.
+Os números 012 e 120 contam como o mesmo código de três dígitos? | Não, os símbolos aparecem em posições diferentes. | Sim, porque contêm os mesmos dígitos. | Sim, porque ambos têm comprimento três. | O código registra uma sequência, e a ordem faz parte do resultado.
+
+14 | Permutações: coloque todos em ordem | Uma permutação ordena todos os objetos distintos de uma coleção. Para preencher as posições sem repetição, o número de opções cai a cada escolha. | P(n,n) = n! | Usar nⁿ embora nenhum objeto possa aparecer duas vezes.
+Quatro equipes diferentes farão uma apresentação cada. Em quantas ordens elas podem se apresentar? | 24 | 16 | 10 | As opções são 4·3·2·1, que totalizam 24.
+Um teste muda a ordem de cinco operações distintas sem repetir nenhuma. Quantas ordens completas existem? | 120 | 25 | 60 | Ordenar as cinco operações dá 5! = 120.
+Quantas ordens diferentes há para três cartões diferentes? | 6 | 9 | 3 | Há três escolhas para a primeira posição, duas para a segunda e uma para a última.
+
+14 | Arranjos: escolher e ordenar só algumas posições | Um arranjo de r objetos de um conjunto de n seleciona r distintos e registra a ordem. O produto para assim que todas as posições foram preenchidas. | P(n,r) = n!/(n−r)! | Tratar primeiro e segundo lugares como um grupo sem ordem.
+Cinco pessoas disputam ouro, prata e bronze. Quantos pódios diferentes existem? | 60 | 10 | 120 | Há 5·4·3 atribuições aos três lugares distintos.
+Um painel coloca dois alertas distintos, em cima e embaixo, escolhidos entre seis. Quantos layouts há? | 30 | 15 | 36 | A posição de cima tem seis opções e a de baixo tem cinco.
+Qual produto dá o número de pares ordenados de pessoas diferentes escolhidas entre quatro? | 4·3 | 4·4 | 4·3·2·1 | Preenchemos somente duas posições, sem repetir a pessoa.
+
+14 | Permutações com objetos indistinguíveis | Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual. | n!/(m₁!·m₂!·…) | Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.
+Quantas sequências distintas podem ser feitas com três adesivos A, A, B? | 3 | 6 | 2 | As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.
+Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? | 6 | 24 | 12 | Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.
+Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes? | Dividir 4! por 3!. | Dividir 4! por 4!. | Multiplicar 4! por 3!. | As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.
+
+15 | Combinações: montar grupos sem ordem | Uma combinação seleciona r objetos distintos de n sem registrar a ordem. Cada grupo foi contado r! vezes se começarmos por uma lista de arranjos. | C(n,r) = P(n,r)/r! | Contar o grupo em todas as ordens como se fossem grupos diferentes.
+Uma oficina escolhe duas pessoas entre cinco para representar o grupo, sem funções diferentes. Quantas duplas há? | 10 | 20 | 25 | Vinte listas ordenadas contam cada dupla duas vezes, então 20/2 = 10.
+Um teste escolhe três servidores entre seis para receber a mesma configuração. Quantos conjuntos pode escolher? | 20 | 120 | 18 | Seis escolhas, depois cinco e quatro, dão 120 ordens; dividir por 3! dá vinte conjuntos.
+Quantas duplas se formam escolhendo dois ingredientes de quatro, sem ordem? | 6 | 12 | 16 | O produto 4·3 conta cada dupla duas vezes.
+
+15 | Complemento e simetria das combinações | Escolher quem entra determina quem ficou de fora. Por isso, selecionar r itens ou selecionar os n−r rejeitados produz a mesma contagem. | C(n,r) = C(n,n−r) | Supor que a igualdade se mantém para arranjos ordenados.
+Um time convoca oito de dez pessoas. Qual escolha equivalente pode simplificar a contagem? | Escolher as duas que não serão convocadas. | Escolher uma ordem para as oito convocadas. | Escolher quaisquer dez pessoas novamente. | Cada convocação determina uma única dupla de fora e vice-versa.
+De oito arquivos, o sistema vai manter seis. Quantos conjuntos podem ser mantidos? | 28 | 48 | 56 | Excluir dois ou manter seis é a mesma decisão; C(8,2) = 8·7/2 = 28.
+Qual é C(7,0), o número de maneiras de escolher nenhum item? | 1 | 0 | 7 | Existe exatamente um subconjunto vazio.
+
+15 | Pascal: contar incluindo ou excluindo | Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r. | C(n,r) = C(n−1,r−1) + C(n−1,r) | Contar o elemento fixo como possível nas duas categorias.
+Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? | 6 | 4 | 10 | Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.
+Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? | C(4,1) + C(4,2) | C(5,1) + C(5,2) | C(4,2) + C(4,2) | Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.
+Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo? | C(5,3) | C(5,2) | C(6,3) | Os três itens ainda precisam ser escolhidos entre os cinco restantes.
+
+15 | Binômio e quantos caminhos dão o mesmo termo | Em (x+y)ⁿ, cada fator oferece x ou y. O coeficiente de x^(n−r)y^r conta em quais r fatores escolhemos y. | coeficiente = C(n,r) | Escolher r acontecimentos sem olhar quais fatores tiveram y.
+Três jogadas independentes podem dar cara ou coroa. Quantas sequências têm exatamente uma cara? | 3 | 6 | 1 | Basta escolher a posição da única cara entre as três jogadas.
+Um simulador alterna ligar ou desligar em quatro passos. Quantas sequências ligam exatamente duas vezes? | 6 | 8 | 12 | Escolhemos duas das quatro posições, sem ordenar separadamente o conjunto de posições.
+Qual é o coeficiente de x²y² em (x+y)⁴? | 6 | 4 | 2 | Duas das quatro escolhas devem ser y, então C(4,2) = 6.
+
+16 | Restrições: conte o que sobra depois do veto | Quando os resultados proibidos são mais fáceis de contar, subtraia-os de um total que inclua todos os casos. | válidos = total − proibidos | Subtrair resultados proibidos que não pertenciam ao total inicial.
+Dez convites numerados de um a dez incluem três já cancelados. Quantos convites válidos restam? | 7 | 10 | 13 | O total já conta os três cancelados, então basta retirá-los.
+Um código binário de três posições não pode ser só zero. Quantos códigos válidos há? | 7 | 6 | 8 | Dos oito códigos binários possíveis, apenas 000 é excluído.
+Quantas sequências de três faces de moeda têm pelo menos uma cara? | 7 | 3 | 8 | Há oito sequências ao todo e só uma sem cara.
+
+16 | Inclusão-exclusão com dois grupos | Ao somar dois grupos, a interseção aparece duas vezes. Subtraia os itens em comum uma vez para contar cada resultado uma única vez. | card(A∪B) = card(A) + card(B) − card(A∩B) | Subtrair a interseção duas vezes e perder quem pertence aos dois grupos.
+Um clube tem 18 pessoas no coral, 12 no teatro e 5 em ambos. Quantas estão em pelo menos um grupo? | 25 | 30 | 20 | A soma 30 conta duas vezes as cinco pessoas da interseção; 30 − 5 = 25.
+Um sistema registra 28 contas com alerta A, 17 com alerta B e 9 com os dois. Quantas contas distintas dispararam pelo menos um alerta? | 36 | 45 | 27 | Subtraímos as nove contas duplicadas da soma 45.
+Se A e B são disjuntos e têm 7 e 9 itens, qual é a quantidade na união? | 16 | 9 | 2 | A interseção é vazia e nada precisa ser descontado da soma.
+
+16 | Três grupos e a interseção que volta | Com três grupos, some os individuais, subtraia as interseções aos pares e devolva a interseção tripla uma vez. | A+B+C − AB−AC−BC + ABC | Esquecer de recolocar os itens presentes nos três grupos.
+Três oficinas têm 10 inscritos cada. Cada interseção de duas tem 4 pessoas, incluindo 2 presentes nas três. Quantas pessoas distintas participaram? | 20 | 18 | 22 | São 30 − 12 + 2 = 20. Os dois inscritos nos três grupos voltam uma vez.
+Uma conta dispara três alertas. Qual é a contribuição dessa conta antes de somar a interseção tripla? | 0 | 1 | 3 | Ela aparece três vezes nos grupos individuais e é retirada três vezes nas interseções aos pares.
+Se três grupos são mutuamente disjuntos e cada um tem quatro itens, qual é a união? | 12 | 4 | 8 | As interseções estão vazias e os três grupos podem ser somados diretamente.
+
+16 | Princípio das gavetas: repetições inevitáveis | Se mais de k objetos ocupam k caixas, alguma caixa contém pelo menos dois. Em geral, alguma caixa contém pelo menos o teto da média. | máximo ≥ ⌈n/k⌉ | Afirmar que todas as caixas precisam atingir esse limite.
+Treze pessoas nasceram em meses entre janeiro e dezembro. O que se pode garantir? | Pelo menos duas nasceram no mesmo mês. | Todas nasceram no mesmo mês. | Algum mês tem três aniversários. | Há treze pessoas e apenas doze meses, de modo que algum mês se repete.
+Um hash simples distribui 17 chaves em oito baldes. Qual ocupação é garantida em algum balde? | Pelo menos três chaves. | Pelo menos duas chaves em todos os baldes. | Exatamente oito chaves em um balde. | Se todos os baldes tivessem no máximo duas chaves, caberiam apenas 16.
+Distribuir 12 bilhetes em seis envelopes garante que algum envelope tenha pelo menos quantos bilhetes? | 2 | 3 | 6 | O teto de 12/6 é dois. Há uma distribuição perfeitamente equilibrada com dois em cada envelope.
+
+17 | Recorrências: do cenário para a regra | Uma recorrência descreve um valor usando valores anteriores. O modelo precisa dizer de onde a contagem começa e o que muda a cada etapa. | aₙ em função de valores anteriores | Escrever uma regra sem dar um ponto de partida.
+Uma caixa começa com três peças e recebe mais duas a cada dia. Se a₀ é a quantidade inicial, qual regra vale? | a₀=3 e aₙ=aₙ₋₁+2. | a₀=2 e aₙ=aₙ₋₁+3. | aₙ=2aₙ₋₁, sem caso inicial. | O estado inicial guarda três peças; o acréscimo diário é dois.
+Um log começa vazio e guarda cinco linhas a cada sincronização. Quantas linhas terá após quatro sincronizações? | 20 | 25 | 9 | Começar em zero e somar cinco quatro vezes produz vinte.
+Duas sequências usam aₙ=2aₙ₋₁, mas começam em 1 e 3. Por que os termos diferem? | Os valores iniciais são diferentes. | A regra sempre produz o mesmo resultado depois do primeiro termo. | Só importa o expoente n. | A regra determina como avançar, mas o valor inicial define a sequência particular.
+
+17 | Recorrências de dois passos e condições iniciais | Se uma regra depende de dois termos anteriores, em geral são necessários dois valores iniciais. Calcule os termos novos na ordem. | aₙ=aₙ₋₁+aₙ₋₂, n ≥ 2 | Tentar aplicar a regra sem o segundo valor inicial.
+Uma sequência de placas tem os tamanhos iniciais 1 e 2. Cada tamanho seguinte soma os dois últimos. Qual é o próximo? | 3 | 2 | 4 | O próximo tamanho é 2 + 1 = 3.
+Um buffer de contagem segue a₀=1, a₁=2 e aₙ=aₙ₋₁+aₙ₋₂. Quanto vale a₄? | 8 | 5 | 13 | A cadeia de índices 0 a 4 é 1, 2, 3, 5, 8.
+Se a₀=2 e a₁=4 na mesma regra, qual é a₂? | 6 | 4 | 8 | O termo de índice dois soma os termos de índices um e zero.
+
+17 | Última decisão e construção de recorrências | Separe as soluções pela última decisão. Cada caso deve cobrir soluções diferentes e corresponder a um problema menor que sabemos contar. | total = soma dos casos de última decisão | Somar casos que podem descrever a mesma solução.
+Uma calçada de comprimento 5 usa peças de comprimento 1 ou 2. Qual decomposição dá a contagem a₅? | a₄ + a₃ | a₄ · a₃ | a₅ + a₄ | A peça final deixa um prefixo de comprimento quatro ou três.
+Uma cadeia binária não pode conter dois 1 consecutivos. Se termina em 1 e tem pelo menos dois bits, qual é o penúltimo bit? | 0 | 1 | Pode ser qualquer um. | O único padrão proibido é 11. O penúltimo 0 evita a proibição.
+Na contagem de maneiras de preencher um espaço de comprimento zero, por que usamos a₀=1? | Há uma única montagem vazia. | Existe uma peça visível de comprimento zero. | Todo caso vazio deve ter zero soluções. | A construção sem peças é uma possibilidade bem definida e serve como caso inicial.
+
+18 | Expandir uma recorrência simples | Ao repetir a substituição, reconheça quantas vezes a mesma operação foi aplicada. Uma hipótese de fórmula fechada deve respeitar a base e a recorrência. | aₙ=a₀+nd quando aₙ=aₙ₋₁+d | Errar em uma unidade no número de aplicações.
+Uma meta de caminhada começa em 4 km e cresce 3 km por semana. Se a semana inicial é a zero, qual a meta da semana cinco? | 19 km | 15 km | 16 km | Houve cinco aumentos de três, então 4 + 5·3 = 19.
+Uma cache começa com 2 entradas e dobra a cada iteração. Quantas entradas há após três iterações? | 16 | 8 | 12 | Multiplicamos o valor inicial por 2³, obtendo 2·8.
+Qual fórmula fecha a regra a₀=5 e aₙ=aₙ₋₁+2? | aₙ=5+2n | aₙ=2+5n | aₙ=5·2ⁿ | A fórmula usa 5 na base e aumenta sempre duas unidades.
+
+18 | Testar fórmulas candidatas para uma recorrência | Uma fórmula candidata precisa satisfazer todos os valores iniciais e a regra de transição. Conferir os dois itens é mais forte que acertar alguns termos. | bases + substituição na regra | Aceitar uma fórmula só porque reproduz os dois primeiros termos.
+Uma sequência começa em a₀=1 e a₁=3 e segue aₙ=3aₙ₋₁−2aₙ₋₂. Qual é a₂? | 7 | 5 | 9 | Substituir dá 3·3 − 2·1 = 7.
+Para a recorrência a₀=1, a₁=3, aₙ=3aₙ₋₁−2aₙ₋₂, qual candidata funciona? | aₙ=2·2ⁿ−1 | aₙ=2n+1 | aₙ=3ⁿ | A primeira candidata passa nas bases, e substituir os termos anteriores reconstitui a mesma expressão.
+Uma fórmula acerta a₀ e a₁ mas não respeita a regra em n=2. O que conclui? | Ela não descreve a sequência. | Ela é válida por acertar as bases. | Ela só falha se a₀ for zero. | Um único termo incompatível refuta a proposta de fórmula para todos os índices.
+
+18 | Missão final: escolher a ferramenta de contagem | Leia o problema antes de calcular. Verifique se a ordem importa, se há sobreposição e se o resultado depende de estados anteriores. | ordem, restrição, sobreposição, recorrência | Usar fatorial para qualquer problema que mencione escolhas.
+Uma equipe seleciona três voluntários de sete sem distribuir funções. Qual é a contagem? | 35 | 210 | 21 | É uma combinação: as 210 listas ordenadas representam 35 grupos de 3, seis vezes cada.
+Um teste tem 12 casos de interface e 9 de rede; 4 aparecem nas duas listas. Quantos casos distintos existem? | 17 | 21 | 13 | Usando inclusão-exclusão, 12 + 9 − 4 = 17.
+Uma rotina percorre caminhos onde o último movimento pode avançar uma ou duas posições. Qual descrição modela a contagem pelo tamanho do caminho? | Uma recorrência que soma as contagens dos dois tamanhos anteriores. | Um fatorial de todos os movimentos possíveis. | Uma combinação de dois caminhos sem olhar o tamanho. | A última decisão particiona as soluções em dois problemas menores, de tamanhos n−1 e n−2.

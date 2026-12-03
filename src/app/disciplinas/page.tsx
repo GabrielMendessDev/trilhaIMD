@@ -12,7 +12,7 @@ import {
 	getPublishedPoints,
 	getTrailStatus,
 } from "~/server/learning";
-import { trails } from "../aprender/trails";
+import { trails, trailUnit } from "../aprender/trails";
 export const metadata = { title: "Disciplinas" };
 export default async function DisciplinasPage() {
 	const user = (await auth())?.user;
@@ -40,6 +40,14 @@ export default async function DisciplinasPage() {
 							progress,
 							t.id,
 						);
+						const units =
+							t.id === "fmc"
+								? new Set(
+										published.map((point) =>
+											trailUnit(t.id, point.number, published.length),
+										),
+									).size
+								: Number(published.length > 0);
 						return (
 							<Link
 								className="course-row"
@@ -55,7 +63,9 @@ export default async function DisciplinasPage() {
 									<p>{t.description}</p>
 									<div className="course-meta">
 										<span>
-											{published.length ? "1 unidade" : "Em preparação"}
+											{units > 0
+												? `${units} ${units === 1 ? "unidade" : "unidades"}`
+												: "Em preparação"}
 										</span>
 										<span>{published.length} lições publicadas</span>
 									</div>

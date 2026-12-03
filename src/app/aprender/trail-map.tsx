@@ -27,7 +27,7 @@ function drawRoute(
 			case "curve":
 				return `${path} C ${positions[index - 1]} ${y - 60 / positions.length}, ${x} ${y - 40 / positions.length}, ${x} ${y}`;
 			case "circuit":
-				return `${path} V ${y - 5} H ${x} V ${y}`;
+				return `${path} V ${y - 50 / positions.length} H ${x} V ${y}`;
 			default:
 				return `${path} L ${x} ${y}`;
 		}
@@ -91,7 +91,11 @@ export function TrailMap({
 			<ol aria-label={`Etapas de ${trail.name}`} className={styles.checkpoints}>
 				{trail.positions.map((position, index) => {
 					const number = index + 1;
-					const challenge = stageChallenge(number, trail.id);
+					const challenge = stageChallenge(
+						number,
+						trail.id,
+						publishedStages.length,
+					);
 					const active = selected === number;
 					const published = publishedStages.find(
 						(point) => point.number === number,

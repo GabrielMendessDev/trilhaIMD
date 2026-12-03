@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 25,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-25",
+      "titulo": "MMC: quando dois ritmos coincidem",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "MMC: quando dois ritmos coincidem",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "mmc(a,b) = ab/mdc(a,b), para a,b positivos"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.",
+            "exemplo": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "30 minutos."
+              },
+              {
+                "id": "b",
+                "texto": "216 minutos."
+              },
+              {
+                "id": "c",
+                "texto": "36 minutos."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.",
+            "exemplo": "Qual é o MMC de 7 e 9? Os dois números são coprimos; seu MMC é o produto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "96 horas."
+              },
+              {
+                "id": "b",
+                "texto": "24 horas."
+              },
+              {
+                "id": "c",
+                "texto": "20 horas."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · MMC: quando dois ritmos coincidem",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "36 minutos. — Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o MMC de 7 e 9?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os dois números são coprimos; seu MMC é o produto.",
+            "exemplo": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "63"
+              },
+              {
+                "id": "b",
+                "texto": "16"
+              },
+              {
+                "id": "c",
+                "texto": "9"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? A resposta é “36 minutos.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.",
+            "exemplo": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24."
+              },
+              {
+                "id": "b",
+                "texto": "Os dois números são coprimos; seu MMC é o produto."
+              },
+              {
+                "id": "c",
+                "texto": "Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar o produto como mínimo mesmo quando há um fator comum."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.",
+            "exemplo": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usar o produto como mínimo mesmo quando há um fator comum."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? A resposta é “24 horas.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.",
+            "exemplo": "Qual é o MMC de 7 e 9? Os dois números são coprimos; seu MMC é o produto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os dois números são coprimos; seu MMC é o produto."
+              },
+              {
+                "id": "b",
+                "texto": "Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24."
+              },
+              {
+                "id": "c",
+                "texto": "Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual é o MMC de 7 e 9? A resposta é “63”. Qual justificativa usa os dados desse caso?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os dois números são coprimos; seu MMC é o produto.",
+            "exemplo": "Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os dois números são coprimos; seu MMC é o produto."
+              },
+              {
+                "id": "b",
+                "texto": "Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior."
+              },
+              {
+                "id": "c",
+                "texto": "Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “MMC: quando dois ritmos coincidem”?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos.",
+            "exemplo": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "mdc(a,b) = mdc(b,a mod b)"
+              },
+              {
+                "id": "b",
+                "texto": "mdc(a,b) = ax + by"
+              },
+              {
+                "id": "c",
+                "texto": "mmc(a,b) = ab/mdc(a,b), para a,b positivos"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Os dois números são coprimos; seu MMC é o produto."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.5–3.6. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar o produto como mínimo mesmo quando há um fator comum.",
+            "exemplo": "Qual é o MMC de 7 e 9? Os dois números são coprimos; seu MMC é o produto.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos."
+              },
+              {
+                "id": "c",
+                "texto": "Usar o produto como mínimo mesmo quando há um fator comum."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Se mdc(a,b)=4 e ab=240, quanto vale mmc(a,b), para a,b positivos?",
+            "assunto": "MMC: quando dois ritmos coincidem",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Pela identidade, o MMC é 240/4=60.",
+            "exemplo": "Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "960."
+              },
+              {
+                "id": "b",
+                "texto": "244."
+              },
+              {
+                "id": "c",
+                "texto": "60."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

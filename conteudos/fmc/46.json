@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 46,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-46",
+      "titulo": "Permutações com objetos indistinguíveis",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Permutações com objetos indistinguíveis",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "n!/(m₁!·m₂!·…)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.",
+            "exemplo": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "6"
+              },
+              {
+                "id": "b",
+                "texto": "2"
+              },
+              {
+                "id": "c",
+                "texto": "3"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.",
+            "exemplo": "Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes? As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "12"
+              },
+              {
+                "id": "b",
+                "texto": "6"
+              },
+              {
+                "id": "c",
+                "texto": "24"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Permutações com objetos indistinguíveis",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "3 — As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.",
+            "exemplo": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B? As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dividir 4! por 3!."
+              },
+              {
+                "id": "b",
+                "texto": "Dividir 4! por 4!."
+              },
+              {
+                "id": "c",
+                "texto": "Multiplicar 4! por 3!."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quantas sequências distintas podem ser feitas com três adesivos A, A, B? A resposta é “3”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.",
+            "exemplo": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dividimos 4! por 2! para as cópias de X e por 2! para as de Y."
+              },
+              {
+                "id": "b",
+                "texto": "As três cópias de P foram contadas em 3! ordens internas para cada sequência visível."
+              },
+              {
+                "id": "c",
+                "texto": "As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.",
+            "exemplo": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B? As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.",
+            "exemplo": "Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes? As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "As três cópias de P foram contadas em 3! ordens internas para cada sequência visível."
+              },
+              {
+                "id": "b",
+                "texto": "Dividimos 4! por 2! para as cópias de X e por 2! para as de Y."
+              },
+              {
+                "id": "c",
+                "texto": "As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Dividimos 4! por 2! para as cópias de X e por 2! para as de Y."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes? A resposta é “Dividir 4! por 3!.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.",
+            "exemplo": "Quantas sequências distintas podem ser feitas com três adesivos A, A, B? As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "As três cópias de P foram contadas em 3! ordens internas para cada sequência visível."
+              },
+              {
+                "id": "b",
+                "texto": "As sequências AAB, ABA e BAA são as três possíveis; os dois A não se distinguem."
+              },
+              {
+                "id": "c",
+                "texto": "Dividimos 4! por 2! para as cópias de X e por 2! para as de Y."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Permutações com objetos indistinguíveis”?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual.",
+            "exemplo": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "P(n,n) = n!"
+              },
+              {
+                "id": "b",
+                "texto": "P(n,r) = n!/(n−r)!"
+              },
+              {
+                "id": "c",
+                "texto": "n!/(m₁!·m₂!·…)"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: As três cópias de P foram contadas em 3! ordens internas para cada sequência visível."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§5.3 e 5.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes.",
+            "exemplo": "Na contagem das sequências de P, P, P, Q, qual correção desconta as ordens equivalentes? As três cópias de P foram contadas em 3! ordens internas para cada sequência visível.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Quando alguns objetos têm o mesmo rótulo, trocar duas cópias iguais não cria uma nova sequência. Divida pelas ordens internas de cada grupo igual."
+              },
+              {
+                "id": "c",
+                "texto": "Tratar cópias com o mesmo rótulo como se sempre gerassem ordens diferentes."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quantas ordenações distintas possuem as letras de ARARA?",
+            "assunto": "Permutações com objetos indistinguíveis",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Divida 5! por 3! para os A e 2! para os R.",
+            "exemplo": "Um teste ordena os marcadores X, X, Y e Y. Quantas saídas textuais distintas aparecem? Dividimos 4! por 2! para as cópias de X e por 2! para as de Y.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "120."
+              },
+              {
+                "id": "b",
+                "texto": "20."
+              },
+              {
+                "id": "c",
+                "texto": "10."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

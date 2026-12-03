@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 34,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-34",
+      "titulo": "Potências modulares com quadraturas",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Potências modulares com quadraturas",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "a^(u+v) = a^u·a^v"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.",
+            "exemplo": "Para achar 7²⁰ módulo 5, qual resultado serve? 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "6"
+              },
+              {
+                "id": "c",
+                "texto": "2"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Para achar 7²⁰ módulo 5, qual resultado serve?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Para achar 7²⁰ módulo 5, qual resultado serve?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.",
+            "exemplo": "Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴? Os expoentes quatro e um somam cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "2"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Potências modulares com quadraturas",
+            "assunto": "Potências modulares com quadraturas",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "2 — Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os expoentes quatro e um somam cinco.",
+            "exemplo": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "a⁴ e a"
+              },
+              {
+                "id": "b",
+                "texto": "a⁴ e a²"
+              },
+              {
+                "id": "c",
+                "texto": "a⁴ e a⁴"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? A resposta é “2”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.",
+            "exemplo": "Para achar 7²⁰ módulo 5, qual resultado serve? 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1."
+              },
+              {
+                "id": "b",
+                "texto": "Os expoentes quatro e um somam cinco."
+              },
+              {
+                "id": "c",
+                "texto": "Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Dividir o expoente pelo módulo sem justificar o período."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.",
+            "exemplo": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Dividir o expoente pelo módulo sem justificar o período."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Para achar 7²⁰ módulo 5, qual resultado serve? A resposta é “1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.",
+            "exemplo": "Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴? Os expoentes quatro e um somam cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os expoentes quatro e um somam cinco."
+              },
+              {
+                "id": "b",
+                "texto": "7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1."
+              },
+              {
+                "id": "c",
+                "texto": "Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para achar 7²⁰ módulo 5, qual resultado serve?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴? A resposta é “a⁴ e a”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os expoentes quatro e um somam cinco.",
+            "exemplo": "Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os expoentes quatro e um somam cinco."
+              },
+              {
+                "id": "b",
+                "texto": "Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete."
+              },
+              {
+                "id": "c",
+                "texto": "7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Potências modulares com quadraturas”?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes.",
+            "exemplo": "Para achar 7²⁰ módulo 5, qual resultado serve? 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "(a + b) mod m = ((a mod m) + (b mod m)) mod m"
+              },
+              {
+                "id": "b",
+                "texto": "ab mod m = ((a mod m)(b mod m)) mod m"
+              },
+              {
+                "id": "c",
+                "texto": "a^(u+v) = a^u·a^v"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Os expoentes quatro e um somam cinco."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Dividir o expoente pelo módulo sem justificar o período.",
+            "exemplo": "Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴? Os expoentes quatro e um somam cinco.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes."
+              },
+              {
+                "id": "c",
+                "texto": "Dividir o expoente pelo módulo sem justificar o período."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual é o resto de 2¹⁰ por 7?",
+            "assunto": "Potências modulares com quadraturas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "2³≡1, então 2¹⁰=(2³)³·2≡2.",
+            "exemplo": "Para achar 7²⁰ módulo 5, qual resultado serve? 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4."
+              },
+              {
+                "id": "b",
+                "texto": "1."
+              },
+              {
+                "id": "c",
+                "texto": "2."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 49,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-49",
+      "titulo": "Pascal: contar incluindo ou excluindo",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Pascal: contar incluindo ou excluindo",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "C(n,r) = C(n−1,r−1) + C(n−1,r)"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.",
+            "exemplo": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "4"
+              },
+              {
+                "id": "b",
+                "texto": "10"
+              },
+              {
+                "id": "c",
+                "texto": "6"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.",
+            "exemplo": "Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo? Os três itens ainda precisam ser escolhidos entre os cinco restantes.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "C(4,2) + C(4,2)"
+              },
+              {
+                "id": "b",
+                "texto": "C(4,1) + C(4,2)"
+              },
+              {
+                "id": "c",
+                "texto": "C(5,1) + C(5,2)"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Pascal: contar incluindo ou excluindo",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "6 — Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os três itens ainda precisam ser escolhidos entre os cinco restantes.",
+            "exemplo": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "C(5,3)"
+              },
+              {
+                "id": "b",
+                "texto": "C(5,2)"
+              },
+              {
+                "id": "c",
+                "texto": "C(6,3)"
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? A resposta é “6”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.",
+            "exemplo": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro."
+              },
+              {
+                "id": "b",
+                "texto": "Os três itens ainda precisam ser escolhidos entre os cinco restantes."
+              },
+              {
+                "id": "c",
+                "texto": "Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Contar o elemento fixo como possível nas duas categorias."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.",
+            "exemplo": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Contar o elemento fixo como possível nas duas categorias."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? A resposta é “C(4,1) + C(4,2)”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.",
+            "exemplo": "Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo? Os três itens ainda precisam ser escolhidos entre os cinco restantes.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os três itens ainda precisam ser escolhidos entre os cinco restantes."
+              },
+              {
+                "id": "b",
+                "texto": "Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro."
+              },
+              {
+                "id": "c",
+                "texto": "Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo? A resposta é “C(5,3)”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os três itens ainda precisam ser escolhidos entre os cinco restantes.",
+            "exemplo": "Uma seleção de três entre cinco pessoas é separada de acordo com Bia participar. Quantos grupos incluem Bia? Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Os três itens ainda precisam ser escolhidos entre os cinco restantes."
+              },
+              {
+                "id": "b",
+                "texto": "Fixada Bia, escolhemos duas entre as outras quatro, o que dá seis."
+              },
+              {
+                "id": "c",
+                "texto": "Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Pascal: contar incluindo ou excluindo”?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r.",
+            "exemplo": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "C(n,r) = C(n,n−r)"
+              },
+              {
+                "id": "b",
+                "texto": "coeficiente = C(n,r)"
+              },
+              {
+                "id": "c",
+                "texto": "C(n,r) = C(n−1,r−1) + C(n−1,r)"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Os três itens ainda precisam ser escolhidos entre os cinco restantes."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§5.3–5.5. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Contar o elemento fixo como possível nas duas categorias.",
+            "exemplo": "Qual termo da soma C(6,3) = C(5,2) + C(5,3) corresponde aos grupos que excluem o item fixo? Os três itens ainda precisam ser escolhidos entre os cinco restantes.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "Separe os grupos pelo destino de um elemento fixo. Se ele entra, ainda faltam r−1 escolhas; se fica de fora, faltam r."
+              },
+              {
+                "id": "c",
+                "texto": "Contar o elemento fixo como possível nas duas categorias."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Em uma prova de Pascal, por que os casos “inclui o objeto fixado” e “não inclui” podem ser somados?",
+            "assunto": "Pascal: contar incluindo ou excluindo",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O princípio aditivo é válido porque nenhuma seleção pertence aos dois casos.",
+            "exemplo": "Para contar subconjuntos de tamanho dois em cinco arquivos, separe os que contêm o arquivo A. Qual soma funciona? Se A entra, resta escolher um dos quatro. Se não entra, escolhemos dois dos quatro.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Porque a ordem dos objetos passou a importar."
+              },
+              {
+                "id": "b",
+                "texto": "Porque têm sempre o mesmo tamanho."
+              },
+              {
+                "id": "c",
+                "texto": "São disjuntos e cobrem todas as seleções."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

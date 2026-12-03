@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { readFmcLessons } from "../scripts/autoria/fmc/trilha.mjs";
 import unit1 from "../scripts/autoria/fmc/unidade-1.mjs";
 import unit2 from "../scripts/autoria/fmc/unidade-2.mjs";
 import unit3 from "../scripts/autoria/fmc/unidade-3.mjs";
@@ -15,7 +16,8 @@ const lessons = [...unit1, ...unit2, ...unit3];
 const json = (p) =>
 	JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8"));
 const manifest = json("../conteudos/fmc/manifesto.json");
-const files = lessons.map((l) =>
+const expandedLessons = await readFmcLessons();
+const files = expandedLessons.map((l) =>
 	json(`../conteudos/fmc/${String(l.n).padStart(2, "0")}.json`),
 );
 const answer = (n, i) => lessons[n - 1].quiz[i - 1][1];
@@ -35,21 +37,26 @@ const powmod = (a, n, m) => {
 	for (let i = 0; i < n; i++) r = (r * a) % m;
 	return r;
 };
-test("FMC tem três unidades de seis módulos, 306 telas e 180 exercícios com fontes e comentários", () => {
+test("FMC tem três unidades de 20 pontos e cobre os casos cotidianos e de TI", () => {
+	assert.equal(manifest.versao, 2);
 	assert.deepEqual(
 		manifest.unidades.map((u) => [u.inicio, u.fim]),
 		[
-			[1, 6],
-			[7, 12],
-			[13, 18],
+			[1, 20],
+			[21, 40],
+			[41, 60],
 		],
 	);
 	assert.deepEqual(manifest.totais, {
-		passos: 18,
-		telas: 306,
-		questoes: 180,
-		exemplos: 18,
+		passos: 60,
+		telas: 1020,
+		questoes: 600,
+		exemplos: 60,
 	});
+	assert.equal(
+		new Set(files.map((file) => file.atividades[0].titulo)).size,
+		60,
+	);
 	for (const [i, file] of files.entries()) {
 		assert.equal(file.trilha, "fmc");
 		assert.equal(file.ponto, i + 1);
@@ -60,35 +67,89 @@ test("FMC tem três unidades de seis módulos, 306 telas e 180 exercícios com f
 			Array.from({ length: 17 }, (_, j) => j + 1),
 		);
 		assert.equal(entries.filter((e) => e.conteudo).length, 6);
+		const diagram = entries.find((e) => e.conteudo?.categoria === "diagrama");
+		assert.deepEqual(
+			diagram.conteudo.blocos[0].dados.linhas.map((row) => row.simbolo),
+			["No dia a dia", "Em TI"],
+		);
 		const example = entries.find((e) => e.questao?.tipo === "passo-a-passo");
 		assert.equal(example.questao.passos.length, 3);
 		const graded = entries.filter((e) => e.questao?.gabarito);
 		assert.equal(graded.length, 10);
+		const expectedAnswers = new Map(
+			expandedLessons[i].quiz.map(([prompt, correct]) => [prompt, correct]),
+		);
 		for (const [j, { questao: q }] of graded.entries()) {
 			assert.equal(new Set(q.alternativas.map((a) => a.texto)).size, 3);
 			assert.equal(
 				q.alternativas.find((a) => a.id === q.gabarito).texto,
-				lessons[i].quiz[j][1],
+				expectedAnswers.get(q.enunciado),
 			);
 			assert.ok(q.explicacao.trim().length > 0);
+			const context = expandedLessons[i].cases.find(
+				([scenario, , , , reasoning]) =>
+					q.exemplo === `${scenario} ${reasoning}`,
+			);
+			assert.ok(context);
+			assert.ok(!q.enunciado.includes(context[0]));
 			assert.equal(q.essencial, j === 9);
 		}
-		assert.ok(lessons[i].source.includes("Rosen"));
+		assert.ok(expandedLessons[i].source.includes("Rosen"));
 	}
-	assert.equal(trails.find((t) => t.id === "fmc").positions.length, 18);
+	assert.equal(trails.find((t) => t.id === "fmc").positions.length, 60);
 	for (const [point, unit] of [
 		[1, 1],
-		[6, 1],
-		[7, 2],
-		[12, 2],
-		[13, 3],
-		[18, 3],
+		[20, 1],
+		[21, 2],
+		[40, 2],
+		[41, 3],
+		[60, 3],
 	])
 		assert.equal(trailUnit("fmc", point), unit);
-	for (const point of [6, 12, 18])
+	for (const point of [20, 40, 60])
 		assert.equal(stageChallenge(point, "fmc"), "Missão da unidade");
 	assert.equal(stageChallenge(5, "fmc"), undefined);
 	assert.equal(trailUnit("elementar", 40), 2);
+	assert.equal(trailUnit("fmc", 7, 18), 2);
+	assert.equal(stageChallenge(18, "fmc", 18), "Missão da unidade");
+	assert.equal(stageChallenge(18, "fmc", 60), undefined);
+	const reader = readFileSync(
+		new URL("../public/materiais/fmc/leitor.html", import.meta.url),
+		"utf8",
+	);
+	assert.deepEqual(
+		JSON.parse(
+			reader.match(
+				/<script id="course-data" type="application\/json">([^<]+)<\/script>/,
+			)[1],
+		),
+		files,
+	);
+	assert.equal(json("../src/server/fmc-material-checks.json").length, 60);
+	assert.equal(json("../src/server/fmc-material-checks-v1.json").length, 18);
+});
+test("os novos casos de FMC conferem com cálculos independentes nas três unidades", () => {
+	const contextualAnswer = (point, context = 0) =>
+		expandedLessons[point - 1].cases[context][1];
+	assert.equal(contextualAnswer(7), `${(13).toString(2)}₂`);
+	assert.equal(contextualAnswer(10, 1), (2 ** 8 - 5).toString(2));
+	assert.equal(contextualAnswer(11), "0,101₂");
+	assert.equal(2 ** -1 + 2 ** -3, 5 / 8);
+	assert.equal(Number(contextualAnswer(16)), (5 * (5 + 1)) / 2);
+	assert.equal(Number(contextualAnswer(23, 1)), mod(-1, 5));
+	assert.equal(
+		Number.parseInt(contextualAnswer(25), 10),
+		(12 * 18) / gcd(12, 18),
+	);
+	assert.equal(Number(contextualAnswer(33, 1)), mod(23 * 17, 5));
+	assert.equal(mod(7 * Number(contextualAnswer(35, 2)), 26), 1);
+	assert.equal(
+		Number(contextualAnswer(46, 1)),
+		factorial(4) / factorial(2) ** 2,
+	);
+	assert.equal(Number(contextualAnswer(53)), 30 - 3 * 4 + 2);
+	assert.equal(Number.parseInt(contextualAnswer(58), 10), 4 + 5 * 3);
+	assert.equal(Number(contextualAnswer(60)), choose(7, 3));
 });
 test("bases, sinal, frações e exemplos IEEE são conferidos por cálculos independentes", () => {
 	for (const [n, q, expected] of [

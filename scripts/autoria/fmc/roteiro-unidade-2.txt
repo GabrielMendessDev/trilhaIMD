@@ -1,0 +1,99 @@
+7 | Divisores e agrupamentos exatos | Para dizer que d divide n, procure um inteiro q com n = dq. Em agrupamentos, isso significa preencher os grupos sem sobra. | d ∣ n ⇔ n = dq | Confundir “divide” com “é maior que”.
+Temos 24 latas e bandejas de seis posições. Quantas bandejas completas são possíveis sem sobra? | 4 | 3 | 6 | Quatro bandejas de seis usam exatamente as 24 latas.
+Um buffer contém 30 bytes e cada bloco usa oito. O tamanho é múltiplo de oito? | Não, porque sobram seis bytes após três blocos. | Sim, porque 30 é maior que oito. | Sim, porque o quociente arredondado é quatro. | O resto seis impede a divisão exata em blocos de oito.
+Qual expressão certifica que 7 divide 63? | 63 = 7·9 | 63 = 7 + 56 | 63 = 7·8 + 7 | Uma multiplicação com fator 7 e inteiro 9 exibe diretamente a divisibilidade.
+
+7 | Divisão euclidiana com resto positivo ou zero | Para divisor positivo d, cada inteiro n tem um par único q, r com n = dq + r e 0 ≤ r < d. | n = dq + r, 0 ≤ r < d | Aceitar um resto igual ao divisor.
+Uma equipe distribui 53 fichas em envelopes com oito. Quantos envelopes completos e fichas avulsas há? | 6 completos e 5 avulsas. | 5 completos e 13 avulsas. | 7 completos e 3 avulsas. | 53 = 8·6 + 5 e cinco é menor que oito.
+Uma página mostra quatro registros. O índice zero inicia a primeira página. Em qual página de índice zero fica o registro de índice 17? | Página 4. | Página 5. | Página 1. | 17 = 4·4 + 1. O quociente indica a página e o resto indica a posição dentro dela.
+Qual par satisfaz a divisão de 31 por 7? | q = 4 e r = 3 | q = 3 e r = 10 | q = 5 e r = −4 | O único resto admissível listado está entre zero e seis.
+
+7 | Dividir números negativos sem perder o intervalo | Na divisão euclidiana por um inteiro positivo, o resto continua não negativo mesmo quando o dividendo é negativo. Ajuste o quociente se for necessário. | −17 = 5·(−4) + 3 | Tomar um resto negativo de linguagem de programação como resto euclidiano.
+Num relógio de 12 posições numeradas de zero a onze, em que posição cai um deslocamento de −3 a partir de zero? | 9 | −3 | 3 | Descer três posições a partir de zero leva à posição nove; −3 = 12·(−1) + 9.
+Um índice circular recebe −1 e tem comprimento cinco. Qual posição deve acessar? | 4 | −1 | 1 | −1 = 5·(−1) + 4, e a posição válida pertence ao intervalo de zero a quatro.
+Qual é o quociente euclidiano de −1 por 4? | −1 | 0 | 1 | Com q = −1, o resto é três; com q = 0, o resto seria inválido.
+
+8 | MDC: a maior medida que cabe nos dois | O máximo divisor comum mede o maior tamanho inteiro que encaixa sem sobra em duas quantidades. | d ∣ a e d ∣ b, com d máximo | Somar os números e escolher o maior divisor da soma.
+Duas fitas têm 48 e 18 centímetros. Qual é o maior comprimento inteiro para cortar ambas em peças iguais sem sobra? | 6 cm | 9 cm | 12 cm | Seis divide as duas medidas; nenhum divisor comum maior cabe em ambas.
+Um lote possui 28 imagens e 42 áudios. Qual é a maior quantidade de pacotes idênticos possíveis usando todos os arquivos? | 14 | 7 | 21 | Dividir por 14 dá duas imagens e três áudios por pacote; 14 é o MDC.
+Qual é o MDC de 15 e 25? | 5 | 10 | 75 | Os divisores comuns são um e cinco.
+
+8 | MMC: quando dois ritmos coincidem | O mínimo múltiplo comum é o primeiro número positivo que é múltiplo dos dois períodos. | mmc(a,b) = ab/mdc(a,b), para a,b positivos | Usar o produto como mínimo mesmo quando há um fator comum.
+Duas rotas saem juntas agora e repetem a partida a cada 12 e 18 minutos. Quando coincidem de novo? | 36 minutos. | 30 minutos. | 216 minutos. | Trinta e seis é múltiplo de 12 e 18 e é a primeira coincidência posterior.
+Um backup roda a cada 8 horas e uma verificação a cada 12. Após quanto tempo eles voltam a iniciar juntos? | 24 horas. | 20 horas. | 96 horas. | Os primeiros múltiplos compartilhados vêm de 3·8 = 2·12 = 24.
+Qual é o MMC de 7 e 9? | 63 | 16 | 9 | Os dois números são coprimos; seu MMC é o produto.
+
+8 | Euclides: trocar números por restos | Os divisores comuns de a e b também dividem a − qb. Assim, trocar a pelo resto da divisão por b preserva o MDC e diminui o problema. | mdc(a,b) = mdc(b,a mod b) | Encerrar no primeiro resto sem continuar até o zero.
+Queremos achar o maior tamanho de recorte para faixas de 42 e 30 cm. Qual par reduz o problema após uma divisão? | 30 e 12. | 42 e 12. | 30 e 1. | 42 = 30·1 + 12, então o novo par é divisor e resto.
+Um algoritmo roda Euclides para 48 e 18. Qual valor retorna ao obter resto zero? | 6 | 12 | 0 | Os restos positivos são 12 e 6. O último divisor não nulo é 6.
+Por que um divisor de b e de r divide a quando a = bq + r? | Ele divide a soma de dois de seus múltiplos. | Todo divisor de r divide qualquer inteiro. | O quociente q sempre é igual a um. | Se o divisor divide b e r, divide bq e a soma bq + r.
+
+8 | Euclides estendido: remontando o MDC | Voltar nas divisões de Euclides escreve o MDC como combinação inteira das entradas. Os coeficientes podem ser negativos. | mdc(a,b) = ax + by | Exigir que os coeficientes sejam sempre positivos.
+Com marcas de 18 e 30 centímetros, qual combinação por diferença mede 6 cm? | 2·18 − 30 | 18 − 30 | 30 − 18 | Duas medidas de 18 somam 36; subtrair 30 deixa seis.
+Uma função retorna 5·105 − 2·252. Qual valor ela encontrou? | 21 | 63 | 31 | A conta 525 − 504 dá 21, que é o MDC de 105 e 252.
+Sabemos que 14 = 30 − 16 e que 2 = 16 − 14. Reescreva 2 em função de 16 e 30. | 2 = 2·16 − 30 | 2 = 30 − 2·16 | 2 = 16 − 30 | Substituir 14 por 30 − 16 em 16 − 14 dá a combinação desejada.
+
+9 | Primos, compostos e o caso do um | Um primo é um inteiro maior que um com exatamente dois divisores positivos, um e ele mesmo. Um composto maior que um admite um divisor intermediário. | p primo ⇒ divisores positivos {1,p} | Chamar 1 de primo ou dizer que todo ímpar é primo.
+Uma urna tem 29 fichas. É possível dividi-las em mais de um grupo igual e com mais de uma ficha? | Não, 29 é primo. | Sim, em 3 grupos iguais. | Sim, em 7 grupos iguais. | Nenhum dos primos 2, 3 e 5 divide 29; eles bastam até sua raiz quadrada.
+Um algoritmo testa se 49 é primo. Qual divisor pode encerrar o teste? | 7 | 3 | 2 | Como 49 = 7·7, há um divisor além de um e do próprio número.
+Qual número é primo? | 2 | 1 | 21 | Dois tem exatamente dois divisores positivos. Um tem apenas um e 21 é composto.
+
+9 | Fatoração e quantos divisores existem | Fatorar separa um número em potências de primos. Para formar um divisor, escolha o expoente de cada primo entre zero e o expoente disponível. | τ(∏pᵢ^eᵢ) = ∏(eᵢ+1) | Somar os expoentes para contar os divisores.
+Uma loja tem 36 copos e quer montar caixas de tamanho que divida o total. Quantos tamanhos positivos existem? | 9 | 6 | 8 | Como 36 = 2²·3², há três escolhas de expoente para cada primo, totalizando nove.
+Um programa precisa reconstruir 84 a partir dos fatores primos. Qual é a fatoração correta? | 2²·3·7 | 2·3²·7 | 2·3·7 | Quatro vezes três vezes sete é 84.
+Qual divisor de 72 = 2³·3² é obtido pelos expoentes 2 e 1, nessa ordem? | 12 | 6 | 18 | A escolha produz 2²·3¹ = 4·3 = 12.
+
+9 | MDC e MMC pelos expoentes | Para cada primo, o MDC usa o menor expoente dos dois números e o MMC usa o maior. Um primo ausente tem expoente zero. | mdc: mínimo; mmc: máximo | Inverter o papel do mínimo e do máximo.
+Duas caixas têm 72 e 90 peças. Qual é o maior número de grupos idênticos por caixa sem sobra? | 18 | 36 | 180 | Os menores expoentes de 2³·3² e 2·3²·5 dão 2·3² = 18.
+Dois ciclos de processamento têm comprimento 12 e 30. Qual comprimento é compartilhado e mínimo? | 60 | 6 | 360 | Os maiores expoentes de 2²·3 e 2·3·5 dão 2²·3·5 = 60.
+Qual expoente de 5 entra no MDC de 9 e 15? | 0 | 1 | 2 | O fator cinco está ausente de 9, e o menor expoente é zero.
+
+10 | Congruências: compare posições de um ciclo | Dois números são congruentes módulo m quando a diferença deles é múltipla de m. Eles ocupam a mesma posição em um ciclo de comprimento m. | a ≡ b (mod m) ⇔ m ∣ (a−b) | Confundir congruência com igualdade ordinária.
+Uma atividade volta a ocorrer a cada sete dias. Os dias numerados 3 e 17 caem no mesmo ponto do ciclo? | Sim, a diferença é 14. | Não, porque são números diferentes. | Sim, porque 17 é múltiplo de sete. | Duas semanas inteiras separam os dias, preservando a posição no ciclo.
+Um serviço alterna entre cinco filas numeradas de zero a quatro. Quais registros ocupam a mesma fila? | 2 e 17 | 2 e 15 | 2 e 18 | A diferença entre 17 e 2 é 15, múltipla de cinco.
+Qual número é congruente a −8 módulo 7? | 6 | 1 | 5 | A diferença entre −8 e 6 é −14, múltipla de sete.
+
+10 | Somar deslocamentos no mesmo ciclo | Podemos trocar parcelas por restos equivalentes, somar e reduzir novamente. O módulo deve ser o mesmo durante a conta. | (a + b) mod m = ((a mod m) + (b mod m)) mod m | Somar restos e esquecer de reduzir o resultado.
+No relógio de 12 posições, são 9 horas e passam 7 horas. Em qual posição o relógio chega? | 4 | 16 | 2 | Somar dá 16. Retirar um ciclo de 12 deixa quatro.
+Um cursor tamanho 9 avança 38 e depois 27 posições a partir de zero. Em qual posição termina? | 2 | 7 | 8 | O deslocamento total é 65 = 9·7 + 2.
+Qual é o resto de 8 + 9 módulo 5? | 2 | 7 | 3 | O total 17 tem três ciclos completos de cinco e sobra dois.
+
+10 | Multiplicar em ciclos sem números gigantes | Para multiplicar módulo m, podemos reduzir cada fator primeiro. Qualquer diferença causada por trocar um fator por outro congruente é múltipla de m. | ab mod m = ((a mod m)(b mod m)) mod m | Misturar restos de módulos diferentes no mesmo produto.
+Um jogo anda nove setores por rodada durante oito rodadas, num tabuleiro de sete setores. Qual é o deslocamento reduzido? | 2 | 1 | 6 | 9·8 = 72 e 72 = 7·10 + 2.
+Um verificador calcula 23·17 módulo 5. Qual é o valor? | 1 | 0 | 4 | Reduzir a 3·2 = 6 e depois reduzir novamente dá 1.
+Qual produto pequeno substitui 18·29 módulo 7 antes de reduzir o resultado? | 4·1 | 4·2 | 2·1 | 18 deixa resto quatro e 29 deixa resto um módulo sete.
+
+10 | Potências modulares com quadraturas | Para potências grandes, eleve ao quadrado, reduza a cada passo e combine os expoentes necessários. Multiplicar potências de mesma base soma expoentes. | a^(u+v) = a^u·a^v | Dividir o expoente pelo módulo sem justificar o período.
+Um quebra-cabeça calcula 2¹⁰ e aproveita só o resto por sete. Qual é o resto? | 2 | 4 | 6 | Como 2³ deixa resto um, 2¹⁰ é congruente a 2 módulo sete.
+Para achar 7²⁰ módulo 5, qual resultado serve? | 1 | 2 | 4 | 7 equivale a 2, e 2⁴ equivale a 1. Elevar a quinta potência preserva 1.
+Para achar a⁵ por quadraturas, quais potências basta combinar depois de calcular a⁴? | a⁴ e a | a⁴ e a² | a⁴ e a⁴ | Os expoentes quatro e um somam cinco.
+
+11 | Inverso modular: o passo que desfaz outro | O inverso de a módulo m é um x que transforma ax em 1 no ciclo. Ele existe exatamente quando a e m são coprimos. | ax ≡ 1 (mod m) ⇔ x é inverso de a | Esperar que todo valor não nulo tenha inverso.
+Um tabuleiro circular de sete casas multiplica a posição por três. Qual multiplicador desfaz a operação? | 5 | 3 | 2 | 3·5 = 15, que deixa resto um ao dividir por sete.
+Uma codificação usa multiplicação por quatro módulo oito. Por que ela não é inversível? | MDC de 4 e 8 é 4. | Quatro é menor que oito. | O módulo tem mais de cinco valores. | Todos os resultados de 4x módulo oito são 0 ou 4, nunca 1.
+Qual é o inverso de 7 módulo 26? | 15 | 13 | 19 | 7·15 = 105 = 26·4 + 1.
+
+11 | Equações modulares com solução única | Quando o coeficiente tem inverso, multiplique os dois lados por ele. O resultado determina uma classe de soluções módulo m. | ax ≡ b ⇒ x ≡ a⁻¹b, se mdc(a,m)=1 | Usar a divisão decimal comum no lugar de um inverso modular.
+Um giro triplo termina na posição 4 de um ciclo de sete lugares. Qual era a posição inicial? | 6 | 3 | 5 | Multiplicar 4 pelo inverso 5 dá 20, cujo resto é seis.
+Uma permutação de índices segue 5x ≡ 2 módulo 9. Qual x funciona? | 4 | 2 | 7 | 5·4 = 20, que deixa resto dois módulo nove.
+Ao resolver 3x ≡ 1 módulo 7, qual candidato é confirmado por substituição? | x = 5 | x = 2 | x = 3 | O produto com x = 5 é 15, deixando resto 1.
+
+11 | Equações com várias soluções ou nenhuma | A congruência ax ≡ b módulo m tem solução quando d = mdc(a,m) divide b. Se existe solução, há d classes distintas módulo m. | d ∣ b é a condição de existência | Cancelar um fator sem ajustar o módulo e perder soluções.
+Num ciclo de 14 posições, quais x de 0 a 13 satisfazem 6x ≡ 8? | 6 e 13 | apenas 6 | 3 e 10 | Dividir por dois leva a 3x ≡ 4 módulo sete, ou x ≡ 6 módulo sete.
+Um mecanismo exige 4x ≡ 3 módulo 10. Quantas soluções existem? | Nenhuma. | Uma. | Duas. | O MDC de quatro e dez é dois, que não divide três.
+Quantas classes módulo 12 resolvem 8x ≡ 4? | 4 | 2 | 0 | O MDC é quatro e divide o lado direito, então há quatro classes distintas.
+
+12 | Períodos e repetições de potências | Em um ciclo, a volta ao resto um permite simplificar potências. Para primo p e valor a não divisível por p, a potência p − 1 volta a um módulo p. | a^(p−1) ≡ 1 (mod p) | Aplicar a regra quando o módulo é composto ou quando o primo divide a base.
+Um desafio usa potências de 3 módulo 7. Qual é o resto de 3⁶? | 1 | 3 | 0 | Sete é primo e não divide três, então o pequeno teorema de Fermat se aplica.
+Um código reduz a potência 2¹⁰ módulo 11. Qual valor retorna? | 1 | 2 | 10 | Onze é primo e não divide dois; a potência de expoente dez deixa resto um.
+Por que a regra não garante que 7⁶ deixe resto um módulo 7? | A base 7 é divisível pelo módulo. | O expoente é par. | Sete não é primo. | Nesse caso todas as potências positivas da base deixam resto zero.
+
+12 | Códigos de verificação e seus limites | Um código de verificação usa um resto para sinalizar certas mudanças. Resto igual é uma checagem limitada, pois mudanças de um ciclo inteiro podem passar. | soma ponderada mod m | Tratar o código de verificação como garantia absoluta de integridade.
+Um bilhete usa a soma dos dígitos módulo dez. Para o número 284, qual é o dígito de conferência? | 4 | 6 | 14 | Os dígitos somam 14 e a redução por dez dá quatro.
+Uma soma de bytes é conferida módulo 256. Que alteração pode passar despercebida? | Uma que aumente a soma total em 256. | Uma que aumente a soma em apenas um. | Toda alteração de exatamente um bit. | Adicionar um múltiplo do módulo deixa a classe de resto inalterada.
+Se usarmos apenas a soma dos dígitos, a troca de posição entre 2 e 8 altera o resultado? | Não. | Sim, sempre. | Só se o resto original for zero. | A soma simples não conserva a informação da ordem dos dígitos.
+
+12 | Missão: decifrar uma regra de ciclo | Traduza o problema em restos, escolha o ciclo e teste os limites antes de aplicar uma fórmula de inverso ou de potência. | decompor → reduzir → verificar | Usar uma regra de inversão sem conferir se o MDC vale um.
+Um mutirão tem escalas que se repetem a cada seis e dez dias. Depois de quantos dias voltam a coincidir? | 30 | 60 | 16 | O MMC de seis e dez é 30, a menor coincidência posterior.
+Um roteador usa índice módulo nove e recebe −20. Qual índice normalizado deve usar? | 7 | −2 | 2 | −20 = 9·(−3) + 7, com sete no intervalo de zero a oito.
+Uma codificação usa 6x ≡ 5 módulo 15. O que uma checagem rápida conclui? | Não há solução. | Há uma única solução. | Há cinco soluções. | O MDC de seis e quinze é três e não divide cinco.

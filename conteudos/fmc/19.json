@@ -1,0 +1,505 @@
+{
+  "versao": 1,
+  "trilha": "fmc",
+  "ponto": 19,
+  "atividades": [
+    {
+      "id": "fmc-v2-passo-19",
+      "titulo": "Fatorial, rastreamento e chamadas repetidas",
+      "questoes": [
+        {
+          "numero": 1,
+          "ordem": 1,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Quatro cartões diferentes serão enfileirados. Qual é 4!?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
+              }
+            ],
+            "titulo": "Fatorial, rastreamento e chamadas repetidas",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 2,
+          "ordem": 2,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno."
+              },
+              {
+                "id": "formula-central",
+                "tipo": "formula",
+                "leitura": "O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.",
+                "termos": [
+                  {
+                    "forma": "texto",
+                    "valor": "0! = 1; n! = n·(n−1)!"
+                  }
+                ]
+              }
+            ],
+            "titulo": "Dar nome à ideia",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 3,
+          "ordem": 3,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quatro cartões diferentes serão enfileirados. Qual é 4!?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O produto 4·3·2·1 é 24.",
+            "exemplo": "Na execução de fatorial(3), qual valor volta da base fatorial(0)? O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "16"
+              },
+              {
+                "id": "b",
+                "texto": "10"
+              },
+              {
+                "id": "c",
+                "texto": "24"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 4,
+          "ordem": 4,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Quatro cartões diferentes serão enfileirados. Qual é 4!?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Na execução de fatorial(3), qual valor volta da base fatorial(0)?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
+              }
+            ],
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
+          }
+        },
+        {
+          "numero": 5,
+          "ordem": 5,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Na execução de fatorial(3), qual valor volta da base fatorial(0)?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.",
+            "exemplo": "Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados? Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "3"
+              },
+              {
+                "id": "b",
+                "texto": "1"
+              },
+              {
+                "id": "c",
+                "texto": "0"
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 6,
+          "ordem": 6,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Exemplo guiado · Fatorial, rastreamento e chamadas repetidas",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "tipo": "passo-a-passo",
+            "passos": [
+              {
+                "id": "passo-1",
+                "titulo": "Leia a situação",
+                "blocos": [
+                  {
+                    "id": "exemplo-1",
+                    "tipo": "texto",
+                    "texto": "Quatro cartões diferentes serão enfileirados. Qual é 4!?"
+                  }
+                ]
+              },
+              {
+                "id": "passo-2",
+                "titulo": "Escolha a ferramenta",
+                "blocos": [
+                  {
+                    "id": "exemplo-2",
+                    "tipo": "texto",
+                    "texto": "O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno."
+                  }
+                ]
+              },
+              {
+                "id": "passo-3",
+                "titulo": "Conclua e confira",
+                "blocos": [
+                  {
+                    "id": "exemplo-3",
+                    "tipo": "texto",
+                    "texto": "24 — O produto 4·3·2·1 é 24."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "numero": 7,
+          "ordem": 7,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.",
+            "exemplo": "Quatro cartões diferentes serão enfileirados. Qual é 4!? O produto 4·3·2·1 é 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Guardar o resultado já calculado para cada argumento."
+              },
+              {
+                "id": "b",
+                "texto": "Eliminar os casos-base."
+              },
+              {
+                "id": "c",
+                "texto": "Retornar o último valor para qualquer argumento."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 8,
+          "ordem": 8,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Quatro cartões diferentes serão enfileirados. Qual é 4!? A resposta é “24”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O produto 4·3·2·1 é 24.",
+            "exemplo": "Na execução de fatorial(3), qual valor volta da base fatorial(0)? O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3."
+              },
+              {
+                "id": "b",
+                "texto": "Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada."
+              },
+              {
+                "id": "c",
+                "texto": "O produto 4·3·2·1 é 24."
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 9,
+          "ordem": 9,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Atalho que dá errado: Usar 0! = 0 e tornar todos os fatoriais iguais a zero."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Condição para recomeçar: O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno."
+              }
+            ],
+            "titulo": "Investigue o erro",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 10,
+          "ordem": 10,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.",
+            "exemplo": "Quatro cartões diferentes serão enfileirados. Qual é 4!? O produto 4·3·2·1 é 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Usar 0! = 0 e tornar todos os fatoriais iguais a zero."
+              },
+              {
+                "id": "b",
+                "texto": "Explicar a decisão com os dados do enunciado."
+              },
+              {
+                "id": "c",
+                "texto": "Testar se a resposta satisfaz o requisito original."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 11,
+          "ordem": 11,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Na execução de fatorial(3), qual valor volta da base fatorial(0)? A resposta é “1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.",
+            "exemplo": "Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados? Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada."
+              },
+              {
+                "id": "b",
+                "texto": "O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3."
+              },
+              {
+                "id": "c",
+                "texto": "O produto 4·3·2·1 é 24."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 12,
+          "ordem": 12,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "Na execução de fatorial(3), qual valor volta da base fatorial(0)?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
+              }
+            ],
+            "titulo": "Do problema à decisão em TI",
+            "categoria": "explicacao"
+          }
+        },
+        {
+          "numero": 13,
+          "ordem": 13,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "O caso dizia: Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados? A resposta é “Guardar o resultado já calculado para cada argumento.”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.",
+            "exemplo": "Quatro cartões diferentes serão enfileirados. Qual é 4!? O produto 4·3·2·1 é 24.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada."
+              },
+              {
+                "id": "b",
+                "texto": "O produto 4·3·2·1 é 24."
+              },
+              {
+                "id": "c",
+                "texto": "O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3."
+              }
+            ],
+            "gabarito": "a"
+          }
+        },
+        {
+          "numero": 14,
+          "ordem": 14,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual ferramenta resume a regra de “Fatorial, rastreamento e chamadas repetidas”?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno.",
+            "exemplo": "Na execução de fatorial(3), qual valor volta da base fatorial(0)? O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "especificar → reduzir → conferir"
+              },
+              {
+                "id": "b",
+                "texto": "f(n) chama f(n−1), com n ≥ 1"
+              },
+              {
+                "id": "c",
+                "texto": "0! = 1; n! = n·(n−1)!"
+              }
+            ],
+            "gabarito": "c"
+          }
+        },
+        {
+          "numero": 15,
+          "ordem": 15,
+          "modo": "conteudo",
+          "conteudo": {
+            "blocos": [
+              {
+                "id": "texto-1",
+                "tipo": "texto",
+                "texto": "O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno."
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Um caso para relembrar: Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §§4.3–4.4. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
+              }
+            ],
+            "titulo": "Mapa de bolso",
+            "categoria": "material"
+          }
+        },
+        {
+          "numero": 16,
+          "ordem": 16,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Usar 0! = 0 e tornar todos os fatoriais iguais a zero.",
+            "exemplo": "Uma função recalcula sempre que encontra o mesmo tamanho. Como evitar trabalho repetido sem mudar os resultados? Memorizar por argumento reutiliza apenas resultados que correspondem à mesma entrada.",
+            "essencial": false,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
+              },
+              {
+                "id": "b",
+                "texto": "O fatorial multiplica os inteiros positivos até n. Pensar na pilha de chamadas ajuda a separar o que acontece na descida do que se calcula no retorno."
+              },
+              {
+                "id": "c",
+                "texto": "Usar 0! = 0 e tornar todos os fatoriais iguais a zero."
+              }
+            ],
+            "gabarito": "b"
+          }
+        },
+        {
+          "numero": 17,
+          "ordem": 17,
+          "modo": "questao",
+          "questao": {
+            "enunciado": "Quanto vale 0! na definição usual?",
+            "assunto": "Fatorial, rastreamento e chamadas repetidas",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A base 0!=1 permite a regra (n+1)!=(n+1)n! e é compatível com as identidades de contagem.",
+            "exemplo": "Na execução de fatorial(3), qual valor volta da base fatorial(0)? O produto vazio vale um; no retorno a função então multiplica 1, 2 e 3.",
+            "essencial": true,
+            "tipo": "multipla-escolha",
+            "alternativas": [
+              {
+                "id": "a",
+                "texto": "0."
+              },
+              {
+                "id": "b",
+                "texto": "Não é definido."
+              },
+              {
+                "id": "c",
+                "texto": "1."
+              }
+            ],
+            "gabarito": "c"
+          }
+        }
+      ]
+    }
+  ]
+}

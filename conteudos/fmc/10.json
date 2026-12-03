@@ -4,8 +4,8 @@
   "ponto": 10,
   "atividades": [
     {
-      "id": "fmc-v1-passo-10",
-      "titulo": "Congruências: números com o mesmo resto",
+      "id": "fmc-v2-passo-10",
+      "titulo": "Inteiros com sinal e complemento de dois",
       "questoes": [
         {
           "numero": 1,
@@ -16,20 +16,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Num relógio de doze horas, avançar quinze horas tem o mesmo efeito que avançar três. Os inteiros não se tornam iguais: ficam equivalentes para uma pergunta específica sobre restos."
+                "texto": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?"
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Ao concluir: Operar congruências e reconhecer limites do cancelamento modular."
-              },
-              {
-                "id": "texto-3",
-                "tipo": "texto",
-                "texto": "Para começar: Divisão euclidiana, divisibilidade e MDC."
+                "texto": "Antes de calcular, diga com suas palavras o que é preciso descobrir."
               }
             ],
-            "titulo": "Congruências: números com o mesmo resto",
+            "titulo": "Inteiros com sinal e complemento de dois",
             "categoria": "explicacao"
           }
         },
@@ -42,21 +37,21 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para m≥2, a≡b (mod m) significa m∣(a−b), equivalentemente, a e b têm o mesmo resto euclidiano módulo m. Podemos somar, subtrair e multiplicar congruências com o mesmo módulo. Potências inteiras positivas também preservam a congruência. Para cancelar um fator c sem mudar o módulo, precisamos de mdc(c,m)=1. Um sistema completo de resíduos é {0,1,…,m−1}."
+                "texto": "Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos."
               },
               {
                 "id": "formula-central",
                 "tipo": "formula",
-                "leitura": "Operar congruências e reconhecer limites do cancelamento modular.",
+                "leitura": "Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.",
                 "termos": [
                   {
                     "forma": "texto",
-                    "valor": "a≡b (mod m) ⇔ m∣(a−b)"
+                    "valor": "−2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1"
                   }
                 ]
               }
             ],
-            "titulo": "Dar nome às ideias",
+            "titulo": "Dar nome à ideia",
             "categoria": "explicacao"
           }
         },
@@ -65,24 +60,25 @@
           "ordem": 3,
           "modo": "questao",
           "questao": {
-            "enunciado": "O que significa a≡b (mod m)?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "A diferença ser múltiplo de m equivale a ter o mesmo resto euclidiano.",
+            "enunciado": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "Os pesos somam −8 + 4 + 2 + 1 = −1.",
+            "exemplo": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? 256 − 5 = 251, cujo binário de oito bits é 11111011.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "a=b nos inteiros."
+                "texto": "−7"
               },
               {
                 "id": "b",
-                "texto": "a divide m."
+                "texto": "15"
               },
               {
                 "id": "c",
-                "texto": "m divide a−b."
+                "texto": "−1"
               }
             ],
             "gabarito": "c"
@@ -95,13 +91,28 @@
           "conteudo": {
             "blocos": [
               {
-                "id": "texto-1",
-                "tipo": "texto",
-                "texto": "Se a−b=mk e c−d=mℓ, então (a+c)−(b+d)=m(k+ℓ). Para produtos, ac−bd=c(a−b)+b(c−d), também múltiplo de m. Cancelar é diferente: só podemos desfazer uma multiplicação quando o fator tem inverso modular."
+                "id": "roteiro",
+                "tipo": "diagrama",
+                "legenda": "Compare o que o problema pede nos dois contextos.",
+                "dados": {
+                  "modelo": "quadro",
+                  "linhas": [
+                    {
+                      "simbolo": "No dia a dia",
+                      "leitura": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?",
+                      "exemplo": "Recupere a condição usada neste caso."
+                    },
+                    {
+                      "simbolo": "Em TI",
+                      "leitura": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve?",
+                      "exemplo": "Identifique onde a mesma condição aparece."
+                    }
+                  ]
+                }
               }
             ],
-            "titulo": "Por que isso funciona?",
-            "categoria": "explicacao"
+            "titulo": "A mesma ideia em dois cenários",
+            "categoria": "diagrama"
           }
         },
         {
@@ -109,24 +120,25 @@
           "ordem": 5,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual representante está em {0,1,…,6} e é congruente a −8 módulo 7?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "−8=7·(−2)+6.",
+            "enunciado": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "256 − 5 = 251, cujo binário de oito bits é 11111011.",
+            "exemplo": "Qual é o menor valor em quatro bits com complemento de dois? O padrão 1000 tem apenas o peso negativo igual a −8.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "00000101"
               },
               {
                 "id": "b",
-                "texto": "6."
+                "texto": "11111011"
               },
               {
                 "id": "c",
-                "texto": "−1."
+                "texto": "10000101"
               }
             ],
             "gabarito": "b"
@@ -137,40 +149,40 @@
           "ordem": 6,
           "modo": "questao",
           "questao": {
-            "enunciado": "Exemplo guiado · Congruências: números com o mesmo resto",
-            "assunto": "Congruências: números com o mesmo resto",
+            "enunciado": "Exemplo guiado · Inteiros com sinal e complemento de dois",
+            "assunto": "Inteiros com sinal e complemento de dois",
             "tipo": "passo-a-passo",
             "passos": [
               {
                 "id": "passo-1",
-                "titulo": "Organizar as informações",
+                "titulo": "Leia a situação",
                 "blocos": [
                   {
                     "id": "exemplo-1",
                     "tipo": "texto",
-                    "texto": "Calcule 7²⁰ módulo 5. Primeiro reduza 7≡2 (mod 5)."
+                    "texto": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica?"
                   }
                 ]
               },
               {
                 "id": "passo-2",
-                "titulo": "Desenvolver o raciocínio",
+                "titulo": "Escolha a ferramenta",
                 "blocos": [
                   {
                     "id": "exemplo-2",
                     "tipo": "texto",
-                    "texto": "Como 2⁴=16≡1 (mod 5), temos 2²⁰=(2⁴)⁵≡1⁵≡1 (mod 5)."
+                    "texto": "Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos."
                   }
                 ]
               },
               {
                 "id": "passo-3",
-                "titulo": "Concluir e conferir",
+                "titulo": "Conclua e confira",
                 "blocos": [
                   {
                     "id": "exemplo-3",
                     "tipo": "texto",
-                    "texto": "O resto procurado é 1. Confira o padrão das potências de 2: 2,4,3,1, que se repete. A redução evita construir um inteiro enorme."
+                    "texto": "−1 — Os pesos somam −8 + 4 + 2 + 1 = −1."
                   }
                 ]
               }
@@ -182,24 +194,25 @@
           "ordem": 7,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale o resto de 38+27 por 5?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "38≡3 e 27≡2; a soma é congruente a 5, ou 0.",
+            "enunciado": "Qual é o menor valor em quatro bits com complemento de dois?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Separe os dados da decisão que o enunciado pede. Verifique se cada alternativa respeita a condição.",
+            "explicacao": "O padrão 1000 tem apenas o peso negativo igual a −8.",
+            "exemplo": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? Os pesos somam −8 + 4 + 2 + 1 = −1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "0."
+                "texto": "−8"
               },
               {
                 "id": "b",
-                "texto": "3."
+                "texto": "−7"
               },
               {
                 "id": "c",
-                "texto": "2."
+                "texto": "−15"
               }
             ],
             "gabarito": "a"
@@ -210,24 +223,25 @@
           "ordem": 8,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quanto vale o resto de 9·8 por 7?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "9≡2 e 8≡1, portanto o produto é congruente a 2.",
+            "enunciado": "O caso dizia: Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? A resposta é “−1”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Os pesos somam −8 + 4 + 2 + 1 = −1.",
+            "exemplo": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? 256 − 5 = 251, cujo binário de oito bits é 11111011.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "256 − 5 = 251, cujo binário de oito bits é 11111011."
               },
               {
                 "id": "b",
-                "texto": "4."
+                "texto": "O padrão 1000 tem apenas o peso negativo igual a −8."
               },
               {
                 "id": "c",
-                "texto": "2."
+                "texto": "Os pesos somam −8 + 4 + 2 + 1 = −1."
               }
             ],
             "gabarito": "c"
@@ -242,15 +256,15 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Em módulo 6, 2·1≡2·4, mas 1 não é congruente a 4. Não é permitido cancelar 2 nesse módulo, pois mdc(2,6)=2. A congruência original só implica uma relação com módulo reduzido."
+                "texto": "Atalho que dá errado: Inverter só o primeiro bit para trocar o sinal."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Explique por que o argumento falha e teste as condições antes de continuar."
+                "texto": "Condição para recomeçar: Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos."
               }
             ],
-            "titulo": "O erro que vale investigar",
+            "titulo": "Investigue o erro",
             "categoria": "explicacao"
           }
         },
@@ -259,27 +273,28 @@
           "ordem": 10,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é o resto de 2¹⁰ por 7?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "2³≡1, então 2¹⁰=(2³)³·2≡2.",
+            "enunciado": "Qual atalho faria você perder uma condição importante neste ponto?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Compare o atalho com a regra: Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.",
+            "exemplo": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? Os pesos somam −8 + 4 + 2 + 1 = −1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "Inverter só o primeiro bit para trocar o sinal."
               },
               {
                 "id": "b",
-                "texto": "2."
+                "texto": "Explicar a decisão com os dados do enunciado."
               },
               {
                 "id": "c",
-                "texto": "4."
+                "texto": "Testar se a resposta satisfaz o requisito original."
               }
             ],
-            "gabarito": "b"
+            "gabarito": "a"
           }
         },
         {
@@ -287,27 +302,28 @@
           "ordem": 11,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual condição permite cancelar c numa congruência módulo m sem alterar o módulo?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "A coprimalidade garante a existência do inverso de c no módulo.",
+            "enunciado": "O caso dizia: Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? A resposta é “11111011”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "256 − 5 = 251, cujo binário de oito bits é 11111011.",
+            "exemplo": "Qual é o menor valor em quatro bits com complemento de dois? O padrão 1000 tem apenas o peso negativo igual a −8.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "mdc(c,m)=1."
+                "texto": "O padrão 1000 tem apenas o peso negativo igual a −8."
               },
               {
                 "id": "b",
-                "texto": "c ser positivo, apenas."
+                "texto": "256 − 5 = 251, cujo binário de oito bits é 11111011."
               },
               {
                 "id": "c",
-                "texto": "c<m, apenas."
+                "texto": "Os pesos somam −8 + 4 + 2 + 1 = −1."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -319,10 +335,20 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Use classes de restos para ciclos, calendários, posições circulares e verificações aritméticas. O módulo faz parte da afirmação: equivalência em módulo 5 não implica equivalência em módulo 7."
+                "texto": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve?"
+              },
+              {
+                "id": "texto-2",
+                "tipo": "texto",
+                "texto": "Conferência: 256 − 5 = 251, cujo binário de oito bits é 11111011."
+              },
+              {
+                "id": "texto-3",
+                "tipo": "texto",
+                "texto": "Altere um dado do cenário. Antes de recalcular, explique como você espera que a decisão mude."
               }
             ],
-            "titulo": "Levar a ideia para outra situação",
+            "titulo": "Do problema à decisão em TI",
             "categoria": "explicacao"
           }
         },
@@ -331,27 +357,28 @@
           "ordem": 13,
           "modo": "questao",
           "questao": {
-            "enunciado": "É válido deduzir 1≡4 (mod 6) de 2·1≡2·4 (mod 6)?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "Os produtos diferem por 6, mas 1 e 4 diferem por 3, que não é múltiplo de 6.",
+            "enunciado": "O caso dizia: Qual é o menor valor em quatro bits com complemento de dois? A resposta é “−8”. Qual justificativa usa os dados desse caso?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "O padrão 1000 tem apenas o peso negativo igual a −8.",
+            "exemplo": "Um mostrador com quatro bits em complemento de dois usa 1111. Qual saldo indica? Os pesos somam −8 + 4 + 2 + 1 = −1.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Sim; pode-se sempre dividir uma congruência por 2."
+                "texto": "O padrão 1000 tem apenas o peso negativo igual a −8."
               },
               {
                 "id": "b",
-                "texto": "Sim; 1 e 4 têm o mesmo resto por 6."
+                "texto": "Os pesos somam −8 + 4 + 2 + 1 = −1."
               },
               {
                 "id": "c",
-                "texto": "Não; 2 não é invertível módulo 6."
+                "texto": "256 − 5 = 251, cujo binário de oito bits é 11111011."
               }
             ],
-            "gabarito": "c"
+            "gabarito": "a"
           }
         },
         {
@@ -359,27 +386,28 @@
           "ordem": 14,
           "modo": "questao",
           "questao": {
-            "enunciado": "Quais inteiros são congruentes a 3 módulo 5?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "A diferença para 3 deve ser um múltiplo inteiro de 5.",
+            "enunciado": "Qual ferramenta resume a regra de “Inteiros com sinal e complemento de dois”?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos.",
+            "exemplo": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? 256 − 5 = 251, cujo binário de oito bits é 11111011.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "Os da forma 5+3k, sempre."
+                "texto": "0 ≤ x ≤ 2ⁿ − 1"
               },
               {
                 "id": "b",
-                "texto": "Os da forma 3+5k, k∈ℤ."
+                "texto": "0,101₂ = 1/2 + 1/8"
               },
               {
                 "id": "c",
-                "texto": "Somente o inteiro 3."
+                "texto": "−2ⁿ⁻¹ ≤ x ≤ 2ⁿ⁻¹ − 1"
               }
             ],
-            "gabarito": "b"
+            "gabarito": "c"
           }
         },
         {
@@ -391,17 +419,27 @@
               {
                 "id": "texto-1",
                 "tipo": "texto",
-                "texto": "Para m≥2, a≡b (mod m) significa m∣(a−b), equivalentemente, a e b têm o mesmo resto euclidiano módulo m. Podemos somar, subtrair e multiplicar congruências com o mesmo módulo. Potências inteiras positivas também preservam a congruência. Para cancelar um fator c sem mudar o módulo, precisamos de mdc(c,m)=1. Um sistema completo de resíduos é {0,1,…,m−1}."
+                "texto": "Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos."
               },
               {
                 "id": "texto-2",
                 "tipo": "texto",
-                "texto": "Referência: Rosen, 6ª ed., §§3.4 e 3.7. Texto e exercícios desta trilha são autorais."
+                "texto": "Um caso para relembrar: O padrão 1000 tem apenas o peso negativo igual a −8."
               },
               {
                 "id": "texto-3",
                 "tipo": "texto",
-                "texto": "Recuperação ativa: reconstrua o exemplo sem consultar a solução e justifique cada passo."
+                "texto": "O resultado de uma adição pode ultrapassar a faixa representável. Em oito bits com complemento de dois, 127 + 1 ultrapassa o máximo 127. Se descartarmos o transporte excedente, o padrão 10000000 significa −128, que não é a soma matemática."
+              },
+              {
+                "id": "texto-4",
+                "tipo": "texto",
+                "texto": "Referência: Rosen, 6ª ed., §3.6; complemento: Oracle, IEEE Arithmetic, representação e precisão. Texto e exercícios da trilha são autorais."
+              },
+              {
+                "id": "roteiro-fmc-v2",
+                "tipo": "texto",
+                "texto": "Tente explicar a regra sem olhar e depois confira um dos casos com os dados originais."
               }
             ],
             "titulo": "Mapa de bolso",
@@ -413,27 +451,28 @@
           "ordem": 16,
           "modo": "questao",
           "questao": {
-            "enunciado": "Qual é o resto de 7²⁰ por 5?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "7≡2 e 2⁴≡1; como 20 é múltiplo de 4, o resultado é 1.",
+            "enunciado": "Qual orientação vale ao resolver os casos deste ponto?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "A condição da regra é o que decide. Evite este atalho: Inverter só o primeiro bit para trocar o sinal.",
+            "exemplo": "Qual é o menor valor em quatro bits com complemento de dois? O padrão 1000 tem apenas o peso negativo igual a −8.",
             "essencial": false,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "1."
+                "texto": "Escolher um resultado pelo tamanho e parar antes de conferir a condição."
               },
               {
                 "id": "b",
-                "texto": "2."
+                "texto": "Em n bits com complemento de dois, o bit mais significativo pesa −2ⁿ⁻¹. Os demais pesos continuam positivos."
               },
               {
                 "id": "c",
-                "texto": "4."
+                "texto": "Inverter só o primeiro bit para trocar o sinal."
               }
             ],
-            "gabarito": "a"
+            "gabarito": "b"
           }
         },
         {
@@ -441,24 +480,25 @@
           "ordem": 17,
           "modo": "questao",
           "questao": {
-            "enunciado": "De a≡b (mod m), para inteiro n≥1, o que sempre vale?",
-            "assunto": "Congruências: números com o mesmo resto",
-            "orientacao": "Retome a definição e as condições do problema. Operar congruências e reconhecer limites do cancelamento modular.",
-            "explicacao": "Multiplicar congruências repetidamente preserva o módulo; divisão exige condições adicionais.",
+            "enunciado": "O que acontece com a soma inteira 127+1 em complemento de dois de oito bits?",
+            "assunto": "Inteiros com sinal e complemento de dois",
+            "orientacao": "Volte à condição da regra e confira qual argumento se encaixa nos dados do caso.",
+            "explicacao": "Nos inteiros a soma é 128, mas esse valor está fora da faixa. O padrão truncado não altera a soma matemática.",
+            "exemplo": "Um valor de oito bits precisa representar −5 em complemento de dois. Qual padrão serve? 256 − 5 = 251, cujo binário de oito bits é 11111011.",
             "essencial": true,
             "tipo": "multipla-escolha",
             "alternativas": [
               {
                 "id": "a",
-                "texto": "a/n≡b/n em qualquer caso."
+                "texto": "O resultado 128 é representável nesse formato."
               },
               {
                 "id": "b",
-                "texto": "a=b."
+                "texto": "O resultado matemático é −128."
               },
               {
                 "id": "c",
-                "texto": "aⁿ≡bⁿ (mod m)."
+                "texto": "O resultado inteiro positivo não cabe: ocorre overflow."
               }
             ],
             "gabarito": "c"

@@ -47,6 +47,7 @@ export async function readAdminMetrics() {
 		streak,
 		hints,
 		trails,
+		accessDates,
 	] = await Promise.all([
 		db.$queryRaw<(RankedMetric & { group: "activity" | "point" })[]>`
 			WITH attempts AS (
@@ -133,7 +134,16 @@ export async function readAdminMetrics() {
 		db.$queryRaw<
 			{ name: string }[]
 		>`SELECT name FROM "LearningTrail" WHERE NOT archived ORDER BY name`,
+		db.$queryRaw<CountMetric[]>`
+			SELECT ("startedAt" AT TIME ZONE 'America/Sao_Paulo')::date::text AS label, count(*)::int AS count
+			FROM "AnalyticsSession"
+			WHERE "startedAt" >= (${firstDay}::date::timestamp AT TIME ZONE 'America/Sao_Paulo')
+			GROUP BY label
+		`,
 	]);
+	const accessByDay = new Map(
+		accessDates.map(({ label, count }) => [label, count]),
+	);
 	return {
 		firstDay,
 		today,
@@ -147,5 +157,9 @@ export async function readAdminMetrics() {
 		streak: streak[0]?.best,
 		hints,
 		trails: trails.map(({ name }) => name),
+		accessesByDay: Array.from({ length: 30 }, (_, index) => {
+			const label = dayAt(dayIndex(firstDay) + index);
+			return { label, count: accessByDay.get(label) ?? 0 };
+		}),
 	};
 }

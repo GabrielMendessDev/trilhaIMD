@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ActionButton } from "~/app/_components/action-button";
 import {
 	adminSession,
 	adminSetupAvailable,
@@ -9,8 +7,9 @@ import {
 } from "~/server/admin-auth";
 import { readAdminMetrics } from "~/server/admin-metrics";
 import { pruneAnalytics } from "~/server/analytics";
-import { leaveAdmin } from "./actions";
+import { readFeedbackRatings } from "~/server/product-feedback";
 import { AdminPassword, AdminSetup } from "./admin-setup";
+import { AdminShell } from "./admin-shell";
 import { AdminSignIn } from "./admin-sign-in";
 import { DashboardMetrics } from "./metrics-sections";
 import styles from "./styles.module.css";
@@ -54,55 +53,35 @@ export default async function AdminDashboard({
 	if (credentials.mode === "stored" && senha === "alterar")
 		return <AdminPassword invalid={erro === "senha"} />;
 
-	const data = await readAdminMetrics().catch((error: unknown) => {
-		console.error(
-			"Painel de métricas indisponível.",
-			error instanceof Error ? error.message : "",
-		);
-		return null;
-	});
 	await pruneAnalytics().catch(() =>
 		console.error("Limpeza das métricas indisponível."),
 	);
+	const [metrics, feedback] = await Promise.allSettled([
+		readAdminMetrics(),
+		readFeedbackRatings(),
+	]);
+	const data = metrics.status === "fulfilled" ? metrics.value : null;
 
 	return (
-		<main className={styles.dashboard}>
-			<header className={styles.header}>
-				<div>
-					<h1>Métricas do trilbit</h1>
-					{data && (
-						<p>
-							{date(data.firstDay)} a {date(data.today)} · Horário de Brasília
-						</p>
-					)}
-				</div>
-				<div className={styles.header}>
-					{credentials.mode === "stored" && (
-						<Link className="ui-link" href="/admin/dashboard?senha=alterar">
-							Alterar senha
-						</Link>
-					)}
-					<form action={leaveAdmin}>
-						<ActionButton
-							busyLabel="Saindo…"
-							className="ui-button"
-							data-variant="secondary"
-							type="submit"
-						>
-							Sair do painel
-						</ActionButton>
-					</form>
-				</div>
-			</header>
+		<AdminShell
+			canChangePassword={credentials.mode === "stored"}
+			description={
+				data
+					? `${date(data.firstDay)} a ${date(data.today)} · Horário de Brasília`
+					: undefined
+			}
+			title="Métricas do trilbit"
+		>
 			{senha === "alterada" && <p role="status">Senha alterada.</p>}
-			{!data ? (
+			{!data && (
 				<p className={styles.error} role="alert">
-					Não foi possível consultar as métricas. Confira a conexão com o banco
-					e a migração do painel.
+					Não foi possível consultar os dados de uso.
 				</p>
-			) : (
-				<DashboardMetrics data={data} />
 			)}
-		</main>
+			<DashboardMetrics
+				data={data}
+				feedback={feedback.status === "fulfilled" ? feedback.value : null}
+			/>
+		</AdminShell>
 	);
 }

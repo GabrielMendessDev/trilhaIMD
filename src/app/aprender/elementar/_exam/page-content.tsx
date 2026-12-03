@@ -46,7 +46,7 @@ export default async function ExamPage({
 	const q = exam?.questions[Math.floor(index)];
 	const answered = exam ? Object.keys(exam.answers).length : 0;
 	return (
-		<DashboardLayout active="/aprender">
+		<DashboardLayout active="/aprender" hideProductFeedback>
 			<main className="mx-auto max-w-3xl space-y-6 px-4 py-6">
 				<Link className="ui-link" href={`/aprender/${trail}/plano`}>
 					Voltar às unidades de {trail === "fmc" ? "FMC 1" : "ME"}

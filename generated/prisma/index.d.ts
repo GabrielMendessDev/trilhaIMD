@@ -154,6 +154,11 @@ export type AnalyticsSession = $Result.DefaultSelection<Prisma.$AnalyticsSession
  */
 export type AnalyticsDaily = $Result.DefaultSelection<Prisma.$AnalyticsDailyPayload>
 /**
+ * Model ProductFeedback
+ * 
+ */
+export type ProductFeedback = $Result.DefaultSelection<Prisma.$ProductFeedbackPayload>
+/**
  * Model AdminCredential
  * 
  */
@@ -595,6 +600,16 @@ export class PrismaClient<
     * ```
     */
   get analyticsDaily(): Prisma.AnalyticsDailyDelegate<ExtArgs, ClientOptions>;
+
+  /**
+   * `prisma.productFeedback`: Exposes CRUD operations for the **ProductFeedback** model.
+    * Example usage:
+    * ```ts
+    * // Fetch zero or more ProductFeedbacks
+    * const productFeedbacks = await prisma.productFeedback.findMany()
+    * ```
+    */
+  get productFeedback(): Prisma.ProductFeedbackDelegate<ExtArgs, ClientOptions>;
 
   /**
    * `prisma.adminCredential`: Exposes CRUD operations for the **AdminCredential** model.
@@ -1073,6 +1088,7 @@ export namespace Prisma {
     MeExamAttempt: 'MeExamAttempt',
     AnalyticsSession: 'AnalyticsSession',
     AnalyticsDaily: 'AnalyticsDaily',
+    ProductFeedback: 'ProductFeedback',
     AdminCredential: 'AdminCredential'
   };
 
@@ -1092,7 +1108,7 @@ export namespace Prisma {
       omit: GlobalOmitOptions
     }
     meta: {
-      modelProps: "post" | "account" | "session" | "user" | "verificationToken" | "learningTrail" | "learningCatalogRevision" | "trailPoint" | "learningPointProgress" | "trailPointContent" | "learningActivity" | "learningEntry" | "rpgWallet" | "achievementDefinition" | "userAchievement" | "achievementProgress" | "rpgEvent" | "currencyTransaction" | "shopItem" | "inventoryItem" | "itemUsage" | "rpgQuestionState" | "userStreakProtection" | "studyDay" | "materialReading" | "meExamAttempt" | "analyticsSession" | "analyticsDaily" | "adminCredential"
+      modelProps: "post" | "account" | "session" | "user" | "verificationToken" | "learningTrail" | "learningCatalogRevision" | "trailPoint" | "learningPointProgress" | "trailPointContent" | "learningActivity" | "learningEntry" | "rpgWallet" | "achievementDefinition" | "userAchievement" | "achievementProgress" | "rpgEvent" | "currencyTransaction" | "shopItem" | "inventoryItem" | "itemUsage" | "rpgQuestionState" | "userStreakProtection" | "studyDay" | "materialReading" | "meExamAttempt" | "analyticsSession" | "analyticsDaily" | "productFeedback" | "adminCredential"
       txIsolationLevel: Prisma.TransactionIsolationLevel
     }
     model: {
@@ -3168,6 +3184,80 @@ export namespace Prisma {
           }
         }
       }
+      ProductFeedback: {
+        payload: Prisma.$ProductFeedbackPayload<ExtArgs>
+        fields: Prisma.ProductFeedbackFieldRefs
+        operations: {
+          findUnique: {
+            args: Prisma.ProductFeedbackFindUniqueArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload> | null
+          }
+          findUniqueOrThrow: {
+            args: Prisma.ProductFeedbackFindUniqueOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>
+          }
+          findFirst: {
+            args: Prisma.ProductFeedbackFindFirstArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload> | null
+          }
+          findFirstOrThrow: {
+            args: Prisma.ProductFeedbackFindFirstOrThrowArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>
+          }
+          findMany: {
+            args: Prisma.ProductFeedbackFindManyArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>[]
+          }
+          create: {
+            args: Prisma.ProductFeedbackCreateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>
+          }
+          createMany: {
+            args: Prisma.ProductFeedbackCreateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          createManyAndReturn: {
+            args: Prisma.ProductFeedbackCreateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>[]
+          }
+          delete: {
+            args: Prisma.ProductFeedbackDeleteArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>
+          }
+          update: {
+            args: Prisma.ProductFeedbackUpdateArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>
+          }
+          deleteMany: {
+            args: Prisma.ProductFeedbackDeleteManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateMany: {
+            args: Prisma.ProductFeedbackUpdateManyArgs<ExtArgs>
+            result: BatchPayload
+          }
+          updateManyAndReturn: {
+            args: Prisma.ProductFeedbackUpdateManyAndReturnArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>[]
+          }
+          upsert: {
+            args: Prisma.ProductFeedbackUpsertArgs<ExtArgs>
+            result: $Utils.PayloadToResult<Prisma.$ProductFeedbackPayload>
+          }
+          aggregate: {
+            args: Prisma.ProductFeedbackAggregateArgs<ExtArgs>
+            result: $Utils.Optional<AggregateProductFeedback>
+          }
+          groupBy: {
+            args: Prisma.ProductFeedbackGroupByArgs<ExtArgs>
+            result: $Utils.Optional<ProductFeedbackGroupByOutputType>[]
+          }
+          count: {
+            args: Prisma.ProductFeedbackCountArgs<ExtArgs>
+            result: $Utils.Optional<ProductFeedbackCountAggregateOutputType> | number
+          }
+        }
+      }
       AdminCredential: {
         payload: Prisma.$AdminCredentialPayload<ExtArgs>
         fields: Prisma.AdminCredentialFieldRefs
@@ -3358,6 +3448,7 @@ export namespace Prisma {
     meExamAttempt?: MeExamAttemptOmit
     analyticsSession?: AnalyticsSessionOmit
     analyticsDaily?: AnalyticsDailyOmit
+    productFeedback?: ProductFeedbackOmit
     adminCredential?: AdminCredentialOmit
   }
 
@@ -34825,6 +34916,1035 @@ export namespace Prisma {
 
 
   /**
+   * Model ProductFeedback
+   */
+
+  export type AggregateProductFeedback = {
+    _count: ProductFeedbackCountAggregateOutputType | null
+    _avg: ProductFeedbackAvgAggregateOutputType | null
+    _sum: ProductFeedbackSumAggregateOutputType | null
+    _min: ProductFeedbackMinAggregateOutputType | null
+    _max: ProductFeedbackMaxAggregateOutputType | null
+  }
+
+  export type ProductFeedbackAvgAggregateOutputType = {
+    rating: number | null
+  }
+
+  export type ProductFeedbackSumAggregateOutputType = {
+    rating: number | null
+  }
+
+  export type ProductFeedbackMinAggregateOutputType = {
+    id: string | null
+    title: string | null
+    message: string | null
+    rating: number | null
+    createdAt: Date | null
+  }
+
+  export type ProductFeedbackMaxAggregateOutputType = {
+    id: string | null
+    title: string | null
+    message: string | null
+    rating: number | null
+    createdAt: Date | null
+  }
+
+  export type ProductFeedbackCountAggregateOutputType = {
+    id: number
+    title: number
+    message: number
+    rating: number
+    createdAt: number
+    _all: number
+  }
+
+
+  export type ProductFeedbackAvgAggregateInputType = {
+    rating?: true
+  }
+
+  export type ProductFeedbackSumAggregateInputType = {
+    rating?: true
+  }
+
+  export type ProductFeedbackMinAggregateInputType = {
+    id?: true
+    title?: true
+    message?: true
+    rating?: true
+    createdAt?: true
+  }
+
+  export type ProductFeedbackMaxAggregateInputType = {
+    id?: true
+    title?: true
+    message?: true
+    rating?: true
+    createdAt?: true
+  }
+
+  export type ProductFeedbackCountAggregateInputType = {
+    id?: true
+    title?: true
+    message?: true
+    rating?: true
+    createdAt?: true
+    _all?: true
+  }
+
+  export type ProductFeedbackAggregateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which ProductFeedback to aggregate.
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of ProductFeedbacks to fetch.
+     */
+    orderBy?: ProductFeedbackOrderByWithRelationInput | ProductFeedbackOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the start position
+     */
+    cursor?: ProductFeedbackWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` ProductFeedbacks from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` ProductFeedbacks.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Count returned ProductFeedbacks
+    **/
+    _count?: true | ProductFeedbackCountAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to average
+    **/
+    _avg?: ProductFeedbackAvgAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to sum
+    **/
+    _sum?: ProductFeedbackSumAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the minimum value
+    **/
+    _min?: ProductFeedbackMinAggregateInputType
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/aggregations Aggregation Docs}
+     * 
+     * Select which fields to find the maximum value
+    **/
+    _max?: ProductFeedbackMaxAggregateInputType
+  }
+
+  export type GetProductFeedbackAggregateType<T extends ProductFeedbackAggregateArgs> = {
+        [P in keyof T & keyof AggregateProductFeedback]: P extends '_count' | 'count'
+      ? T[P] extends true
+        ? number
+        : GetScalarType<T[P], AggregateProductFeedback[P]>
+      : GetScalarType<T[P], AggregateProductFeedback[P]>
+  }
+
+
+
+
+  export type ProductFeedbackGroupByArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    where?: ProductFeedbackWhereInput
+    orderBy?: ProductFeedbackOrderByWithAggregationInput | ProductFeedbackOrderByWithAggregationInput[]
+    by: ProductFeedbackScalarFieldEnum[] | ProductFeedbackScalarFieldEnum
+    having?: ProductFeedbackScalarWhereWithAggregatesInput
+    take?: number
+    skip?: number
+    _count?: ProductFeedbackCountAggregateInputType | true
+    _avg?: ProductFeedbackAvgAggregateInputType
+    _sum?: ProductFeedbackSumAggregateInputType
+    _min?: ProductFeedbackMinAggregateInputType
+    _max?: ProductFeedbackMaxAggregateInputType
+  }
+
+  export type ProductFeedbackGroupByOutputType = {
+    id: string
+    title: string
+    message: string
+    rating: number
+    createdAt: Date
+    _count: ProductFeedbackCountAggregateOutputType | null
+    _avg: ProductFeedbackAvgAggregateOutputType | null
+    _sum: ProductFeedbackSumAggregateOutputType | null
+    _min: ProductFeedbackMinAggregateOutputType | null
+    _max: ProductFeedbackMaxAggregateOutputType | null
+  }
+
+  type GetProductFeedbackGroupByPayload<T extends ProductFeedbackGroupByArgs> = Prisma.PrismaPromise<
+    Array<
+      PickEnumerable<ProductFeedbackGroupByOutputType, T['by']> &
+        {
+          [P in ((keyof T) & (keyof ProductFeedbackGroupByOutputType))]: P extends '_count'
+            ? T[P] extends boolean
+              ? number
+              : GetScalarType<T[P], ProductFeedbackGroupByOutputType[P]>
+            : GetScalarType<T[P], ProductFeedbackGroupByOutputType[P]>
+        }
+      >
+    >
+
+
+  export type ProductFeedbackSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    title?: boolean
+    message?: boolean
+    rating?: boolean
+    createdAt?: boolean
+  }, ExtArgs["result"]["productFeedback"]>
+
+  export type ProductFeedbackSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    title?: boolean
+    message?: boolean
+    rating?: boolean
+    createdAt?: boolean
+  }, ExtArgs["result"]["productFeedback"]>
+
+  export type ProductFeedbackSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
+    id?: boolean
+    title?: boolean
+    message?: boolean
+    rating?: boolean
+    createdAt?: boolean
+  }, ExtArgs["result"]["productFeedback"]>
+
+  export type ProductFeedbackSelectScalar = {
+    id?: boolean
+    title?: boolean
+    message?: boolean
+    rating?: boolean
+    createdAt?: boolean
+  }
+
+  export type ProductFeedbackOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "title" | "message" | "rating" | "createdAt", ExtArgs["result"]["productFeedback"]>
+
+  export type $ProductFeedbackPayload<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    name: "ProductFeedback"
+    objects: {}
+    scalars: $Extensions.GetPayloadResult<{
+      id: string
+      title: string
+      message: string
+      rating: number
+      createdAt: Date
+    }, ExtArgs["result"]["productFeedback"]>
+    composites: {}
+  }
+
+  type ProductFeedbackGetPayload<S extends boolean | null | undefined | ProductFeedbackDefaultArgs> = $Result.GetResult<Prisma.$ProductFeedbackPayload, S>
+
+  type ProductFeedbackCountArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> =
+    Omit<ProductFeedbackFindManyArgs, 'select' | 'include' | 'distinct' | 'omit'> & {
+      select?: ProductFeedbackCountAggregateInputType | true
+    }
+
+  export interface ProductFeedbackDelegate<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs, GlobalOmitOptions = {}> {
+    [K: symbol]: { types: Prisma.TypeMap<ExtArgs>['model']['ProductFeedback'], meta: { name: 'ProductFeedback' } }
+    /**
+     * Find zero or one ProductFeedback that matches the filter.
+     * @param {ProductFeedbackFindUniqueArgs} args - Arguments to find a ProductFeedback
+     * @example
+     * // Get one ProductFeedback
+     * const productFeedback = await prisma.productFeedback.findUnique({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUnique<T extends ProductFeedbackFindUniqueArgs>(args: SelectSubset<T, ProductFeedbackFindUniqueArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "findUnique", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find one ProductFeedback that matches the filter or throw an error with `error.code='P2025'`
+     * if no matches were found.
+     * @param {ProductFeedbackFindUniqueOrThrowArgs} args - Arguments to find a ProductFeedback
+     * @example
+     * // Get one ProductFeedback
+     * const productFeedback = await prisma.productFeedback.findUniqueOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findUniqueOrThrow<T extends ProductFeedbackFindUniqueOrThrowArgs>(args: SelectSubset<T, ProductFeedbackFindUniqueOrThrowArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find the first ProductFeedback that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackFindFirstArgs} args - Arguments to find a ProductFeedback
+     * @example
+     * // Get one ProductFeedback
+     * const productFeedback = await prisma.productFeedback.findFirst({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirst<T extends ProductFeedbackFindFirstArgs>(args?: SelectSubset<T, ProductFeedbackFindFirstArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "findFirst", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find the first ProductFeedback that matches the filter or
+     * throw `PrismaKnownClientError` with `P2025` code if no matches were found.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackFindFirstOrThrowArgs} args - Arguments to find a ProductFeedback
+     * @example
+     * // Get one ProductFeedback
+     * const productFeedback = await prisma.productFeedback.findFirstOrThrow({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     */
+    findFirstOrThrow<T extends ProductFeedbackFindFirstOrThrowArgs>(args?: SelectSubset<T, ProductFeedbackFindFirstOrThrowArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "findFirstOrThrow", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Find zero or more ProductFeedbacks that matches the filter.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackFindManyArgs} args - Arguments to filter and select certain fields only.
+     * @example
+     * // Get all ProductFeedbacks
+     * const productFeedbacks = await prisma.productFeedback.findMany()
+     * 
+     * // Get first 10 ProductFeedbacks
+     * const productFeedbacks = await prisma.productFeedback.findMany({ take: 10 })
+     * 
+     * // Only select the `id`
+     * const productFeedbackWithIdOnly = await prisma.productFeedback.findMany({ select: { id: true } })
+     * 
+     */
+    findMany<T extends ProductFeedbackFindManyArgs>(args?: SelectSubset<T, ProductFeedbackFindManyArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "findMany", GlobalOmitOptions>>
+
+    /**
+     * Create a ProductFeedback.
+     * @param {ProductFeedbackCreateArgs} args - Arguments to create a ProductFeedback.
+     * @example
+     * // Create one ProductFeedback
+     * const ProductFeedback = await prisma.productFeedback.create({
+     *   data: {
+     *     // ... data to create a ProductFeedback
+     *   }
+     * })
+     * 
+     */
+    create<T extends ProductFeedbackCreateArgs>(args: SelectSubset<T, ProductFeedbackCreateArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "create", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Create many ProductFeedbacks.
+     * @param {ProductFeedbackCreateManyArgs} args - Arguments to create many ProductFeedbacks.
+     * @example
+     * // Create many ProductFeedbacks
+     * const productFeedback = await prisma.productFeedback.createMany({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     *     
+     */
+    createMany<T extends ProductFeedbackCreateManyArgs>(args?: SelectSubset<T, ProductFeedbackCreateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Create many ProductFeedbacks and returns the data saved in the database.
+     * @param {ProductFeedbackCreateManyAndReturnArgs} args - Arguments to create many ProductFeedbacks.
+     * @example
+     * // Create many ProductFeedbacks
+     * const productFeedback = await prisma.productFeedback.createManyAndReturn({
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Create many ProductFeedbacks and only return the `id`
+     * const productFeedbackWithIdOnly = await prisma.productFeedback.createManyAndReturn({
+     *   select: { id: true },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    createManyAndReturn<T extends ProductFeedbackCreateManyAndReturnArgs>(args?: SelectSubset<T, ProductFeedbackCreateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "createManyAndReturn", GlobalOmitOptions>>
+
+    /**
+     * Delete a ProductFeedback.
+     * @param {ProductFeedbackDeleteArgs} args - Arguments to delete one ProductFeedback.
+     * @example
+     * // Delete one ProductFeedback
+     * const ProductFeedback = await prisma.productFeedback.delete({
+     *   where: {
+     *     // ... filter to delete one ProductFeedback
+     *   }
+     * })
+     * 
+     */
+    delete<T extends ProductFeedbackDeleteArgs>(args: SelectSubset<T, ProductFeedbackDeleteArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "delete", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Update one ProductFeedback.
+     * @param {ProductFeedbackUpdateArgs} args - Arguments to update one ProductFeedback.
+     * @example
+     * // Update one ProductFeedback
+     * const productFeedback = await prisma.productFeedback.update({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    update<T extends ProductFeedbackUpdateArgs>(args: SelectSubset<T, ProductFeedbackUpdateArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "update", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+    /**
+     * Delete zero or more ProductFeedbacks.
+     * @param {ProductFeedbackDeleteManyArgs} args - Arguments to filter ProductFeedbacks to delete.
+     * @example
+     * // Delete a few ProductFeedbacks
+     * const { count } = await prisma.productFeedback.deleteMany({
+     *   where: {
+     *     // ... provide filter here
+     *   }
+     * })
+     * 
+     */
+    deleteMany<T extends ProductFeedbackDeleteManyArgs>(args?: SelectSubset<T, ProductFeedbackDeleteManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more ProductFeedbacks.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackUpdateManyArgs} args - Arguments to update one or more rows.
+     * @example
+     * // Update many ProductFeedbacks
+     * const productFeedback = await prisma.productFeedback.updateMany({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: {
+     *     // ... provide data here
+     *   }
+     * })
+     * 
+     */
+    updateMany<T extends ProductFeedbackUpdateManyArgs>(args: SelectSubset<T, ProductFeedbackUpdateManyArgs<ExtArgs>>): Prisma.PrismaPromise<BatchPayload>
+
+    /**
+     * Update zero or more ProductFeedbacks and returns the data updated in the database.
+     * @param {ProductFeedbackUpdateManyAndReturnArgs} args - Arguments to update many ProductFeedbacks.
+     * @example
+     * // Update many ProductFeedbacks
+     * const productFeedback = await prisma.productFeedback.updateManyAndReturn({
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * 
+     * // Update zero or more ProductFeedbacks and only return the `id`
+     * const productFeedbackWithIdOnly = await prisma.productFeedback.updateManyAndReturn({
+     *   select: { id: true },
+     *   where: {
+     *     // ... provide filter here
+     *   },
+     *   data: [
+     *     // ... provide data here
+     *   ]
+     * })
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * 
+     */
+    updateManyAndReturn<T extends ProductFeedbackUpdateManyAndReturnArgs>(args: SelectSubset<T, ProductFeedbackUpdateManyAndReturnArgs<ExtArgs>>): Prisma.PrismaPromise<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "updateManyAndReturn", GlobalOmitOptions>>
+
+    /**
+     * Create or update one ProductFeedback.
+     * @param {ProductFeedbackUpsertArgs} args - Arguments to update or create a ProductFeedback.
+     * @example
+     * // Update or create a ProductFeedback
+     * const productFeedback = await prisma.productFeedback.upsert({
+     *   create: {
+     *     // ... data to create a ProductFeedback
+     *   },
+     *   update: {
+     *     // ... in case it already exists, update
+     *   },
+     *   where: {
+     *     // ... the filter for the ProductFeedback we want to update
+     *   }
+     * })
+     */
+    upsert<T extends ProductFeedbackUpsertArgs>(args: SelectSubset<T, ProductFeedbackUpsertArgs<ExtArgs>>): Prisma__ProductFeedbackClient<$Result.GetResult<Prisma.$ProductFeedbackPayload<ExtArgs>, T, "upsert", GlobalOmitOptions>, never, ExtArgs, GlobalOmitOptions>
+
+
+    /**
+     * Count the number of ProductFeedbacks.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackCountArgs} args - Arguments to filter ProductFeedbacks to count.
+     * @example
+     * // Count the number of ProductFeedbacks
+     * const count = await prisma.productFeedback.count({
+     *   where: {
+     *     // ... the filter for the ProductFeedbacks we want to count
+     *   }
+     * })
+    **/
+    count<T extends ProductFeedbackCountArgs>(
+      args?: Subset<T, ProductFeedbackCountArgs>,
+    ): Prisma.PrismaPromise<
+      T extends $Utils.Record<'select', any>
+        ? T['select'] extends true
+          ? number
+          : GetScalarType<T['select'], ProductFeedbackCountAggregateOutputType>
+        : number
+    >
+
+    /**
+     * Allows you to perform aggregations operations on a ProductFeedback.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackAggregateArgs} args - Select which aggregations you would like to apply and on what fields.
+     * @example
+     * // Ordered by age ascending
+     * // Where email contains prisma.io
+     * // Limited to the 10 users
+     * const aggregations = await prisma.user.aggregate({
+     *   _avg: {
+     *     age: true,
+     *   },
+     *   where: {
+     *     email: {
+     *       contains: "prisma.io",
+     *     },
+     *   },
+     *   orderBy: {
+     *     age: "asc",
+     *   },
+     *   take: 10,
+     * })
+    **/
+    aggregate<T extends ProductFeedbackAggregateArgs>(args: Subset<T, ProductFeedbackAggregateArgs>): Prisma.PrismaPromise<GetProductFeedbackAggregateType<T>>
+
+    /**
+     * Group by ProductFeedback.
+     * Note, that providing `undefined` is treated as the value not being there.
+     * Read more here: https://pris.ly/d/null-undefined
+     * @param {ProductFeedbackGroupByArgs} args - Group by arguments.
+     * @example
+     * // Group by city, order by createdAt, get count
+     * const result = await prisma.user.groupBy({
+     *   by: ['city', 'createdAt'],
+     *   orderBy: {
+     *     createdAt: true
+     *   },
+     *   _count: {
+     *     _all: true
+     *   },
+     * })
+     * 
+    **/
+    groupBy<
+      T extends ProductFeedbackGroupByArgs,
+      HasSelectOrTake extends Or<
+        Extends<'skip', Keys<T>>,
+        Extends<'take', Keys<T>>
+      >,
+      OrderByArg extends True extends HasSelectOrTake
+        ? { orderBy: ProductFeedbackGroupByArgs['orderBy'] }
+        : { orderBy?: ProductFeedbackGroupByArgs['orderBy'] },
+      OrderFields extends ExcludeUnderscoreKeys<Keys<MaybeTupleToUnion<T['orderBy']>>>,
+      ByFields extends MaybeTupleToUnion<T['by']>,
+      ByValid extends Has<ByFields, OrderFields>,
+      HavingFields extends GetHavingFields<T['having']>,
+      HavingValid extends Has<ByFields, HavingFields>,
+      ByEmpty extends T['by'] extends never[] ? True : False,
+      InputErrors extends ByEmpty extends True
+      ? `Error: "by" must not be empty.`
+      : HavingValid extends False
+      ? {
+          [P in HavingFields]: P extends ByFields
+            ? never
+            : P extends string
+            ? `Error: Field "${P}" used in "having" needs to be provided in "by".`
+            : [
+                Error,
+                'Field ',
+                P,
+                ` in "having" needs to be provided in "by"`,
+              ]
+        }[HavingFields]
+      : 'take' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "take", you also need to provide "orderBy"'
+      : 'skip' extends Keys<T>
+      ? 'orderBy' extends Keys<T>
+        ? ByValid extends True
+          ? {}
+          : {
+              [P in OrderFields]: P extends ByFields
+                ? never
+                : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+            }[OrderFields]
+        : 'Error: If you provide "skip", you also need to provide "orderBy"'
+      : ByValid extends True
+      ? {}
+      : {
+          [P in OrderFields]: P extends ByFields
+            ? never
+            : `Error: Field "${P}" in "orderBy" needs to be provided in "by"`
+        }[OrderFields]
+    >(args: SubsetIntersection<T, ProductFeedbackGroupByArgs, OrderByArg> & InputErrors): {} extends InputErrors ? GetProductFeedbackGroupByPayload<T> : Prisma.PrismaPromise<InputErrors>
+  /**
+   * Fields of the ProductFeedback model
+   */
+  readonly fields: ProductFeedbackFieldRefs;
+  }
+
+  /**
+   * The delegate class that acts as a "Promise-like" for ProductFeedback.
+   * Why is this prefixed with `Prisma__`?
+   * Because we want to prevent naming conflicts as mentioned in
+   * https://github.com/prisma/prisma-client-js/issues/707
+   */
+  export interface Prisma__ProductFeedbackClient<T, Null = never, ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
+    readonly [Symbol.toStringTag]: "PrismaPromise"
+    /**
+     * Attaches callbacks for the resolution and/or rejection of the Promise.
+     * @param onfulfilled The callback to execute when the Promise is resolved.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of which ever callback is executed.
+     */
+    then<TResult1 = T, TResult2 = never>(onfulfilled?: ((value: T) => TResult1 | PromiseLike<TResult1>) | undefined | null, onrejected?: ((reason: any) => TResult2 | PromiseLike<TResult2>) | undefined | null): $Utils.JsPromise<TResult1 | TResult2>
+    /**
+     * Attaches a callback for only the rejection of the Promise.
+     * @param onrejected The callback to execute when the Promise is rejected.
+     * @returns A Promise for the completion of the callback.
+     */
+    catch<TResult = never>(onrejected?: ((reason: any) => TResult | PromiseLike<TResult>) | undefined | null): $Utils.JsPromise<T | TResult>
+    /**
+     * Attaches a callback that is invoked when the Promise is settled (fulfilled or rejected). The
+     * resolved value cannot be modified from the callback.
+     * @param onfinally The callback to execute when the Promise is settled (fulfilled or rejected).
+     * @returns A Promise for the completion of the callback.
+     */
+    finally(onfinally?: (() => void) | undefined | null): $Utils.JsPromise<T>
+  }
+
+
+
+
+  /**
+   * Fields of the ProductFeedback model
+   */
+  interface ProductFeedbackFieldRefs {
+    readonly id: FieldRef<"ProductFeedback", 'String'>
+    readonly title: FieldRef<"ProductFeedback", 'String'>
+    readonly message: FieldRef<"ProductFeedback", 'String'>
+    readonly rating: FieldRef<"ProductFeedback", 'Int'>
+    readonly createdAt: FieldRef<"ProductFeedback", 'DateTime'>
+  }
+    
+
+  // Custom InputTypes
+  /**
+   * ProductFeedback findUnique
+   */
+  export type ProductFeedbackFindUniqueArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * Filter, which ProductFeedback to fetch.
+     */
+    where: ProductFeedbackWhereUniqueInput
+  }
+
+  /**
+   * ProductFeedback findUniqueOrThrow
+   */
+  export type ProductFeedbackFindUniqueOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * Filter, which ProductFeedback to fetch.
+     */
+    where: ProductFeedbackWhereUniqueInput
+  }
+
+  /**
+   * ProductFeedback findFirst
+   */
+  export type ProductFeedbackFindFirstArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * Filter, which ProductFeedback to fetch.
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of ProductFeedbacks to fetch.
+     */
+    orderBy?: ProductFeedbackOrderByWithRelationInput | ProductFeedbackOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for ProductFeedbacks.
+     */
+    cursor?: ProductFeedbackWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` ProductFeedbacks from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` ProductFeedbacks.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of ProductFeedbacks.
+     */
+    distinct?: ProductFeedbackScalarFieldEnum | ProductFeedbackScalarFieldEnum[]
+  }
+
+  /**
+   * ProductFeedback findFirstOrThrow
+   */
+  export type ProductFeedbackFindFirstOrThrowArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * Filter, which ProductFeedback to fetch.
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of ProductFeedbacks to fetch.
+     */
+    orderBy?: ProductFeedbackOrderByWithRelationInput | ProductFeedbackOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for searching for ProductFeedbacks.
+     */
+    cursor?: ProductFeedbackWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` ProductFeedbacks from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` ProductFeedbacks.
+     */
+    skip?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/distinct Distinct Docs}
+     * 
+     * Filter by unique combinations of ProductFeedbacks.
+     */
+    distinct?: ProductFeedbackScalarFieldEnum | ProductFeedbackScalarFieldEnum[]
+  }
+
+  /**
+   * ProductFeedback findMany
+   */
+  export type ProductFeedbackFindManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * Filter, which ProductFeedbacks to fetch.
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/sorting Sorting Docs}
+     * 
+     * Determine the order of ProductFeedbacks to fetch.
+     */
+    orderBy?: ProductFeedbackOrderByWithRelationInput | ProductFeedbackOrderByWithRelationInput[]
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination#cursor-based-pagination Cursor Docs}
+     * 
+     * Sets the position for listing ProductFeedbacks.
+     */
+    cursor?: ProductFeedbackWhereUniqueInput
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Take `±n` ProductFeedbacks from the position of the cursor.
+     */
+    take?: number
+    /**
+     * {@link https://www.prisma.io/docs/concepts/components/prisma-client/pagination Pagination Docs}
+     * 
+     * Skip the first `n` ProductFeedbacks.
+     */
+    skip?: number
+    distinct?: ProductFeedbackScalarFieldEnum | ProductFeedbackScalarFieldEnum[]
+  }
+
+  /**
+   * ProductFeedback create
+   */
+  export type ProductFeedbackCreateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * The data needed to create a ProductFeedback.
+     */
+    data: XOR<ProductFeedbackCreateInput, ProductFeedbackUncheckedCreateInput>
+  }
+
+  /**
+   * ProductFeedback createMany
+   */
+  export type ProductFeedbackCreateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to create many ProductFeedbacks.
+     */
+    data: ProductFeedbackCreateManyInput | ProductFeedbackCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * ProductFeedback createManyAndReturn
+   */
+  export type ProductFeedbackCreateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelectCreateManyAndReturn<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * The data used to create many ProductFeedbacks.
+     */
+    data: ProductFeedbackCreateManyInput | ProductFeedbackCreateManyInput[]
+    skipDuplicates?: boolean
+  }
+
+  /**
+   * ProductFeedback update
+   */
+  export type ProductFeedbackUpdateArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * The data needed to update a ProductFeedback.
+     */
+    data: XOR<ProductFeedbackUpdateInput, ProductFeedbackUncheckedUpdateInput>
+    /**
+     * Choose, which ProductFeedback to update.
+     */
+    where: ProductFeedbackWhereUniqueInput
+  }
+
+  /**
+   * ProductFeedback updateMany
+   */
+  export type ProductFeedbackUpdateManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * The data used to update ProductFeedbacks.
+     */
+    data: XOR<ProductFeedbackUpdateManyMutationInput, ProductFeedbackUncheckedUpdateManyInput>
+    /**
+     * Filter which ProductFeedbacks to update
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * Limit how many ProductFeedbacks to update.
+     */
+    limit?: number
+  }
+
+  /**
+   * ProductFeedback updateManyAndReturn
+   */
+  export type ProductFeedbackUpdateManyAndReturnArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelectUpdateManyAndReturn<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * The data used to update ProductFeedbacks.
+     */
+    data: XOR<ProductFeedbackUpdateManyMutationInput, ProductFeedbackUncheckedUpdateManyInput>
+    /**
+     * Filter which ProductFeedbacks to update
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * Limit how many ProductFeedbacks to update.
+     */
+    limit?: number
+  }
+
+  /**
+   * ProductFeedback upsert
+   */
+  export type ProductFeedbackUpsertArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * The filter to search for the ProductFeedback to update in case it exists.
+     */
+    where: ProductFeedbackWhereUniqueInput
+    /**
+     * In case the ProductFeedback found by the `where` argument doesn't exist, create a new ProductFeedback with this data.
+     */
+    create: XOR<ProductFeedbackCreateInput, ProductFeedbackUncheckedCreateInput>
+    /**
+     * In case the ProductFeedback was found with the provided `where` argument, update it with this data.
+     */
+    update: XOR<ProductFeedbackUpdateInput, ProductFeedbackUncheckedUpdateInput>
+  }
+
+  /**
+   * ProductFeedback delete
+   */
+  export type ProductFeedbackDeleteArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+    /**
+     * Filter which ProductFeedback to delete.
+     */
+    where: ProductFeedbackWhereUniqueInput
+  }
+
+  /**
+   * ProductFeedback deleteMany
+   */
+  export type ProductFeedbackDeleteManyArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Filter which ProductFeedbacks to delete
+     */
+    where?: ProductFeedbackWhereInput
+    /**
+     * Limit how many ProductFeedbacks to delete.
+     */
+    limit?: number
+  }
+
+  /**
+   * ProductFeedback without action
+   */
+  export type ProductFeedbackDefaultArgs<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
+    /**
+     * Select specific fields to fetch from the ProductFeedback
+     */
+    select?: ProductFeedbackSelect<ExtArgs> | null
+    /**
+     * Omit specific fields from the ProductFeedback
+     */
+    omit?: ProductFeedbackOmit<ExtArgs> | null
+  }
+
+
+  /**
    * Model AdminCredential
    */
 
@@ -36176,6 +37296,17 @@ export namespace Prisma {
   };
 
   export type AnalyticsDailyScalarFieldEnum = (typeof AnalyticsDailyScalarFieldEnum)[keyof typeof AnalyticsDailyScalarFieldEnum]
+
+
+  export const ProductFeedbackScalarFieldEnum: {
+    id: 'id',
+    title: 'title',
+    message: 'message',
+    rating: 'rating',
+    createdAt: 'createdAt'
+  };
+
+  export type ProductFeedbackScalarFieldEnum = (typeof ProductFeedbackScalarFieldEnum)[keyof typeof ProductFeedbackScalarFieldEnum]
 
 
   export const AdminCredentialScalarFieldEnum: {
@@ -38113,6 +39244,60 @@ export namespace Prisma {
     total?: BigIntWithAggregatesFilter<"AnalyticsDaily"> | bigint | number
   }
 
+  export type ProductFeedbackWhereInput = {
+    AND?: ProductFeedbackWhereInput | ProductFeedbackWhereInput[]
+    OR?: ProductFeedbackWhereInput[]
+    NOT?: ProductFeedbackWhereInput | ProductFeedbackWhereInput[]
+    id?: UuidFilter<"ProductFeedback"> | string
+    title?: StringFilter<"ProductFeedback"> | string
+    message?: StringFilter<"ProductFeedback"> | string
+    rating?: IntFilter<"ProductFeedback"> | number
+    createdAt?: DateTimeFilter<"ProductFeedback"> | Date | string
+  }
+
+  export type ProductFeedbackOrderByWithRelationInput = {
+    id?: SortOrder
+    title?: SortOrder
+    message?: SortOrder
+    rating?: SortOrder
+    createdAt?: SortOrder
+  }
+
+  export type ProductFeedbackWhereUniqueInput = Prisma.AtLeast<{
+    id?: string
+    AND?: ProductFeedbackWhereInput | ProductFeedbackWhereInput[]
+    OR?: ProductFeedbackWhereInput[]
+    NOT?: ProductFeedbackWhereInput | ProductFeedbackWhereInput[]
+    title?: StringFilter<"ProductFeedback"> | string
+    message?: StringFilter<"ProductFeedback"> | string
+    rating?: IntFilter<"ProductFeedback"> | number
+    createdAt?: DateTimeFilter<"ProductFeedback"> | Date | string
+  }, "id">
+
+  export type ProductFeedbackOrderByWithAggregationInput = {
+    id?: SortOrder
+    title?: SortOrder
+    message?: SortOrder
+    rating?: SortOrder
+    createdAt?: SortOrder
+    _count?: ProductFeedbackCountOrderByAggregateInput
+    _avg?: ProductFeedbackAvgOrderByAggregateInput
+    _max?: ProductFeedbackMaxOrderByAggregateInput
+    _min?: ProductFeedbackMinOrderByAggregateInput
+    _sum?: ProductFeedbackSumOrderByAggregateInput
+  }
+
+  export type ProductFeedbackScalarWhereWithAggregatesInput = {
+    AND?: ProductFeedbackScalarWhereWithAggregatesInput | ProductFeedbackScalarWhereWithAggregatesInput[]
+    OR?: ProductFeedbackScalarWhereWithAggregatesInput[]
+    NOT?: ProductFeedbackScalarWhereWithAggregatesInput | ProductFeedbackScalarWhereWithAggregatesInput[]
+    id?: UuidWithAggregatesFilter<"ProductFeedback"> | string
+    title?: StringWithAggregatesFilter<"ProductFeedback"> | string
+    message?: StringWithAggregatesFilter<"ProductFeedback"> | string
+    rating?: IntWithAggregatesFilter<"ProductFeedback"> | number
+    createdAt?: DateTimeWithAggregatesFilter<"ProductFeedback"> | Date | string
+  }
+
   export type AdminCredentialWhereInput = {
     AND?: AdminCredentialWhereInput | AdminCredentialWhereInput[]
     OR?: AdminCredentialWhereInput[]
@@ -39899,6 +41084,62 @@ export namespace Prisma {
     total?: BigIntFieldUpdateOperationsInput | bigint | number
   }
 
+  export type ProductFeedbackCreateInput = {
+    id: string
+    title: string
+    message: string
+    rating: number
+    createdAt?: Date | string
+  }
+
+  export type ProductFeedbackUncheckedCreateInput = {
+    id: string
+    title: string
+    message: string
+    rating: number
+    createdAt?: Date | string
+  }
+
+  export type ProductFeedbackUpdateInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    message?: StringFieldUpdateOperationsInput | string
+    rating?: IntFieldUpdateOperationsInput | number
+    createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type ProductFeedbackUncheckedUpdateInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    message?: StringFieldUpdateOperationsInput | string
+    rating?: IntFieldUpdateOperationsInput | number
+    createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type ProductFeedbackCreateManyInput = {
+    id: string
+    title: string
+    message: string
+    rating: number
+    createdAt?: Date | string
+  }
+
+  export type ProductFeedbackUpdateManyMutationInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    message?: StringFieldUpdateOperationsInput | string
+    rating?: IntFieldUpdateOperationsInput | number
+    createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
+  export type ProductFeedbackUncheckedUpdateManyInput = {
+    id?: StringFieldUpdateOperationsInput | string
+    title?: StringFieldUpdateOperationsInput | string
+    message?: StringFieldUpdateOperationsInput | string
+    rating?: IntFieldUpdateOperationsInput | number
+    createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
+  }
+
   export type AdminCredentialCreateInput = {
     id?: number
     username: string
@@ -41531,6 +42772,38 @@ export namespace Prisma {
   export type AnalyticsDailySumOrderByAggregateInput = {
     count?: SortOrder
     total?: SortOrder
+  }
+
+  export type ProductFeedbackCountOrderByAggregateInput = {
+    id?: SortOrder
+    title?: SortOrder
+    message?: SortOrder
+    rating?: SortOrder
+    createdAt?: SortOrder
+  }
+
+  export type ProductFeedbackAvgOrderByAggregateInput = {
+    rating?: SortOrder
+  }
+
+  export type ProductFeedbackMaxOrderByAggregateInput = {
+    id?: SortOrder
+    title?: SortOrder
+    message?: SortOrder
+    rating?: SortOrder
+    createdAt?: SortOrder
+  }
+
+  export type ProductFeedbackMinOrderByAggregateInput = {
+    id?: SortOrder
+    title?: SortOrder
+    message?: SortOrder
+    rating?: SortOrder
+    createdAt?: SortOrder
+  }
+
+  export type ProductFeedbackSumOrderByAggregateInput = {
+    rating?: SortOrder
   }
 
   export type AdminCredentialCountOrderByAggregateInput = {

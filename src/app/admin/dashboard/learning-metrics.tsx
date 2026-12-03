@@ -104,6 +104,25 @@ export function LearningMetrics({ data }: { data: Metrics }) {
 					</details>
 				);
 			})}
+			<details className={styles.disclosure}>
+				<summary>Ver todos os pontos e atividades</summary>
+				<Table
+					labels={["Conteúdo", "Tipo", ...accuracyLabels.slice(1)]}
+					name="Desempenho detalhado por ponto e atividade"
+					rows={data.rankings.map((row) => [
+						<span key={`${row.group}-${row.id}`}>
+							{row.title}
+							<small>
+								{row.trail} · Ponto {row.point}
+							</small>
+						</span>,
+						row.group === "activity" ? "Atividade" : "Ponto",
+						percentage.format(row.correct / row.samples),
+						format.format(row.correct),
+						format.format(row.samples),
+					])}
+				/>
+			</details>
 			<details className={styles.disclosure} open>
 				<summary>Tempo médio de resposta por questão</summary>
 				<Table

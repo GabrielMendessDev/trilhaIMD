@@ -21,11 +21,15 @@ type IconName =
 	| "arrow"
 	| "layers"
 	| "chart"
+	| "message"
 	| "trophy"
 	| "flag"
 	| "book";
 
 const paths: Record<IconName, ReactNode> = {
+	message: (
+		<path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 3v-3a2 2 0 0 1-1-2V6a2 2 0 0 1 2-2Zm3 5h8m-8 4h5" />
+	),
 	layers: (
 		<g fill="currentColor" stroke="none">
 			<path d="M2 8.5 11 3a2 2 0 0 1 2 0l9 5.5-9 5.1a2 2 0 0 1-2 0Z" />

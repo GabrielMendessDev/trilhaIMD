@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "~/app/_components/action-link";
 import { CourseChapters } from "~/app/_components/course-chapters";
 import {
@@ -8,7 +9,7 @@ import {
 import { JourneyBanner } from "~/app/_components/journey-banner";
 import { UnlockEffect } from "~/app/_components/reward-effects";
 import { TrailSymbol } from "~/app/_components/trail-symbol";
-import { fmcLegacyLength, fmcStepsPerUnit } from "~/domain/fmc-curriculum";
+import { fmcStepsPerUnit } from "~/domain/fmc-curriculum";
 import { auth } from "~/server/auth";
 import {
 	getLearningProgress,
@@ -18,7 +19,15 @@ import {
 import { stagesByTrail } from "./_etapa/stages";
 import { TrailDiagram } from "./trail-diagram";
 import { TrailMap } from "./trail-map";
-import { trailMapHref, trails } from "./trails";
+import { trailMapHref, trails, visibleTrailLength } from "./trails";
+
+export const metadata: Metadata = {
+	title: "Trilhas de estudo",
+	description:
+		"Escolha uma trilha, acompanhe a sequência das lições e pratique com os exercícios de Matemática Elementar e FMC 1 no trilbit.",
+	alternates: { canonical: "/aprender" },
+};
+
 export default async function AprenderPage({
 	searchParams,
 }: {
@@ -46,9 +55,10 @@ export default async function AprenderPage({
 		progress,
 		trail.id,
 	);
+	const visibleLength = visibleTrailLength(trail, published.length);
 	const mapTrail =
-		trail.id === "fmc" && published.length === fmcLegacyLength
-			? { ...trail, positions: trail.positions.slice(0, fmcLegacyLength) }
+		trail.id === "fmc" && visibleLength < trail.positions.length
+			? { ...trail, positions: trail.positions.slice(0, visibleLength) }
 			: trail;
 	const fmcUnitSize = fmcStepsPerUnit(published.length);
 	const selected =

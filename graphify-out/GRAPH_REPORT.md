@@ -1,24 +1,29 @@
 # Graph Report - trilha-imd  (2026-12-03)
 
 ## Corpus Check
-- Large corpus: 424 files · ~871,371 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
+- 480 files · ~1,124,381 words
+- Graphify flagged this as a large corpus. This update re-extracted only the 122 changed files.
+- Unclassified: 28 file(s) not represented in the graph (top: .css 16, .woff2 3, (none) 2)
 
 ## Incremental Update
-- Changed files: 199 (178 structural, 21 semantic).
+- Changed files: 122 (114 structural, 8 semantic).
+- Graph diff: 287 new nodes, 577 new edges, 47 nodes removed, 199 edges removed.
 - Sensitive-file filter skipped `src/styles/tokens.css`.
-- Two semantic nodes from retired README sections were removed after checking the current README.
-- AST parser reported a syntax error in generated/prisma/index.d.ts (first error at line 39953). Extraction for this file may be partial.
-- Graph health: 129 self-loops (3 in the changed extraction); zero missing, dangling, or collapsed edges in the merged graph.
-- Changed extraction before merge: 415 dangling-endpoint edges, 116 edge pairs collapsed by the undirected graph.
-- `graphify-out/` is in the Git working tree. Updated artifacts appear in `git status`.
+- AST parser reported a syntax error in generated/prisma/index.d.ts (first error at line 41194, 3,506 symbols extracted). Coverage for that file may be partial.
+- Four browser/HTTP test files yielded no AST symbols.
+- Semantic extraction used the titles and selected passages of the apostila and the authorship scripts, and focused on the reader functionality in the generated HTML.
+- Merged graph health: 130 self-loops, 0 missing endpoints, 0 dangling endpoints, 0 undirected edge pairs collapsed.
+- Changed extraction before merge: 4 self-loops, 0 missing endpoints, 348 dangling endpoints, 26 undirected edge pairs collapsed.
+- Graph HTML uses community aggregation.
+- Git tracks the graph artifacts. Updated files appear in the working tree.
 
 ## Summary
-- 8898 nodes · 15641 edges · 360 communities (190 shown, 170 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 453 edges (avg confidence: 0.86)
+- 9138 nodes · 16019 edges · 376 communities (203 shown, 173 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 436 edges (avg confidence: 0.85)
 - Token cost: unmeasured (agent usage unavailable).
 
 ## Graph Freshness
-- Built from commit: `96097b75`
+- Built from commit: `6766ad92`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,15 +38,15 @@
 - Edge WASM Query Engine
 - Prisma Library Runtime
 - Prisma Edge ESM Runtime
-- Dashboard, feedback e navegação
+- Interface e experiência de aula
 - Conteúdo e ações de aula
 - Economia e regras do RPG
-- Dashboard and Learning Catalog
-- Coleções no compilador WASM
+- Dashboard e catálogo de trilhas
+- Métricas do painel administrativo
 - React Native Query Validation
 - WASM Compiler Query Validation
 - Transações no compilador WASM
-- Experiência interativa de aula
+- Reprodução e materiais da aula
 - Prisma Query Utilities
 - Edge ESM Runtime Utilities
 - Edge Collection Helpers
@@ -51,14 +56,14 @@
 - React Native Runtime Utilities
 - React Native Collection Utilities
 - Prisma Library Query Validation
-- Edge WASM Compiler Runtime
+- Interpretação de consultas WASM
 - Edge Query Selection Helpers
 - Learning and RPG Migrations
 - Learning Content and Activities
 - Edge Engine Runtime Helpers
 - Prisma Library Error Helpers
-- React Native Engine Transactions
-- WASM Compiler String Utilities
+- Consultas no motor React Native
+- Conversões no compilador WASM
 - Browser Regression Harness
 - Prisma Browser Runtime
 - Erros do motor WASM
@@ -66,25 +71,25 @@
 - Prisma Client Public API
 - Project Build and Tests
 - Prisma Client Entry Points
-- Administração e coleta analítica
+- Coleta analítica e privacidade
 - Prisma Library Transactions
 - Prisma Library Runtime Dependencies
-- React Native Runtime Helpers
+- Autenticação administrativa
 - Edge WASM Transactions
 - WASM Compiler Binary Utilities
-- Edge WASM Serialization
-- Utilitários do Prisma Library
+- Serialização no Prisma WASM
+- Utilitários no Prisma Library
 - Edge ESM Query Helpers
-- Seleção no Prisma React Native
+- Utilitários internos do Prisma React Native
 - Utilitários do motor WASM
-- Edge WASM String Utilities
+- Strings no motor WASM
 - Edge WASM Request Utilities
-- React Native Request Utilities
+- Requisições no Prisma React Native
 - Esquema de conteúdo pedagógico
 - Prisma WASM Client Exports
-- Edge Collection Utilities
+- Coleções no Prisma Edge
 - Prisma Edge Client Exports
-- Prisma Edge ESM Runtime
+- Execução no Prisma Edge ESM
 - Conversões no Prisma Library
 - React Native Request Handling
 - Mathematics Sources and Assessment
@@ -97,16 +102,16 @@
 - Contexto e transporte tRPC
 - Prisma Browser Client Exports
 - Edge ESM Tracing
-- Erros no Prisma Edge ESM
-- Edge Engine Tracing
+- Geração de materiais FMC
+- Rastreamento no motor Edge
 - Prisma Library Engine Helpers
 - Prisma Library Tracing Helpers
 - Prisma Model Operations
 - Prisma Model Client Types
 - WASM Query Engine Glue
-- Prisma Library Runtime
+- Contar e reconhecer padrões
 - Edge WASM Output Writer
-- Rastreamento do motor WASM
+- Rastreamento no motor WASM
 - Project Package Metadata
 - Prisma Account Delegate
 - Achievement Definition Database Operations
@@ -136,7 +141,7 @@
 - Elementary Content Generation
 - Escrita no Prisma Edge
 - Edge Runtime Request Handling
-- Edge ESM String Utilities
+- Strings no Prisma Edge ESM
 - Edge ESM Output Writer
 - Prisma SQL Driver Adapters
 - Escrita no Prisma React Native
@@ -149,7 +154,7 @@
 - Interface e loja RPG
 - Content Import and Learning
 - Trilbit Visual System
-- Progresso e dados de estudo
+- Entender os números inteiros
 - Auditoria de cache e desempenho
 - Conversões no compilador WASM
 - Next.js and tRPC Integration
@@ -167,10 +172,10 @@
 - Trigonometria e matrizes
 - Prisma Extension Callback Lists
 - Browser Regression Harness
-- Geração de conteúdo FMC
+- Autoria e testes de conteúdo
 - RPG Audits and Persistence
 - Prisma Trail Point Client
-- Cliente de proteção de sequência
+- Clientes tipados do Prisma
 - Funções do motor Prisma
 - Prisma Null Value Types
 - Prisma Engine Interface
@@ -178,7 +183,7 @@
 - Essential Question Policy Tests
 - Historical Unit One Teaching Notes
 - Conjuntos e equações
-- Browser Decimal Implementation
+- Decimais no Prisma Browser
 - Prisma Library Request Handler
 - Edge WASM Buffer Allocation
 - Learning Metrics and Achievements
@@ -273,7 +278,7 @@
 - Even and Odd Symmetry
 - Polynomial Sign Chart
 - Tangent Domain and Asymptotes
-- Currículo de FMC 1
+- PostgreSQL no Docker
 - Desktop Matrix Invertibility Quiz
 - Prisma AnyNull Type
 - Prisma DbNull Type
@@ -283,7 +288,7 @@
 - SQL Driver Error Capture
 - Prisma Runtime Error Registry
 - Prisma JSON Conversion Interface
-- Coleções no Prisma React Native
+- Representar e justificar
 - Prisma Extension Declaration
 - Prisma DMMF Declaration
 - Prisma Type Declaration
@@ -294,40 +299,56 @@
 - Life Item Type Definitions
 - Maximum Activity Lives
 - Documentação de provas ME
-- Promessas do cliente Prisma
-- Testes de matemática discreta
-- Funções do compilador WASM
+- Cliente de métricas diárias
+- Utilitários no Prisma Edge ESM
+- Utilitários do compilador WASM
 - Persistência de tentativas de prova
 - Bito acenando e feliz
 - Cliente de tentativas de prova
 - Entradas do Prisma Browser
 - Bito em dúvida e triste
 - Símbolo animado do Trilbit
-- Cliente de sessões analíticas
+- Operações de feedback no Prisma
 - Cliente de tokens de verificação
 - Migração de tabelas analíticas
 - Símbolo estático do Trilbit
 - Migração de credenciais administrativas
+- Rastreamento no Prisma React Native
+- Requisições no Prisma Edge
+- Rastreamento no motor WASM
+- Projeto e desenvolvimento local
+- Configuração do painel administrativo
+- Métricas e exportação administrativa
+- Leitor e materiais FMC
+- Referências de matemática discreta
+- Currículo e publicação FMC
+- Erros no Prisma Library
+- Envio de feedback
+- Mapeamento no Prisma React Native
+- Rastreamento no compilador WASM
+- Cliente de revisões didáticas
+- Cliente de feedback
+- Migração da tabela de feedback
 
 ## God Nodes (most connected - your core abstractions)
 1. `Decimal` - 117 edges
 2. `Decimal` - 117 edges
 3. `./query_engine_bg.wasm?module` - 67 edges
 4. `n()` - 56 edges
-5. `a()` - 52 edges
-6. `react` - 51 edges
+5. `react` - 53 edges
+6. `a()` - 52 edges
 7. `a()` - 50 edges
-8. `a()` - 47 edges
-9. `scripts` - 45 edges
-10. `next` - 45 edges
+8. `next` - 50 edges
+9. `a()` - 47 edges
+10. `scripts` - 45 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Roteiro de 18 módulos de FMC 1` --semantically_similar_to--> `Apostila de FMC 1`  [INFERRED] [semantically similar]
-  public/materiais/fmc/leitor.html → conteudos/fmc/APOSTILA.md
+- `Fundamentos de Matemática para Computação` --semantically_similar_to--> `FMC 1: conteúdo e publicação`  [INFERRED] [semantically similar]
+  README.md → docs/fmc1.md
 - `Justify methods, state domains and verify original conditions` --semantically_similar_to--> `Verified materials, real study days and advance streak protection`  [INFERRED] [semantically similar]
   conteudos/elementar/unidade-1/anotacoes.md → docs/rpg-economia.md
-- `Matemática Elementar` --conceptually_related_to--> `Apostila de Matemática Elementar`  [INFERRED]
-  README.md → conteudos/elementar/APOSTILA-COMPLETA.md
+- `applyItem()` --indirect_call--> `run()`  [INFERRED]
+  src/app/aprender/_etapa/lesson-bag.tsx → scripts/testar-vidas-local.mjs
 - `Leitor claro, texto 18px/1.7 e Sora local nos títulos` --conceptually_related_to--> `Leitor independente offline e sem login`  [EXTRACTED]
   .impeccable/surfaces/elementar-60.md → public/materiais/elementar/index.html
 - `Atividade perdida: interface móvel` --references--> `Recomeçar do início com cinco vidas`  [EXTRACTED]
@@ -341,11 +362,11 @@
 - **Itens de reposição de vidas com teto cinco** — docs_vidas_atividades_gota_vida, docs_vidas_atividades_pocao_vida, docs_vidas_atividades_elixir_folego, docs_vidas_atividades_cinco_vidas [EXTRACTED 1.00]
 - **Scoped ship verdicts preserve limits of capture and source review** — tests_global_finish_review_verdict_scope, tests_motion_finish_review_verdict_scope, tests_auto_answer_finish_review_evidence_limits, tests_rpg_finish_review_document [INFERRED 0.95]
 
-## Communities (360 total, 170 thin omitted)
+## Communities (376 total, 173 thin omitted)
 
 ### Community 0 - "Prisma Client Model Types"
 Cohesion: 0.00
-Nodes (2678): Account, AccountAggregateArgs, AccountAvgAggregateInputType, AccountAvgAggregateOutputType, AccountAvgOrderByAggregateInput, AccountCountAggregateInputType, AccountCountAggregateOutputType, AccountCountArgs (+2670 more)
+Nodes (2737): Account, AccountAggregateArgs, AccountAvgAggregateInputType, AccountAvgAggregateOutputType, AccountAvgOrderByAggregateInput, AccountCountAggregateInputType, AccountCountAggregateOutputType, AccountCountArgs (+2729 more)
 
 ### Community 1 - "Prisma Library Type Definitions"
 Cohesion: 0.01
@@ -353,75 +374,75 @@ Nodes (340): AccelerateEngineConfig, AccelerateExtensionFetch, AccelerateExtensi
 
 ### Community 2 - "Prisma React Native Runtime"
 Cohesion: 0.02
-Nodes (61): An(), ap(), bo(), bs(), commitTransaction(), disconnect(), ep(), Et() (+53 more)
+Nodes (44): An(), ap(), bo(), bs(), commitTransaction(), disconnect(), Et(), get() (+36 more)
 
 ### Community 3 - "Edge WASM Compiler Runtime"
 Cohesion: 0.02
-Nodes (66): ac(), Ad(), Af(), Ai(), am(), apiKey(), Bd(), bi() (+58 more)
+Nodes (77): ac(), Ad(), Af(), Ai(), am(), apiKey(), ba(), Bd() (+69 more)
 
 ### Community 4 - "Prisma Edge Runtime"
 Cohesion: 0.02
-Nodes (56): addItem(), ao(), as(), bn(), bs(), bu(), Ci(), cs() (+48 more)
+Nodes (51): addItem(), ao(), as(), bn(), bs(), bu(), Ci(), cs() (+43 more)
 
 ### Community 7 - "Edge WASM Query Engine"
 Cohesion: 0.02
-Nodes (54): addItem(), Ai(), as(), L(), Bi(), cn(), ct(), da() (+46 more)
+Nodes (59): aa(), addItem(), Ai(), as(), L(), cn(), ct(), Cu() (+51 more)
 
 ### Community 8 - "Prisma Library Runtime"
 Cohesion: 0.02
-Nodes (58): Bc(), bf(), bi(), Bm(), Bo(), Bu(), Cm(), Co() (+50 more)
+Nodes (70): Bc(), bf(), bi(), Bm(), Bu(), ca(), Cm(), Co() (+62 more)
 
 ### Community 9 - "Prisma Edge ESM Runtime"
 Cohesion: 0.03
-Nodes (50): addItem(), bc(), bo(), d(), dr(), du(), ec(), es() (+42 more)
+Nodes (49): bo(), d(), dispatchBatches(), du(), En(), es(), fn(), fp() (+41 more)
 
-### Community 10 - "Dashboard, feedback e navegação"
+### Community 10 - "Interface e experiência de aula"
 Cohesion: 0.06
-Nodes (42): @auth/prisma-adapter, next-auth, react-dom, AccountMenu(), ActionButton(), isGoogleAvatar(), nav, TrilbitLogo() (+34 more)
+Nodes (51): react, react-dom, AdminShell(), tabs, AnswerAssessment, AnswerReaction(), AnswerResult(), applyLens() (+43 more)
 
 ### Community 11 - "Conteúdo e ações de aula"
-Cohesion: 0.07
-Nodes (68): StageContent, emptyProgress, PublishedLesson(), milliseconds(), POST(), lifeItems, livesOf(), MAX_LIVES (+60 more)
+Cohesion: 0.05
+Nodes (69): server-only, RestoredAnswer, emptyProgress, milliseconds(), POST(), lifeItems, livesOf(), MAX_LIVES (+61 more)
 
 ### Community 12 - "Economia e regras do RPG"
-Cohesion: 0.07
-Nodes (62): failure(), GET(), input, POST(), levelRewardNames(), invalidateRpgHistory(), loadRpgHistory(), Snapshot (+54 more)
-
-### Community 13 - "Dashboard and Learning Catalog"
 Cohesion: 0.09
-Nodes (49): MePlanPage(), metadata, stagesByTrail, FmcPlanPage(), metadata, StagePage(), AprenderPage(), drawings (+41 more)
+Nodes (58): failure(), GET(), input, POST(), StudyRhythm(), Achievement, AchievementRow, achievements (+50 more)
 
-### Community 14 - "Coleções no compilador WASM"
-Cohesion: 0.17
-Nodes (25): cc(), cf(), cn(), concat(), findField(), fr(), getAllQueryCallbacks(), getArgumentName() (+17 more)
+### Community 13 - "Dashboard e catálogo de trilhas"
+Cohesion: 0.06
+Nodes (78): next, MePlanPage(), metadata, PublishedLesson(), stagesByTrail, FmcPlanPage(), metadata, StagePage() (+70 more)
+
+### Community 14 - "Métricas do painel administrativo"
+Cohesion: 0.15
+Nodes (34): dashboardPath, Detail, details, AccessChart(), BarChart(), shortDate(), starRows(), LearningMetrics() (+26 more)
 
 ### Community 15 - "React Native Query Validation"
-Cohesion: 0.11
-Nodes (53): ac(), addErrorMessage(), addSuggestion(), asObject(), bc(), _c(), cc(), dc() (+45 more)
+Cohesion: 0.13
+Nodes (49): ac(), addErrorMessage(), addField(), addSuggestion(), asObject(), bc(), cc(), dc() (+41 more)
 
 ### Community 16 - "WASM Compiler Query Validation"
 Cohesion: 0.11
-Nodes (53): addErrorMessage(), addField(), addSuggestion(), ap(), ar(), asObject(), bp(), Cp() (+45 more)
+Nodes (52): addErrorMessage(), addField(), addSuggestion(), ap(), ar(), asObject(), bp(), Cp() (+44 more)
 
 ### Community 17 - "Transações no compilador WASM"
 Cohesion: 0.06
-Nodes (44): Kn(), nf(), _a(), aa(), constructor(), dc(), dispatchBatches(), dispatchEngineSpans() (+36 more)
+Nodes (55): Kn(), nf(), bf(), cf(), cn(), constructor(), convertProtocolErrorsToClientError(), ct() (+47 more)
 
-### Community 18 - "Experiência interativa de aula"
-Cohesion: 0.06
-Nodes (62): next, react, AnswerAssessment, AnswerReaction(), AnswerResult(), applyLens(), LessonBag(), applyItem() (+54 more)
+### Community 18 - "Reprodução e materiais da aula"
+Cohesion: 0.08
+Nodes (37): LessonBag(), applyItem(), LessonMaterial(), LessonMaterials(), Material, materialHref(), LessonTransition(), LessonCompletion() (+29 more)
 
 ### Community 19 - "Prisma Query Utilities"
-Cohesion: 0.07
-Nodes (40): fe(), bl(), bn(), Ci(), ed(), fn(), fp(), Fs() (+32 more)
+Cohesion: 0.06
+Nodes (52): fe(), yn(), bl(), bn(), Bo(), Ci(), ed(), el() (+44 more)
 
 ### Community 20 - "Edge ESM Runtime Utilities"
-Cohesion: 0.07
-Nodes (42): cn(), Da(), enabled(), Er(), eu(), Fl(), h(), hi() (+34 more)
+Cohesion: 0.09
+Nodes (31): Aa(), ai(), l(), cn(), Da(), enabled(), Er(), Fl() (+23 more)
 
 ### Community 21 - "Edge Collection Helpers"
-Cohesion: 0.08
-Nodes (33): Ba(), bi(), cn(), cr(), Da(), de(), ea(), Ei() (+25 more)
+Cohesion: 0.07
+Nodes (42): Ba(), bi(), cc(), cn(), cr(), Da(), de(), ea() (+34 more)
 
 ### Community 22 - "Edge Query Validation"
 Cohesion: 0.09
@@ -433,27 +454,27 @@ Nodes (52): addErrorMessage(), addField(), addSuggestion(), asObject(), bu(), Do
 
 ### Community 24 - "WASM Query Engine Bindings"
 Cohesion: 0.05
-Nodes (22): ./query_engine_bg.wasm?module, ae(), ce(), E(), et(), ft(), g(), ge() (+14 more)
+Nodes (20): ./query_engine_bg.wasm?module, ae(), E(), et(), ft(), g(), ge(), it() (+12 more)
 
 ### Community 25 - "React Native Runtime Utilities"
-Cohesion: 0.07
-Nodes (16): a(), ar(), bi(), fromContent(), gl(), hn(), Je(), K() (+8 more)
+Cohesion: 0.06
+Nodes (23): a(), ar(), bi(), Ca(), di(), Ei(), fromContent(), gl() (+15 more)
 
 ### Community 26 - "React Native Collection Utilities"
-Cohesion: 0.07
-Nodes (42): st(), z(), An(), n(), ae(), ai(), be(), br() (+34 more)
+Cohesion: 0.06
+Nodes (48): ae(), ai(), be(), br(), co(), Ct(), _e(), enabled() (+40 more)
 
 ### Community 27 - "Prisma Library Query Validation"
 Cohesion: 0.14
 Nodes (44): ad(), addErrorMessage(), addField(), addItem(), addSuggestion(), asObject(), bd(), cd() (+36 more)
 
-### Community 28 - "Edge WASM Compiler Runtime"
-Cohesion: 0.08
-Nodes (38): bc(), bf(), commitTransaction(), convertProtocolErrorsToClientError(), ct(), execute(), Fd(), Fo() (+30 more)
+### Community 28 - "Interpretação de consultas WASM"
+Cohesion: 0.10
+Nodes (24): cc(), commitTransaction(), D(), Eo(), Fd(), Ft(), Gd(), getTransaction() (+16 more)
 
 ### Community 29 - "Edge Query Selection Helpers"
-Cohesion: 0.09
-Nodes (39): bc(), be(), bo(), dc(), Ep(), Er(), fc(), findField() (+31 more)
+Cohesion: 0.16
+Nodes (26): bc(), be(), dc(), fc(), findField(), gc(), getArgumentName(), getArgumentPath() (+18 more)
 
 ### Community 30 - "Learning and RPG Migrations"
 Cohesion: 0.09
@@ -461,7 +482,7 @@ Nodes (39): "Account", Account_provider_providerAccountId_key, "Post", Post_name
 
 ### Community 31 - "Learning Content and Activities"
 Cohesion: 0.12
-Nodes (22): ActivityPanel(), ActivitySlots(), renderControls(), ContentBlocks(), ContentPanel(), Formula(), Association(), MultipleChoice() (+14 more)
+Nodes (23): ActivityPanel(), ActivitySlots(), renderControls(), ContentBlocks(), ContentPanel(), Formula(), Association(), MultipleChoice() (+15 more)
 
 ### Community 32 - "Edge Engine Runtime Helpers"
 Cohesion: 0.07
@@ -471,29 +492,29 @@ Nodes (15): a(), Ai(), Ga(), l(), Le(), re(), Ri(), $s() (+7 more)
 Cohesion: 0.09
 Nodes (42): ar(), Ea(), em(), eo(), Et(), findField(), ga(), getArgumentName() (+34 more)
 
-### Community 34 - "React Native Engine Transactions"
-Cohesion: 0.06
-Nodes (43): applyPendingMigrations(), buildQueryError(), connect(), constructor(), consumeError(), deref(), dispatchBatches(), dispatchEngineSpans() (+35 more)
+### Community 34 - "Consultas no motor React Native"
+Cohesion: 0.07
+Nodes (34): applyPendingMigrations(), buildQueryError(), connect(), consumeError(), deref(), dispatchBatches(), getCurrentBinaryTarget(), getExternalAdapterError() (+26 more)
 
-### Community 35 - "WASM Compiler String Utilities"
-Cohesion: 0.08
-Nodes (45): Ae(), alloc(), allocUnsafeSlow(), Au(), Bo(), br(), byteLength(), Cm() (+37 more)
+### Community 35 - "Conversões no compilador WASM"
+Cohesion: 0.07
+Nodes (39): alloc(), allocUnsafeSlow(), Au(), bc(), Bo(), br(), byteLength(), Cm() (+31 more)
 
 ### Community 36 - "Browser Regression Harness"
-Cohesion: 0.13
-Nodes (14): PrismaClient, openBrowser(), until(), db, students, db, db, consumables (+6 more)
+Cohesion: 0.12
+Nodes (15): PrismaClient, openBrowser(), until(), db, students, db, db, consumables (+7 more)
 
 ### Community 37 - "Prisma Browser Runtime"
 Cohesion: 0.07
-Nodes (28): b(), be(), bn(), ce(), constructor(), De(), F(), Fn() (+20 more)
+Nodes (28): ce(), H(), An(), b(), be(), bn(), ce(), constructor() (+20 more)
 
 ### Community 38 - "Erros do motor WASM"
 Cohesion: 0.12
-Nodes (57): addErrorMessage(), addField(), addSuggestion(), al(), asObject(), bl(), cl(), co() (+49 more)
+Nodes (56): addErrorMessage(), addField(), addSuggestion(), al(), asObject(), bl(), cl(), concat() (+48 more)
 
 ### Community 39 - "Edge ESM Execution Helpers"
 Cohesion: 0.09
-Nodes (10): a(), bi(), Ei(), l(), Le(), ns(), S(), re() (+2 more)
+Nodes (7): a(), bi(), Ei(), Le(), re(), W(), xi()
 
 ### Community 41 - "Project Build and Tests"
 Cohesion: 0.04
@@ -501,7 +522,7 @@ Nodes (45): scripts, build, check, check:unsafe, check:write, conteudo:gerar:ele
 
 ### Community 42 - "Prisma Client Entry Points"
 Cohesion: 0.06
-Nodes (7): config, fs, path, Prisma, {
+Nodes (12): config, fs, path, Prisma, {
   PrismaClientKnownRequestError,
   PrismaClientUnknownRequestError,
   PrismaClientRustPanicError,
@@ -523,67 +544,67 @@ Nodes (7): config, fs, path, Prisma, {
   Public,
   getRuntime,
   createParam,
-}, { warnEnvConflicts }, db
+}, { warnEnvConflicts }, entryData(), importPoint() (+4 more)
 
-### Community 43 - "Administração e coleta analítica"
-Cohesion: 0.05
-Nodes (83): completeAdminSetup(), cookieOptions, enterAdmin(), leaveAdmin(), AdminSetup(), AdminSignIn(), LearningMetrics(), ranked() (+75 more)
+### Community 43 - "Coleta analítica e privacidade"
+Cohesion: 0.12
+Nodes (30): POST(), activeStudyTime(), AnalyticsClient(), update(), BrowserSession, changeAnalyticsPreference(), classifyScreen(), deviceCategory() (+22 more)
 
 ### Community 44 - "Prisma Library Transactions"
 Cohesion: 0.11
 Nodes (32): Aa(), buildQueryError(), consumeError(), convertProtocolErrorsToClientError(), df(), dispatchBatches(), dr(), Ft() (+24 more)
 
 ### Community 45 - "Prisma Library Runtime Dependencies"
-Cohesion: 0.09
-Nodes (28): Zc(), an(), ap(), cl(), fl(), getCurrentBinaryTarget(), getURLAndAPIKey(), Gt() (+20 more)
+Cohesion: 0.08
+Nodes (30): Zc(), Cn(), an(), ap(), cl(), fl(), getCurrentBinaryTarget(), Gt() (+22 more)
 
-### Community 46 - "React Native Runtime Helpers"
-Cohesion: 0.10
-Nodes (26): _e(), un(), Aa(), Ca(), Ce(), ci(), Da(), di() (+18 more)
+### Community 46 - "Autenticação administrativa"
+Cohesion: 0.16
+Nodes (26): changeAdminPassword(), completeAdminSetup(), cookieOptions, enterAdmin(), leaveAdmin(), setAdminSession(), adminCookie, AdminCredentials (+18 more)
 
 ### Community 47 - "Edge WASM Transactions"
-Cohesion: 0.08
-Nodes (39): wu(), Be(), buildQueryError(), consumeError(), convertProtocolErrorsToClientError(), Cu(), deref(), dispatchBatches() (+31 more)
+Cohesion: 0.12
+Nodes (29): wu(), Be(), buildQueryError(), consumeError(), convertProtocolErrorsToClientError(), dispatchBatches(), dt(), Du() (+21 more)
 
 ### Community 48 - "WASM Compiler Binary Utilities"
 Cohesion: 0.13
 Nodes (31): addMarginSymbol(), afterNextNewline(), compare(), copy(), de(), ee(), getCurrentLineLength(), getPrintWidth() (+23 more)
 
-### Community 49 - "Edge WASM Serialization"
-Cohesion: 0.09
-Nodes (37): C(), aa(), Ae(), byteLength(), enabled(), eo(), equals(), Er() (+29 more)
+### Community 49 - "Serialização no Prisma WASM"
+Cohesion: 0.12
+Nodes (34): A(), C(), Ae(), Kt(), mi(), q(), rc(), L() (+26 more)
 
-### Community 50 - "Utilitários do Prisma Library"
-Cohesion: 0.08
-Nodes (38): Af(), ai(), append(), dp(), e(), ec(), empty(), fromContent() (+30 more)
+### Community 50 - "Utilitários no Prisma Library"
+Cohesion: 0.11
+Nodes (30): ai(), ec(), getOrCreate(), Hd(), hr(), ic(), Jo(), Jt() (+22 more)
 
 ### Community 51 - "Edge ESM Query Helpers"
-Cohesion: 0.11
-Nodes (33): ac(), au(), be(), bn(), cc(), findField(), Ft(), getArgumentName() (+25 more)
+Cohesion: 0.10
+Nodes (35): ac(), addItem(), au(), be(), bn(), cc(), ec(), findField() (+27 more)
 
-### Community 52 - "Seleção no Prisma React Native"
-Cohesion: 0.19
-Nodes (19): De(), dr(), getArgumentName(), getArgumentPath(), getGlobalOmit(), _getName(), getSelectionPath(), ht() (+11 more)
+### Community 52 - "Utilitários internos do Prisma React Native"
+Cohesion: 0.07
+Nodes (46): _e(), un(), Aa(), addItem(), bn(), _c(), Ce(), ci() (+38 more)
 
 ### Community 53 - "Utilitários do motor WASM"
 Cohesion: 0.07
-Nodes (35): append(), at(), empty(), eu(), fn(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions() (+27 more)
+Nodes (33): Vl(), ao(), append(), Bo(), empty(), eu(), fn(), getAllBatchQueryCallbacks() (+25 more)
 
-### Community 54 - "Edge WASM String Utilities"
-Cohesion: 0.10
-Nodes (28): Vl(), $l(), an(), ao(), au(), e(), getAllQueryCallbacks(), hr() (+20 more)
+### Community 54 - "Strings no motor WASM"
+Cohesion: 0.07
+Nodes (38): $l(), an(), at(), au(), Bi(), e(), el(), getOrCreate() (+30 more)
 
 ### Community 55 - "Edge WASM Request Utilities"
 Cohesion: 0.10
-Nodes (26): zl(), Sa(), dm(), et(), fm(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions() (+18 more)
+Nodes (28): zl(), Sa(), dm(), et(), fm(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions() (+20 more)
 
-### Community 56 - "React Native Request Utilities"
-Cohesion: 0.12
-Nodes (20): as(), bp(), fs(), ge(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions(), Gn() (+12 more)
+### Community 56 - "Requisições no Prisma React Native"
+Cohesion: 0.08
+Nodes (30): Ip(), Op(), as(), bp(), ds(), fs(), ge(), getAllClientExtensions() (+22 more)
 
 ### Community 57 - "Esquema de conteúdo pedagógico"
-Cohesion: 0.07
-Nodes (34): entryData(), importPoint(), main(), modes, savePoint(), types, activity, assembly (+26 more)
+Cohesion: 0.08
+Nodes (31): activity, assembly, block, blocks, checkUnique(), content, entry, id (+23 more)
 
 ### Community 58 - "Prisma WASM Client Exports"
 Cohesion: 0.07
@@ -611,9 +632,9 @@ Nodes (4): config, Prisma, PrismaClient, {
   createParam,
 }
 
-### Community 59 - "Edge Collection Utilities"
-Cohesion: 0.11
-Nodes (24): br(), co(), d(), di(), enabled(), g(), h(), I() (+16 more)
+### Community 59 - "Coleções no Prisma Edge"
+Cohesion: 0.07
+Nodes (39): al(), append(), br(), co(), cu(), d(), di(), e() (+31 more)
 
 ### Community 60 - "Prisma Edge Client Exports"
 Cohesion: 0.08
@@ -641,17 +662,17 @@ Nodes (4): config, Prisma, PrismaClient, {
   createParam,
 }
 
-### Community 61 - "Prisma Edge ESM Runtime"
-Cohesion: 0.12
-Nodes (21): At(), Bt(), _c(), cs(), dc(), Ee(), fc(), getAllClientExtensions() (+13 more)
+### Community 61 - "Execução no Prisma Edge ESM"
+Cohesion: 0.06
+Nodes (41): ap(), At(), bc(), Bt(), _c(), cs(), dc(), dr() (+33 more)
 
 ### Community 62 - "Conversões no Prisma Library"
-Cohesion: 0.09
-Nodes (29): yn(), Cn(), ba(), Cs(), Ds(), getOrCreate(), Hd(), hp() (+21 more)
+Cohesion: 0.10
+Nodes (25): Af(), append(), Cs(), dp(), Ds(), e(), empty(), fromContent() (+17 more)
 
 ### Community 63 - "React Native Request Handling"
-Cohesion: 0.10
-Nodes (25): Ba(), cp(), Do(), getOrCreate(), Hs(), ja(), jn(), ka() (+17 more)
+Cohesion: 0.08
+Nodes (33): Ba(), cp(), Da(), Do(), Fa(), Ga(), getOrCreate(), Hs() (+25 more)
 
 ### Community 64 - "Mathematics Sources and Assessment"
 Cohesion: 0.09
@@ -666,8 +687,8 @@ Cohesion: 0.10
 Nodes (18): AnyNull, Args, Config, Constructor, DbNull, Exact, GetRuntimeOutput, Instance (+10 more)
 
 ### Community 67 - "Rotinas do compilador WASM"
-Cohesion: 0.08
-Nodes (37): append(), ba(), #c(), Ca(), connect(), disconnect(), e(), empty() (+29 more)
+Cohesion: 0.09
+Nodes (31): _a(), aa(), append(), #c(), Ca(), connect(), disconnect(), e() (+23 more)
 
 ### Community 68 - "TypeScript Compiler Settings"
 Cohesion: 0.08
@@ -675,7 +696,7 @@ Nodes (23): compilerOptions, allowJs, baseUrl, checkJs, esModuleInterop, increme
 
 ### Community 69 - "Edge Runtime String Utilities"
 Cohesion: 0.11
-Nodes (25): $c(), cc(), Ee(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions(), getOrCreate(), gs() (+17 more)
+Nodes (22): $c(), Ee(), getAllClientExtensions(), getAllModelExtensions(), gl(), gs(), Gt(), Hn() (+14 more)
 
 ### Community 70 - "Roteadores e validação tRPC"
 Cohesion: 0.33
@@ -700,61 +721,61 @@ Nodes (3): {
 Cohesion: 0.11
 Nodes (22): append(), constructor(), dispatchEngineSpans(), e(), empty(), getActiveContext(), getAllBatchQueryCallbacks(), getGlobalTracingHelper() (+14 more)
 
-### Community 74 - "Erros no Prisma Edge ESM"
-Cohesion: 0.07
-Nodes (34): Aa(), ai(), l(), ap(), ar(), Ca(), dispatchBatches(), En() (+26 more)
+### Community 74 - "Geração de materiais FMC"
+Cohesion: 0.11
+Nodes (19): connectivesReview, extensions, originalLessons, readFmcLessons(), reviewQuestions, split(), units, studyPage() (+11 more)
 
-### Community 75 - "Edge Engine Tracing"
-Cohesion: 0.12
-Nodes (20): al(), append(), constructor(), dispatchEngineSpans(), e(), empty(), getActiveContext(), getAllBatchQueryCallbacks() (+12 more)
+### Community 75 - "Rastreamento no motor Edge"
+Cohesion: 0.09
+Nodes (24): bo(), constructor(), dispatchEngineSpans(), Ep(), Er(), getActiveContext(), getAllBatchQueryCallbacks(), getGlobalOmit() (+16 more)
 
 ### Community 76 - "Prisma Library Engine Helpers"
-Cohesion: 0.16
-Nodes (19): am(), Fr(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions(), he(), ja(), Lm() (+11 more)
+Cohesion: 0.15
+Nodes (20): am(), ba(), Fr(), getAllClientExtensions(), getAllComputedFields(), getAllModelExtensions(), he(), ja() (+12 more)
 
 ### Community 77 - "Prisma Library Tracing Helpers"
-Cohesion: 0.10
-Nodes (21): constructor(), dispatchEngineSpans(), ff(), fi(), getActiveContext(), getAllBatchQueryCallbacks(), getGlobalTracingHelper(), _getNamespace() (+13 more)
+Cohesion: 0.11
+Nodes (19): constructor(), dispatchEngineSpans(), ff(), fi(), getActiveContext(), getAllBatchQueryCallbacks(), getGlobalTracingHelper(), _getNamespace() (+11 more)
 
 ### Community 78 - "Prisma Model Operations"
 Cohesion: 0.10
 Nodes (20): ModelAction, aggregate, aggregateRaw, count, create, createMany, createManyAndReturn, delete (+12 more)
 
-### Community 81 - "Prisma Library Runtime"
-Cohesion: 0.13
-Nodes (17): A(), ca(), cp(), get(), Kl(), lp(), lt(), mp() (+9 more)
+### Community 81 - "Contar e reconhecer padrões"
+Cohesion: 0.18
+Nodes (22): Contar e reconhecer padrões, Arranjos: escolher e ordenar só algumas posições, Binômio e quantos caminhos dão o mesmo termo, Combinações: montar grupos sem ordem, Complemento e simetria das combinações, Contar alternativas sem repetir, Expandir uma recorrência simples, Inclusão-exclusão com dois grupos (+14 more)
 
 ### Community 82 - "Edge WASM Output Writer"
 Cohesion: 0.24
 Nodes (17): ze(), addMarginSymbol(), afterNextNewline(), getCurrentLineLength(), getPrintWidth(), indent(), newLine(), setColor() (+9 more)
 
-### Community 83 - "Rastreamento do motor WASM"
-Cohesion: 0.07
-Nodes (33): Bo(), br(), Ce(), constructor(), dispatchEngineSpans(), ds(), Fe(), fs() (+25 more)
+### Community 83 - "Rastreamento no motor WASM"
+Cohesion: 0.09
+Nodes (33): br(), Ce(), co(), ds(), eo(), equals(), Er(), Fe() (+25 more)
 
 ### Community 84 - "Project Package Metadata"
 Cohesion: 0.08
 Nodes (23): ct3aMetadata, initVersion, name, postcss, overrides, next, packageManager, private (+15 more)
 
 ### Community 109 - "Prisma Library Output Writer"
-Cohesion: 0.13
-Nodes (26): Cr(), addMarginSymbol(), afterNextNewline(), eu(), getCurrentLineLength(), getPrintWidth(), handleAndLogRequestError(), handleRequestError() (+18 more)
+Cohesion: 0.22
+Nodes (18): Cr(), addMarginSymbol(), afterNextNewline(), getCurrentLineLength(), getPrintWidth(), indent(), indentedCurrentLine(), newLine() (+10 more)
 
 ### Community 110 - "Elementary Content Generation"
-Cohesion: 0.13
-Nodes (20): escapeXml(), generateFigures(), label(), plot(), svg(), studyPage(), roteiro(), rows (+12 more)
+Cohesion: 0.14
+Nodes (19): escapeXml(), generateFigures(), label(), plot(), svg(), roteiro(), rows, body (+11 more)
 
 ### Community 111 - "Escrita no Prisma Edge"
-Cohesion: 0.08
-Nodes (38): addMarginSymbol(), afterNextNewline(), bp(), dispatchBatches(), getCurrentLineLength(), getPrintWidth(), gl(), handleAndLogRequestError() (+30 more)
+Cohesion: 0.22
+Nodes (17): addMarginSymbol(), afterNextNewline(), getCurrentLineLength(), getPrintWidth(), indent(), lu(), newLine(), setColor() (+9 more)
 
 ### Community 112 - "Edge Runtime Request Handling"
 Cohesion: 0.15
 Nodes (21): convertProtocolErrorsToClientError(), cp(), handleError(), Hr(), ip(), je(), json(), metrics() (+13 more)
 
-### Community 113 - "Edge ESM String Utilities"
-Cohesion: 0.20
-Nodes (14): an(), ba(), de(), di(), Ea(), fi(), hc(), ln() (+6 more)
+### Community 113 - "Strings no Prisma Edge ESM"
+Cohesion: 0.11
+Nodes (24): an(), ar(), ba(), Ca(), de(), di(), Ea(), Et() (+16 more)
 
 ### Community 114 - "Edge ESM Output Writer"
 Cohesion: 0.22
@@ -765,8 +786,8 @@ Cohesion: 0.12
 Nodes (7): AdapterInfo, DriverAdapterFactory, Queryable, SqlDriverAdapter, SqlDriverAdapterFactory, SqlQueryable, $transaction()
 
 ### Community 116 - "Escrita no Prisma React Native"
-Cohesion: 0.11
-Nodes (30): addField(), addItem(), addMarginSymbol(), afterNextNewline(), bn(), es(), getAllBatchQueryCallbacks(), getCurrentLineLength() (+22 more)
+Cohesion: 0.24
+Nodes (16): addMarginSymbol(), afterNextNewline(), getCurrentLineLength(), getPrintWidth(), indent(), newLine(), setColor(), underline() (+8 more)
 
 ### Community 117 - "Edge WASM Binary Writer"
 Cohesion: 0.29
@@ -777,12 +798,12 @@ Cohesion: 0.13
 Nodes (14): browser, imports, #main-entry-point, #wasm-engine-loader, main, default, name, sideEffects (+6 more)
 
 ### Community 119 - "Rotas e entrega de provas"
-Cohesion: 0.07
-Nodes (33): ExamPage(), metadata, Page(), POST(), metadata, Page(), POST(), metadata (+25 more)
+Cohesion: 0.06
+Nodes (45): @auth/prisma-adapter, next-auth, POST(), ExamPage(), metadata, Page(), POST(), metadata (+37 more)
 
 ### Community 120 - "Requisições no Prisma Edge ESM"
-Cohesion: 0.09
-Nodes (29): convertProtocolErrorsToClientError(), ep(), Fa(), getURLAndAPIKey(), handleError(), He(), ht(), isPreviewFeatureOn() (+21 more)
+Cohesion: 0.11
+Nodes (25): convertProtocolErrorsToClientError(), ep(), getURLAndAPIKey(), handleError(), isPreviewFeatureOn(), isRawAction(), je(), json() (+17 more)
 
 ### Community 121 - "Project Package Dependencies"
 Cohesion: 0.12
@@ -793,8 +814,8 @@ Cohesion: 0.13
 Nodes (18): Apostila de Matemática Elementar, Exclusões curriculares de 2025.2, Matriz de cobertura curricular P1/P2/P3, Acervo IMD1001 — recorte curricular 2025.2, Fontes editoriais scripts/autoria e geração de artefatos, Matemática Elementar — 60 passos e 1.020 telas, Funções afim e quadrática: gráficos, vértice e imagem, Operações, fatoração, Ruffini e raízes racionais (+10 more)
 
 ### Community 123 - "Interface e loja RPG"
-Cohesion: 0.09
-Nodes (33): pending, recentlyLoaded(), warmImages(), next(), LessonLives(), QuestionHelp(), InventoryGrid(), LevelBar() (+25 more)
+Cohesion: 0.07
+Nodes (43): pending, recentlyLoaded(), warmImages(), next(), LessonLives(), LessonScreen, QuestionHelp(), InventoryGrid() (+35 more)
 
 ### Community 124 - "Content Import and Learning"
 Cohesion: 0.24
@@ -804,17 +825,17 @@ Nodes (10): Banco de conteúdos e atividades, Importação validada e transacion
 Cohesion: 0.20
 Nodes (12): Bito, Design system do Trilbit, Estados das etapas, Aprendizagem guiada, Mapa de estudo conectado, Mapa de etapas, Linguagem de movimento, Navegação responsiva (+4 more)
 
-### Community 126 - "Progresso e dados de estudo"
-Cohesion: 0.11
-Nodes (27): server-only, POST(), metadata, ProgressoPage(), CourseEvolution(), Insights, LearningHistory(), ReviewRecommendations() (+19 more)
+### Community 126 - "Entender os números inteiros"
+Cohesion: 0.18
+Nodes (22): Entender os números inteiros, Códigos de verificação e seus limites, Congruências: compare posições de um ciclo, Dividir números negativos sem perder o intervalo, Divisão euclidiana com resto positivo ou zero, Divisores e agrupamentos exatos, Equações com várias soluções ou nenhuma, Equações modulares com solução única (+14 more)
 
 ### Community 127 - "Auditoria de cache e desempenho"
 Cohesion: 0.07
 Nodes (30): Análise inicial de otimização, Cache de catálogo entre requisições, Índices para eventos e históricos, Escopo das verificações de qualidade, Acoplamento inicial de leitura e gravação de RPG, Fonte de tokens e cascata CSS, Provedor global de tRPC, Auditoria de componentes e cache (+22 more)
 
 ### Community 128 - "Conversões no compilador WASM"
-Cohesion: 0.07
-Nodes (31): ou(), addItem(), At(), Bl(), bs(), bt(), Df(), Dt() (+23 more)
+Cohesion: 0.10
+Nodes (39): ou(), addItem(), At(), bt(), concat(), Df(), findField(), fp() (+31 more)
 
 ### Community 129 - "Next.js and tRPC Integration"
 Cohesion: 0.23
@@ -838,7 +859,7 @@ Nodes (12): import, ./sql, browser, default, edge-light, node, types, worker (+4
 
 ### Community 134 - "Publicação de conteúdo didático"
 Cohesion: 0.07
-Nodes (16): directory, modes, types, directory, modes, types, db, directory (+8 more)
+Nodes (17): directory, modes, types, directory, manifest, modes, types, db (+9 more)
 
 ### Community 136 - "RPG API Regression Tests"
 Cohesion: 0.19
@@ -857,8 +878,8 @@ Cohesion: 0.18
 Nodes (11): exports, ./generator-build, ./package.json, ./runtime/wasm-engine-edge, default, import, require, default (+3 more)
 
 ### Community 140 - "Banco e testes de provas"
-Cohesion: 0.10
-Nodes (14): fmcExamRows, answersSchema, examSchema, examVersion, fmcBanks, getExamDefinition(), questionSchema, rows (+6 more)
+Cohesion: 0.12
+Nodes (13): fmcExamRows, examScore(), examVersion, fmcBanks, getExamDefinition(), questionSchema, rows, unitOneExam (+5 more)
 
 ### Community 141 - "Trigonometria e matrizes"
 Cohesion: 0.08
@@ -868,13 +889,17 @@ Nodes (22): Ciclo unitário e ângulos notáveis, Determinantes 2×2 e 3×3, Exp
 Cohesion: 0.17
 Nodes (7): args, artifacts, dbPath, env, exec, run(), restart()
 
-### Community 144 - "Geração de conteúdo FMC"
+### Community 144 - "Autoria e testes de conteúdo"
 Cohesion: 0.14
-Nodes (11): lesson(), investigations, redistribution, checks, content(), directory, formulas, lessons (+3 more)
+Nodes (12): lesson(), investigations, redistribution, answer(), choose(), factorial(), files, gcd() (+4 more)
 
 ### Community 145 - "RPG Audits and Persistence"
 Cohesion: 0.20
 Nodes (11): Examples and variants cover the first skill of each Unit 1 point, RPG implementation audit — 11 November 2026, Real PostgreSQL coverage of concurrency, idempotency, eligibility and historical import, Reported 19 tests in seven suites plus build, typecheck, Prisma and selected Biome checks, Historical RPG documentation pass — 11 November 2026, Additive documentation of RPG rarity, rewards and saved assistance, Historical detector advisories and sidecar breakpoint drift preserved outside RPG scope, Resolved restored selection, removed alternatives, hint and example after reload (+3 more)
+
+### Community 147 - "Clientes tipados do Prisma"
+Cohesion: 0.14
+Nodes (4): Prisma__AdminCredentialClient, Prisma__AnalyticsSessionClient, Prisma__UserStreakProtectionClient, PrismaPromise
 
 ### Community 148 - "Funções do motor Prisma"
 Cohesion: 0.24
@@ -900,13 +925,13 @@ Nodes (7): Teaching notes for Unit 1 points 1–10, Simultaneous inequalities, p
 Cohesion: 0.10
 Nodes (21): A régua dos sinais, Biquadradas: a troca que precisa voltar, Coleções, pistas e linguagem matemática, Desigualdades: virando o sinal com motivo, Discriminante e o parâmetro suspeito, Equações: a balança e suas condições, Intervalos: quem pode entrar?, Logaritmo nasce de uma pergunta (+13 more)
 
-### Community 155 - "Browser Decimal Implementation"
-Cohesion: 0.33
-Nodes (9): Fe(), Ge(), r(), i(), j(), le(), mn(), pn() (+1 more)
+### Community 155 - "Decimais no Prisma Browser"
+Cohesion: 0.19
+Nodes (15): st(), z(), Fe(), Ge(), r(), Hn(), i(), j() (+7 more)
 
 ### Community 157 - "Edge WASM Buffer Allocation"
-Cohesion: 0.28
-Nodes (9): alloc(), allocUnsafe(), allocUnsafeSlow(), construct(), fill(), from(), ho(), zn() (+1 more)
+Cohesion: 0.20
+Nodes (12): alloc(), allocUnsafe(), allocUnsafeSlow(), byteLength(), construct(), fill(), from(), ho() (+4 more)
 
 ### Community 158 - "Learning Metrics and Achievements"
 Cohesion: 0.39
@@ -1120,33 +1145,29 @@ Nodes (3): Sinal negativo entre 1 e 3 e positivo fora, Quadro de sinais com zero
 Cohesion: 0.67
 Nodes (3): Assíntotas verticais em −π/2 e π/2, Exclusões do domínio: π/2 + kπ, Função tangente: ramos e assíntotas
 
-### Community 251 - "Currículo de FMC 1"
-Cohesion: 0.06
-Nodes (46): Verificação de saúde com pg_isready, Porta PostgreSQL vinculada ao loopback, PostgreSQL 16 no Docker Compose, Volume persistente postgres_data, Apostila de FMC 1, Bases numéricas: o valor de cada posição, Bits, sinais e aproximações, Ciclos, códigos e missão dos inteiros (+38 more)
+### Community 251 - "PostgreSQL no Docker"
+Cohesion: 0.50
+Nodes (4): Verificação de saúde com pg_isready, Porta PostgreSQL vinculada ao loopback, PostgreSQL 16 no Docker Compose, Volume persistente postgres_data
 
 ### Community 252 - "Desktop Matrix Invertibility Quiz"
 Cohesion: 0.67
 Nodes (3): Autocorreção explica resposta incorreta, Matriz quadrada invertível quando det A ≠ 0, Quiz desktop sobre invertibilidade de matrizes
 
-### Community 261 - "Coleções no Prisma React Native"
-Cohesion: 0.15
-Nodes (13): Ip(), Op(), Ct(), ds(), gi(), gp(), hi(), isPreviewFeatureOn() (+5 more)
+### Community 261 - "Representar e justificar"
+Cohesion: 0.18
+Nodes (22): Representar e justificar, A mesma quantidade, outra escrita, Bits, combinações e limites sem sinal, Conjuntos, elementos e cartões de acesso, Contradição e prova de impossibilidade, Conversões binárias com divisões, Fatorial, rastreamento e chamadas repetidas, Frações binárias e precisão de máquina (+14 more)
 
 ### Community 344 - "Documentação de provas ME"
 Cohesion: 0.19
 Nodes (12): Integração de Matemática Elementar em novembro de 2026, Login local restrito a desenvolvimento, Pausas na primeira rodada de estudo, Prova 1 de ME com versão 2, Verificação local da integração de ME, Liberação após concluir a unidade, Migração 20261124000100 e snapshots de prova, Prova 1 de ME — etapas 1–20 (+4 more)
 
-### Community 345 - "Promessas do cliente Prisma"
-Cohesion: 0.15
-Nodes (4): Prisma__AdminCredentialClient, Prisma__AnalyticsDailyClient, Prisma__LearningCatalogRevisionClient, PrismaPromise
+### Community 346 - "Utilitários no Prisma Edge ESM"
+Cohesion: 0.12
+Nodes (20): eu(), Fa(), h(), He(), ht(), I(), jc(), k() (+12 more)
 
-### Community 346 - "Testes de matemática discreta"
-Cohesion: 0.21
-Nodes (9): answer(), choose(), factorial(), files, gcd(), json(), lessons, manifest (+1 more)
-
-### Community 347 - "Funções do compilador WASM"
+### Community 347 - "Utilitários do compilador WASM"
 Cohesion: 0.22
-Nodes (11): D(), Dd(), Eo(), Ft(), Hn(), ic(), Ld(), Md() (+3 more)
+Nodes (11): Dd(), Dt(), equals(), Hi(), Hn(), isBuffer(), Ja(), nc() (+3 more)
 
 ### Community 348 - "Persistência de tentativas de prova"
 Cohesion: 0.29
@@ -1176,25 +1197,77 @@ Nodes (3): "AnalyticsDaily", "AnalyticsSession", AnalyticsSession_startedAt_idx
 Cohesion: 0.67
 Nodes (3): Centros brancos, Marca Trilbit, T de três nós coloridos
 
+### Community 360 - "Rastreamento no Prisma React Native"
+Cohesion: 0.12
+Nodes (16): constructor(), dispatchEngineSpans(), ea(), getActiveContext(), getGlobalTracingHelper(), _getNamespace(), getTraceParent(), Hr() (+8 more)
+
+### Community 361 - "Requisições no Prisma Edge"
+Cohesion: 0.14
+Nodes (15): bp(), dispatchBatches(), handleAndLogRequestError(), handleRequestError(), is(), Lr(), renderAllMessages(), request() (+7 more)
+
+### Community 362 - "Rastreamento no motor WASM"
+Cohesion: 0.15
+Nodes (14): constructor(), dispatchEngineSpans(), getActiveContext(), getGlobalTracingHelper(), _getNamespace(), getTraceParent(), isEnabled(), Kn() (+6 more)
+
+### Community 363 - "Projeto e desenvolvimento local"
+Cohesion: 0.14
+Nodes (14): Ambiente de desenvolvimento local, Análise Combinatória, Bito, Cálculo 1, Docker Compose, Exercícios com feedback comentado, Loja do Bito, Matemática Elementar (+6 more)
+
+### Community 364 - "Configuração do painel administrativo"
+Cohesion: 0.27
+Nodes (12): AdminPassword(), AdminSetup(), NewPasswordFields(), AdminSignIn(), AdminDashboard(), date(), dynamic, metadata (+4 more)
+
+### Community 365 - "Métricas e exportação administrativa"
+Cohesion: 0.16
+Nodes (12): Cell, csvCell(), GET(), Metrics, reports, Screen, Accuracy, DailyMetric (+4 more)
+
+### Community 366 - "Leitor e materiais FMC"
+Cohesion: 0.15
+Nodes (13): FMC 1 · Representar, demonstrar e contar, Catálogo JSON e manifesto FMC, Gerador de materiais FMC, Testes FMC, Validação de conteúdo, Autocorreção de questões, Dados de estudo embutidos, Exemplos guiados expansíveis (+5 more)
+
+### Community 367 - "Referências de matemática discreta"
+Cohesion: 0.15
+Nodes (13): Contagem e inclusão-exclusão, Ementa de FMC 1 no Portal das Disciplinas do IMD, Indução e algoritmos recursivos, Linguagem, conjuntos e demonstrações, Matemática Discreta e Suas Aplicações de Kenneth H. Rosen, Microsoft IEEE Floating-Point Representation, Modelagem e resolução de recorrências, Oracle IEEE Arithmetic (+5 more)
+
+### Community 368 - "Currículo e publicação FMC"
+Cohesion: 0.17
+Nodes (12): Arquivamento do catálogo de 18 pontos, Banco de questões das provas FMC, Compatibilidade com catálogos de 18 e 60 pontos, Currículo de três unidades, FMC 1: conteúdo e publicação, Histórico de tentativas por trilha, Missões integradoras, Plano da trilha FMC (+4 more)
+
+### Community 369 - "Erros no Prisma Library"
+Cohesion: 0.20
+Nodes (11): eu(), handleAndLogRequestError(), handleRequestError(), jl(), _n(), Nn(), Of(), renderAllMessages() (+3 more)
+
+### Community 370 - "Envio de feedback"
+Cohesion: 0.36
+Nodes (5): ProductFeedback(), submit(), ratings, feedback, sendProductFeedback()
+
+### Community 371 - "Mapeamento no Prisma React Native"
+Cohesion: 0.50
+Nodes (5): lineAt(), mapLineAt(), mapLines(), prependSymbolAt(), xu()
+
+### Community 372 - "Rastreamento no compilador WASM"
+Cohesion: 0.40
+Nodes (5): dispatchEngineSpans(), getActiveContext(), getGlobalTracingHelper(), getTraceParent(), isEnabled()
+
 ## Knowledge Gaps
-- **302 isolated node(s):** `CLIENT`, `CONSUMER`, `INTERNAL`, `PRODUCER`, `SERVER` (+297 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 5403 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **170 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **335 isolated node(s):** `CLIENT`, `CONSUMER`, `INTERNAL`, `PRODUCER`, `SERVER` (+330 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 5543 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **173 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `n()` connect `React Native Collection Utilities` to `Conversões no compilador WASM`, `Coleções no Prisma React Native`, `WASM Compiler Query Validation`, `Transações no compilador WASM`, `Prisma Query Utilities`, `Funções do motor Prisma`, `Edge Collection Helpers`, `Edge Query Validation`, `Edge ESM Query Validation`, `WASM Query Engine Bindings`, `React Native Runtime Utilities`, `Prisma Library Query Validation`, `Browser Decimal Implementation`, `Edge Query Selection Helpers`, `React Native Engine Transactions`, `WASM Compiler String Utilities`, `Prisma Browser Runtime`, `Prisma Library Transactions`, `Prisma Library Runtime Dependencies`, `React Native Runtime Helpers`, `Edge WASM Transactions`, `Edge WASM Serialization`, `Edge WASM String Utilities`, `Edge WASM Request Utilities`, `Edge Collection Utilities`, `Conversões no Prisma Library`, `React Native Request Handling`, `Rotinas do compilador WASM`, `Edge Runtime String Utilities`, `Edge ESM Tracing`, `Erros no Prisma Edge ESM`, `Edge Engine Tracing`, `Prisma Library Tracing Helpers`, `Rastreamento do motor WASM`, `Escrita no Prisma Edge`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
-- **Are the 54 inferred relationships involving `n()` (e.g. with `request()` and `constructor()`) actually correct?**
+- **Why does `n()` connect `Decimais no Prisma Browser` to `Conversões no compilador WASM`, `Prisma Library Runtime`, `Prisma Edge ESM Runtime`, `WASM Compiler Query Validation`, `Transações no compilador WASM`, `Prisma Query Utilities`, `Funções do motor Prisma`, `Edge ESM Runtime Utilities`, `Edge Collection Helpers`, `Edge ESM Query Validation`, `WASM Query Engine Bindings`, `Edge Query Validation`, `React Native Runtime Utilities`, `Prisma Library Query Validation`, `React Native Collection Utilities`, `Edge Query Selection Helpers`, `Conversões no compilador WASM`, `Prisma Browser Runtime`, `Prisma Library Transactions`, `Edge WASM Transactions`, `Strings no motor WASM`, `Edge WASM Request Utilities`, `Requisições no Prisma React Native`, `Coleções no Prisma Edge`, `React Native Request Handling`, `Rotinas do compilador WASM`, `Edge Runtime String Utilities`, `Edge ESM Tracing`, `Rastreamento no motor Edge`, `Prisma Library Tracing Helpers`, `Rastreamento no motor WASM`, `Rastreamento no Prisma React Native`, `Requisições no Prisma Edge`, `Rastreamento no motor WASM`, `Strings no Prisma Edge ESM`?**
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+- **Are the 54 inferred relationships involving `n()` (e.g. with `et()` and `st()`) actually correct?**
   _`n()` has 54 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `CLIENT`, `CONSUMER`, `INTERNAL` to the rest of the system?**
-  _302 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _335 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Prisma Client Model Types` be split into smaller, more focused modules?**
-  _Cohesion score 0.0007465472191116088 - nodes in this community are weakly interconnected._
-- **Why does `kr()` connect `Prisma Library Error Helpers` to `Prisma Library Runtime`, `Edge ESM Runtime Utilities`, `Prisma Edge Runtime`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
-- **Are the 4 inferred relationships involving `a()` (e.g. with `n()` and `_e()`) actually correct?**
-  _`a()` has 4 INFERRED edges - model-reasoned connections that need verification._
+  _Cohesion score 0.0007304601899196494 - nodes in this community are weakly interconnected._
+- **Why does `kr()` connect `Prisma Library Error Helpers` to `Prisma Library Runtime`, `Prisma Edge Runtime`, `Edge ESM Runtime Utilities`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **Should `Prisma Library Type Definitions` be split into smaller, more focused modules?**
   _Cohesion score 0.0055248618784530384 - nodes in this community are weakly interconnected._
+- **Why does `Cr()` connect `Prisma Library Output Writer` to `Prisma Edge ESM Runtime`, `Prisma React Native Runtime`, `Edge ESM Query Validation`?**
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._

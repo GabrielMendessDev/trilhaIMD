@@ -5,7 +5,12 @@ import { analyticsPreference } from "~/domain/analytics";
 import { analyticsEnabled } from "~/server/analytics";
 import { AnalyticsPreference } from "./preference";
 
-export const metadata: Metadata = { title: "Privacidade e métricas" };
+export const metadata: Metadata = {
+	title: "Privacidade e métricas",
+	description:
+		"Saiba quais métricas de estudo o trilbit coleta, por quanto tempo são mantidas e como pausar a medição neste navegador.",
+	alternates: { canonical: "/privacidade" },
+};
 
 export default async function PrivacyPage() {
 	const allowed = (await cookies()).get(analyticsPreference)?.value !== "off";

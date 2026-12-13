@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "~/app/_components/action-link";
 import { DailyMissions } from "~/app/_components/daily-missions";
@@ -14,6 +15,9 @@ import { getStudyInsights } from "~/server/study-insights";
 import { stagesByTrail } from "./aprender/_etapa/stages";
 import { TrailMap } from "./aprender/trail-map";
 import { trailMapHref, trails } from "./aprender/trails";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
 export default async function Home({
 	searchParams,
 }: {

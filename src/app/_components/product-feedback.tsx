@@ -5,7 +5,13 @@ import { Icon } from "./icon";
 import styles from "./product-feedback.module.css";
 import { sendProductFeedback } from "./send-product-feedback";
 
-const ratings = [0, 1, 2, 3, 4, 5];
+const ratings = [
+	{ value: 1, word: "Ruim" },
+	{ value: 2, word: "Regular" },
+	{ value: 3, word: "Bom" },
+	{ value: 4, word: "Muito bom" },
+	{ value: 5, word: "Excelente" },
+];
 const email = "trilbit.imd.app@gmail.com";
 
 export function ProductFeedback() {
@@ -14,6 +20,8 @@ export function ProductFeedback() {
 	const request = useRef<{ content: string; id: string } | null>(null);
 	const heading = useId();
 	const [rating, setRating] = useState<number | null>(null);
+	const [preview, setPreview] = useState<number | null>(null);
+	const shown = preview ?? rating;
 	const [pending, setPending] = useState(false);
 	const [sent, setSent] = useState(false);
 	const [error, setError] = useState("");
@@ -70,7 +78,12 @@ export function ProductFeedback() {
 			>
 				<div className={styles.body}>
 					<div className={styles.header}>
-						<h2 id={heading}>Feedback sobre o trilbit</h2>
+						<div>
+							<h2 id={heading}>Feedback sobre o trilbit</h2>
+							<p className={styles.lead}>
+								Sua opinião ajuda a melhorar a plataforma.
+							</p>
+						</div>
 						<button
 							aria-label="Fechar feedback"
 							className={styles.close}
@@ -89,42 +102,56 @@ export function ProductFeedback() {
 					) : (
 						<form className={styles.form} onSubmit={submit}>
 							<fieldset className={styles.fields} disabled={pending}>
+								<fieldset className={styles.rating}>
+									<legend>Como está sua experiência?</legend>
+									<div className={styles.ratingRow}>
+										<div
+											className={styles.stars}
+											onPointerLeave={() => setPreview(null)}
+										>
+											{ratings.map(({ value, word }) => (
+												<label
+													data-filled={shown !== null && value <= shown}
+													key={value}
+													onPointerEnter={() => setPreview(value)}
+												>
+													<input
+														aria-label={`${value} ${value === 1 ? "estrela" : "estrelas"}: ${word}`}
+														checked={rating === value}
+														name="rating"
+														onChange={() => setRating(value)}
+														required
+														type="radio"
+														value={value}
+													/>
+													<Icon name="star" />
+												</label>
+											))}
+										</div>
+										<span aria-hidden="true" className={styles.ratingWord}>
+											{shown ? ratings[shown - 1]?.word : "Escolha de 1 a 5"}
+										</span>
+									</div>
+								</fieldset>
 								<label>
 									Título
-									<input maxLength={120} name="title" required />
+									<input
+										maxLength={120}
+										name="title"
+										placeholder="Resuma em poucas palavras"
+										required
+									/>
 								</label>
 								<label>
 									Mensagem
-									<textarea maxLength={3000} name="message" required rows={4} />
+									<textarea
+										maxLength={3000}
+										name="message"
+										placeholder="O que funcionou bem? O que podemos melhorar?"
+										required
+										rows={4}
+									/>
 								</label>
-								<fieldset className={styles.rating}>
-									<legend>Avaliação de 0 a 5 estrelas</legend>
-									<div className={styles.stars}>
-										{ratings.map((value) => (
-											<label
-												data-filled={
-													rating !== null && value > 0 && value <= rating
-												}
-												key={value}
-											>
-												<input
-													aria-label={`${value} ${value === 1 ? "estrela" : "estrelas"}`}
-													checked={rating === value}
-													name="rating"
-													onChange={() => setRating(value)}
-													required
-													type="radio"
-													value={value}
-												/>
-												{value === 0 ? (
-													<span aria-hidden="true">0</span>
-												) : (
-													<Icon name="star" />
-												)}
-											</label>
-										))}
-									</div>
-								</fieldset>
 							</fieldset>
 							{error && (
 								<p className={styles.error} role="alert">
@@ -142,7 +169,7 @@ export function ProductFeedback() {
 						</form>
 					)}
 					<footer className={styles.contact}>
-						E-mail da equipe
+						Prefere escrever por e-mail?{" "}
 						<a className="ui-link" href={`mailto:${email}`}>
 							{email}
 						</a>

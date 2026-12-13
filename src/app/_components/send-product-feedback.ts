@@ -9,7 +9,7 @@ const feedback = z.object({
 	message: z.string().trim().min(1).max(3000),
 	rating: z
 		.string()
-		.regex(/^[0-5]$/)
+		.regex(/^[1-5]$/)
 		.transform(Number),
 });
 
@@ -21,7 +21,7 @@ export async function sendProductFeedback(form: FormData) {
 		rating: form.get("rating"),
 	});
 	if (!result.success) {
-		return "Preencha o título, a mensagem e escolha uma nota de 0 a 5.";
+		return "Preencha o título, a mensagem e escolha de 1 a 5 estrelas.";
 	}
 	try {
 		await db.productFeedback.createMany({

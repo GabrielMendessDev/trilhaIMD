@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "~/app/_components/action-link";
 import { CourseChapters } from "~/app/_components/course-chapters";
@@ -14,14 +15,28 @@ import {
 	getPublishedPoints,
 	getTrailStatus,
 } from "~/server/learning";
-export default async function DisciplinaPage({
-	params,
-}: {
-	params: Promise<{ modulo: string }>;
-}) {
-	const { modulo } = await params;
+
+type PageProps = { params: Promise<{ modulo: string }> };
+
+function courseFor(modulo: string) {
 	const trail = trails.find((t) => t.id === modulo);
 	if (!trail) notFound();
+	return trail;
+}
+
+export async function generateMetadata({
+	params,
+}: PageProps): Promise<Metadata> {
+	const trail = courseFor((await params).modulo);
+	return {
+		title: trail.name,
+		description: trail.description,
+		alternates: { canonical: `/disciplinas/${trail.id}` },
+	};
+}
+
+export default async function DisciplinaPage({ params }: PageProps) {
+	const trail = courseFor((await params).modulo);
 	const user = (await auth())?.user;
 	const [points, progress] = await Promise.all([
 		getPublishedPoints(),

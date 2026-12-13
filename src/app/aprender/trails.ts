@@ -1,4 +1,4 @@
-import { fmcStepsPerUnit } from "../../domain/fmc-units.mjs";
+import { fmcLegacyLength, fmcStepsPerUnit } from "../../domain/fmc-units.mjs";
 
 export type TrailId = "elementar" | "combinatoria" | "calculo" | "fmc" | "vga";
 
@@ -47,6 +47,12 @@ type Trail = {
 	positions: readonly number[];
 	connection: "curve" | "branch" | "circuit" | "line";
 };
+
+export function visibleTrailLength(trail: Trail, publishedCount: number) {
+	return trail.id === "fmc" && publishedCount === fmcLegacyLength
+		? fmcLegacyLength
+		: trail.positions.length;
+}
 
 export const trails = [
 	{

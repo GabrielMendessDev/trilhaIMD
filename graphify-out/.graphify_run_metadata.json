@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T15:50:25.316869+00:00",
-  "old_nodes": 7859,
-  "new_nodes": 8898,
-  "old_edges": 13689,
-  "new_edges": 15641,
-  "changed_files": 199,
+  "updated_at": "2026-12-03T20:38:36.744596+00:00",
+  "old_nodes": 8898,
+  "new_nodes": 9138,
+  "old_edges": 15641,
+  "new_edges": 16019,
+  "changed_files": 122,
   "cached_semantic_files": 0,
   "usage_available": false,
   "excluded": [

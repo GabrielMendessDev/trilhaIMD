@@ -7,7 +7,7 @@
 <p>Plataforma de estudo para estudantes de TI do IMD/UFRN,<br />feita por estudantes do BTI.</p>
 
 <p>
-  <a href="https://trilhaimd.vercel.app"><strong>Acessar o trilbit →</strong></a>
+  <a href="https://www.trilbit.software/"><strong>Acessar o trilbit →</strong></a>
 </p>
 
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts,prisma,postgres,tailwind&theme=dark" alt="Next.js, React, TypeScript, Prisma, PostgreSQL e Tailwind CSS" height="40" />

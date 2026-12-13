@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { DashboardLayout, PageHeading } from "~/app/_components/dashboard";
 import { levelRewardNames } from "~/app/_components/level-progress";
@@ -6,7 +7,12 @@ import { auth } from "~/server/auth";
 import { getRpgSummary } from "~/server/rpg";
 import styles from "./styles.module.css";
 
-export const metadata = { title: "Níveis e recompensas" };
+export const metadata: Metadata = {
+	title: "Níveis e recompensas",
+	description:
+		"Consulte os níveis do trilbit, veja quanto XP cada nível exige e descubra quais itens são liberados ao subir de nível.",
+	alternates: { canonical: "/niveis" },
+};
 
 const pageSize = 50;
 const format = new Intl.NumberFormat("pt-BR");

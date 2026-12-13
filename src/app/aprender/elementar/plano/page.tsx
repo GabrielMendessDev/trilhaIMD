@@ -11,7 +11,13 @@ import {
 } from "~/server/learning";
 import { canTakeExam } from "~/server/me-exam";
 
-export const metadata: Metadata = { title: "Unidades de Matemática Elementar" };
+export const metadata: Metadata = {
+	title: "Unidades de Matemática Elementar",
+	description:
+		"Confira o plano de Matemática Elementar, os tópicos de cada unidade e a sequência de lições e provas da trilha do trilbit.",
+	alternates: { canonical: "/aprender/elementar/plano" },
+};
+
 export default async function MePlanPage() {
 	const user = (await auth())?.user;
 	const [catalog, progress, unlocked] = await Promise.all([

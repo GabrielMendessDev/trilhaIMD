@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "~/app/_components/action-link";
 import {
 	DashboardLayout,
@@ -13,7 +14,13 @@ import {
 	getTrailStatus,
 } from "~/server/learning";
 import { trails, trailUnit } from "../aprender/trails";
-export const metadata = { title: "Disciplinas" };
+export const metadata: Metadata = {
+	title: "Disciplinas do BTI",
+	description:
+		"Consulte o catálogo de disciplinas do BTI no trilbit e encontre as trilhas, unidades e lições disponíveis para estudar.",
+	alternates: { canonical: "/disciplinas" },
+};
+
 export default async function DisciplinasPage() {
 	const user = (await auth())?.user;
 	const [points, progress] = await Promise.all([

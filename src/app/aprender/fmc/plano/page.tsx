@@ -16,7 +16,13 @@ import {
 } from "~/server/learning";
 import { canTakeExam } from "~/server/me-exam";
 
-export const metadata: Metadata = { title: "Unidades de FMC 1" };
+export const metadata: Metadata = {
+	title: "Unidades de FMC 1",
+	description:
+		"Consulte o plano de Fundamentos de Matemática para Computação 1 e veja os tópicos, as lições e as provas de cada unidade.",
+	alternates: { canonical: "/aprender/fmc/plano" },
+};
+
 export default async function FmcPlanPage() {
 	const user = (await auth())?.user;
 	const [catalog, progress, unlocked] = await Promise.all([
